@@ -18,7 +18,7 @@ Oxide is the product of the five separation lines. Metal is a separate finish in
 
 ## What a measurement can still change
 
-- Ore, clay, and magnet assays
+- Ore, clay, magnet, monazite, and xenotime assays
 - Direct-leach recovery of unroasted bastnäsite
 - Solvent settling time and mixer equilibrium time
 - ICP calibration
