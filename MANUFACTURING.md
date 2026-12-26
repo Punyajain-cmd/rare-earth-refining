@@ -144,7 +144,15 @@ python manufacturing\cad\verify_step.py
 | `manufacturing/cad/step/15_heat_treat_furnace.step` | Heat-treatment furnace |
 | `manufacturing/cad/step/16_quench_tank.step` | Quench tank |
 | `manufacturing/cad/step/17_dehydration_cell.step` | Dehydration kill-test cell |
+| `manufacturing/cad/step/18_clay_exchange_column.step` | Clay exchange column |
+| `manufacturing/cad/step/19_europium_cell.step` | Europium cell |
+| `manufacturing/cad/step/20_kinetic_cell.step` | Kinetic kill-test cell |
+| `manufacturing/cad/step/21_fluoride_dryer.step` | Fluoride dryer |
+| `manufacturing/cad/step/22_reduction_furnace.step` | Reduction furnace |
+| `manufacturing/cad/step/23_alkali_cracker.step` | Monazite and xenotime cracker |
+| `manufacturing/cad/step/24_cold_trap.step` | Fluoride and ammonia cold trap |
+| `manufacturing/cad/step/25_clay_liquor_tank.step` | Clay campaign liquor tank |
 
 The STEP files are AP214 assemblies and can be opened and edited in FreeCAD, SolidWorks, or any other STEP CAD system. The parametric source is `manufacturing/cad/build_step.py`. Change a dimension there and rebuild.
 
-These models are fabrication layouts: named solids, wall thicknesses, and the design envelope. They are not toleranced shop drawings. Bolt holes, weld preps, and fits are the next drawing issue, after the kill tests fix the leach temperature, the settler velocity, and the real ore grade.
+These models are fabrication layouts: named solids, wall thicknesses, base plates, and four 12 mm holes 18 mm in from each corner. They are not toleranced shop drawings. Weld preps and fits stay open until the kill tests fix the leach temperature, the settler velocity, and the real ore grade.

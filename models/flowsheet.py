@@ -6,7 +6,14 @@ Masses are grams. Every separation result is a model balance, not a plant assay.
 from __future__ import annotations
 
 from cascade import smallest_cascade
-from feeds import BASTNASITE_REO_G, IONIC_CLAY_REO_G, MAGNET_G, SEPARATION_Z
+from feeds import (
+    BASTNASITE_REO_G,
+    IONIC_CLAY_REO_G,
+    MAGNET_G,
+    MONAZITE_REO_G,
+    SEPARATION_Z,
+    XENOTIME_REO_G,
+)
 from hydrolysis import precipitated
 from valence_gate import cerium_gate
 
@@ -177,6 +184,66 @@ def magnet_train(beta_per_z: float = 2.46, pH: float = 5.0) -> dict:
         "tb_dy_group": _public(heavies),
         "neodymium": _public(neodymium),
         "dysprosium_from_terbium": _public(terbium),
+    }
+
+
+def monazite_train(beta_per_z: float = 2.46) -> dict:
+    """1 kg monazite REO after the phosphate crack and the thorium cake.
+
+    Thorium is removed before this balance. The cascade starts on the rare-earth
+    liquor, then follows the bastnäsite cut order: cerium, heavies, neodymium,
+    praseodymium.
+    """
+    gate = cerium_gate(1.55, 4.2, medium="H2SO4", equivalents=4.0)
+    cake, filtrate = cerium_split(MONAZITE_REO_G, gate.removal, gate.co_loss)
+    heavies = _cut(filtrate, beta_per_z, light_z=60, heavy_z=62, extract_elements=HEAVY)
+    lights = _stream_after(heavies)
+    neodymium = _cut(lights, beta_per_z, light_z=59, heavy_z=60, extract_elements={"Nd"}) if lights else _blocked()
+    after_nd = _stream_after(neodymium)
+    praseodymium = _cut(after_nd, beta_per_z, light_z=58, heavy_z=59, extract_elements={"Pr"}) if after_nd else _blocked()
+    after_pr = _stream_after(praseodymium)
+    return {
+        "beta_per_z": beta_per_z,
+        "cerium_cake_g": sum(cake.values()),
+        "cerium_cake_purity": purity_of(cake, "Ce"),
+        "heavies": _public(heavies),
+        "neodymium": _public(neodymium),
+        "praseodymium": _public(praseodymium),
+        "lanthanum_raffinate_g": sum(after_pr.values()) if after_pr else None,
+        "lanthanum_purity": purity_of(after_pr, "La") if after_pr else None,
+    }
+
+
+def xenotime_train(beta_per_z: float = 2.46) -> dict:
+    """1 kg xenotime REO after the phosphate crack and the thorium cake.
+
+    Yttrium and holmium stay paired. The slope can still take erbium and the
+    heavier ions off that pair.
+    """
+    gate = cerium_gate(1.55, 4.2, medium="H2SO4", equivalents=4.0)
+    cake, filtrate = cerium_split(XENOTIME_REO_G, gate.removal, gate.co_loss)
+    heavies = _cut(filtrate, beta_per_z, light_z=60, heavy_z=62, extract_elements=HEAVY)
+    heavy_extract = heavies.get("extract") or {}
+    yttrium_group = _cut(
+        heavy_extract,
+        beta_per_z,
+        light_z=66,
+        heavy_z=67,
+        extract_elements={"Y", "Ho", "Er", "Tm", "Yb", "Lu"},
+    )
+    y_feed = yttrium_group.get("extract") or {}
+    erbium_group = _cut(y_feed, beta_per_z, light_z=67, heavy_z=68, extract_elements={"Er", "Tm", "Yb", "Lu"})
+    y_ho = _stream_after(erbium_group) or {}
+    return {
+        "beta_per_z": beta_per_z,
+        "cerium_cake_g": sum(cake.values()),
+        "cerium_cake_purity": purity_of(cake, "Ce"),
+        "heavies": _public(heavies),
+        "yttrium_group_cut": _public(yttrium_group),
+        "erbium_group": _public(erbium_group),
+        "yttrium_holmium_g": sum(y_ho.values()),
+        "yttrium_holmium_y_fraction": purity_of(y_ho, "Y"),
+        "yttrium_holmium_not_split": True,
     }
 
 

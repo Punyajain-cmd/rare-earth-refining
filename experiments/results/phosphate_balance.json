@@ -1,0 +1,86 @@
+{
+  "status": "model balances, not plant assays",
+  "beta_per_z": 2.4557435358497592,
+  "thorium_removed_before_cascade": true,
+  "monazite": {
+    "beta_per_z": 2.4557435358497592,
+    "cerium_cake_g": 457.58265519848004,
+    "cerium_cake_purity": 0.9997806185416189,
+    "heavies": {
+      "n_stages": 17,
+      "feed_stage": 9,
+      "extract_purity": 0.9992529792881492,
+      "raffinate_purity": 0.9999837148899011,
+      "extract_recovery": 0.9998900812122056,
+      "raffinate_recovery": 0.9998892644079392,
+      "extract_g": 70.03136360522792,
+      "raffinate_g": 472.38598119274565,
+      "extract_purity_ceiling": 1.0
+    },
+    "neodymium": {
+      "n_stages": 33,
+      "feed_stage": 19,
+      "extract_purity": 0.9996063077401828,
+      "raffinate_purity": 0.9998897585704121,
+      "extract_recovery": 0.9998037784337853,
+      "raffinate_recovery": 0.9997787961483177,
+      "extract_g": 169.94905739006538,
+      "raffinate_g": 302.43692378875375,
+      "extract_purity_ceiling": 0.9999547274389212
+    },
+    "praseodymium": {
+      "n_stages": 33,
+      "feed_stage": 19,
+      "extract_purity": 0.9990360360297412,
+      "raffinate_purity": 0.9999611925952782,
+      "extract_recovery": 0.999803778351793,
+      "raffinate_recovery": 0.9998092359981388,
+      "extract_g": 49.96968157452789,
+      "raffinate_g": 252.46724219999084,
+      "extract_purity_ceiling": 0.9993327066639839
+    },
+    "lanthanum_raffinate_g": 252.46724219999084,
+    "lanthanum_purity": 0.9504383225462761
+  },
+  "xenotime": {
+    "beta_per_z": 2.4557435358497592,
+    "cerium_cake_g": 39.11649098677454,
+    "cerium_cake_purity": 0.9953515844216789,
+    "heavies": {
+      "n_stages": 16,
+      "feed_stage": 7,
+      "extract_purity": 0.9999913697449844,
+      "raffinate_purity": 0.9992869724584651,
+      "extract_recovery": 0.9999253181445272,
+      "raffinate_recovery": 0.9999175557594107,
+      "extract_g": 869.7777623248196,
+      "raffinate_g": 91.1057466836248,
+      "extract_purity_ceiling": 1.0
+    },
+    "yttrium_group_cut": {
+      "n_stages": 36,
+      "feed_stage": 19,
+      "extract_purity": 0.9999696494324358,
+      "raffinate_purity": 0.9992575707554584,
+      "extract_recovery": 0.9998326503651295,
+      "raffinate_recovery": 0.9998652894063416,
+      "extract_g": 709.7682679137771,
+      "raffinate_g": 160.00949440012556,
+      "extract_purity_ceiling": 1.0
+    },
+    "erbium_group": {
+      "n_stages": 36,
+      "feed_stage": 17,
+      "extract_purity": 0.9992785147544677,
+      "raffinate_purity": 0.9999601240025001,
+      "extract_recovery": 0.9997702948603279,
+      "raffinate_recovery": 0.9998747017677193,
+      "extract_g": 105.03177678140314,
+      "raffinate_g": 604.7364911222726,
+      "extract_purity_ceiling": 1.0
+    },
+    "yttrium_holmium_g": 604.7364911222726,
+    "yttrium_holmium_y_fraction": 0.9586053077897149,
+    "yttrium_holmium_not_split": true
+  }
+}

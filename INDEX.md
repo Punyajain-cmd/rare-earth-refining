@@ -23,6 +23,9 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `BILL_OF_MATERIALS.md` | Reagents, stock, bought-in parts |
 | `CLAY.md` | Ionic-clay line |
 | `MAGNET.md` | Magnet-scrap line |
+| `PHOSPHATE.md` | Monazite and xenotime lines |
+| `WASTE.md` | Returned streams and held wastes |
+| `COMMISSIONING.md` | Measurements required before the plant is called commissioned |
 | `COMPLETE.md` | What is finished and what only a measurement can close |
 | `METAL.md` | Fluoride conversion and calcium reduction |
 | `papers/design_study.md` | Design-study paper. Model results, not assays |
@@ -46,6 +49,9 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | File | Contents |
 | --- | --- |
 | `experiments/A_analytics_protocol.md` | ICP lines and the purity-claim rule |
+| `experiments/B_clay_exchange_protocol.md` | Clay exchange kill test |
+| `experiments/B_phosphate_crack_protocol.md` | Alkali crack and thorium cake |
+| `experiments/C_impurity_protocol.md` | Iron, thorium, and aluminum window |
 | `experiments/D1_valence_gate_protocol.md` | Cerium and europium cells |
 | `experiments/D4_cascade_protocol.md` | Heavies, neodymium, praseodymium |
 | `experiments/D5_dehydration_protocol.md` | Yttrium/holmium and dysprosium/holmium kill test |
@@ -55,6 +61,7 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `experiments/results/flowsheet_balance.json` | Bastnäsite cascade balance |
 | `experiments/results/closeout_balance.json` | Clay and magnet balances |
 | `experiments/results/idea_targets.json` | Dehydration, kinetic, and cerium-finish targets |
+| `experiments/results/phosphate_balance.json` | Monazite and xenotime balances |
 
 ## Models and tests
 
@@ -74,6 +81,8 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `models/dehydration.py` | Hydration-gap separation factors |
 | `models/cerium_finish.py` | 8-faraday finish search |
 | `models/size_plant.py` | 1 kg batch machine sizing |
+| `models/size_lines.py` | Clay, magnet, phosphate, metal, and waste sizing |
+| `models/run_phosphate.py` | Writes the phosphate balance |
 | `models/run_program.py` | Writes `models/program_tables.json` |
 | `models/run_experiments.py` | Writes the kill-test JSON |
 | `models/run_flowsheet.py` | Writes the bastnäsite balance |
@@ -85,12 +94,14 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `tests/test_closeout.py` | Clay and magnet regressions |
 | `tests/test_idea.py` | Idea-target regressions |
 | `tests/test_plant.py` | Batch sizing and STEP inventory |
+| `tests/test_phosphate.py` | Phosphate feed and balance limits |
 
 ## Manufacturing CAD
 
 | File | Contents |
 | --- | --- |
-| `manufacturing/design_basis.json` | Sized batch numbers |
+| `manufacturing/design_basis.json` | Sized bastnäsite batch numbers |
+| `manufacturing/line_basis.json` | Clay, magnet, phosphate, metal, and waste numbers |
 | `manufacturing/cad/build_step.py` | Parametric source for the STEP models |
 | `manufacturing/cad/verify_step.py` | Reimports every STEP and counts solids |
 | `manufacturing/cad/step/01_jaw_crusher.step` | Jaw crusher |
@@ -115,6 +126,9 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `manufacturing/cad/step/20_kinetic_cell.step` | Kinetic kill-test cell |
 | `manufacturing/cad/step/21_fluoride_dryer.step` | Fluoride dryer |
 | `manufacturing/cad/step/22_reduction_furnace.step` | Reduction furnace |
+| `manufacturing/cad/step/23_alkali_cracker.step` | Monazite and xenotime cracker |
+| `manufacturing/cad/step/24_cold_trap.step` | Fluoride and ammonia cold trap |
+| `manufacturing/cad/step/25_clay_liquor_tank.step` | Clay campaign liquor tank |
 | `canvases/rare-earth-af-program.canvas.tsx` | Program chart |
 | `canvases/valence-gate-results.canvas.tsx` | Valence-gate chart |
 | `canvases/bastnasite-cascade.canvas.tsx` | Bastnäsite cascade chart |
@@ -124,6 +138,7 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `site/paper.html` | Site design study |
 | `site/feeds.html` | Site feed routes |
 | `site/machines.html` | Site machine list |
+| `site/phosphate.html` | Site phosphate routes |
 | `site/limits.html` | Site unmeasured limits |
 | `site/README.md` | Hugging Face Space card |
 

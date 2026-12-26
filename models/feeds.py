@@ -56,6 +56,35 @@ IONIC_CLAY_REO_G = {
     "Lu": 10.0,
 }
 
+# Ce-rich monazite REO. Sums to 1000 g. Rounded design feed, not a mine assay.
+MONAZITE_REO_G = {
+    "La": 240.0,
+    "Ce": 470.0,
+    "Pr": 50.0,
+    "Nd": 170.0,
+    "Sm": 25.0,
+    "Eu": 2.0,
+    "Gd": 15.0,
+    "Y": 18.0,
+    "Dy": 10.0,
+}
+
+# Y-rich xenotime REO. Sums to 1000 g. Rounded design feed, not a mine assay.
+XENOTIME_REO_G = {
+    "La": 30.0,
+    "Ce": 40.0,
+    "Nd": 60.0,
+    "Sm": 35.0,
+    "Gd": 40.0,
+    "Tb": 15.0,
+    "Dy": 70.0,
+    "Y": 580.0,
+    "Ho": 25.0,
+    "Er": 50.0,
+    "Yb": 40.0,
+    "Lu": 15.0,
+}
+
 # Grams in 1 kg of sintered NdFeB magnet, not per kg REO.
 MAGNET_G = {
     "Fe": 660.0,

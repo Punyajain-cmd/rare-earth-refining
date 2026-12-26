@@ -186,3 +186,7 @@ The design is closed in `REPORT.md`. Clay and magnet trains are in `experiments/
 Adopt the sulfuric cerium gate at 4 faradays, the inert europium gate, and the holdback cascade with heavies removed first. Kill the 3-faraday cerium gate, the air-exposed europium gate, a neodymium cut taken before the heavies, and a kinetic Tb/Dy split. Yttrium and holmium are not separated by this slope. The clay Tb/Dy group is capped at 99.84% by yttrium bleed.
 
 The bench sequence is Experiment A, then D1-Ce, then D1-Eu under inert gas, then the D4 cascade on the cerium filtrate.
+
+## F13. Phosphate balances
+
+`models/run_phosphate.py` writes `experiments/results/phosphate_balance.json`. Thorium is removed before the cascade. On the 4-faraday monazite balance, neodymium is 170 g at 99.96% and the lanthanum raffinate is only 95.0%, because leftover cerium stays with lanthanum. That raffinate is not a 99.9% product. The 8-faraday finish is required before a lanthanum claim. Xenotime leaves a 605 g yttrium/holmium pair at 95.9% yttrium. The slope does not split that pair.

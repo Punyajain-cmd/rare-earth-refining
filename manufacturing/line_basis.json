@@ -1,0 +1,99 @@
+{
+  "status": "design basis from stated assumptions and literature, not plant measurements",
+  "clay": {
+    "reo_kg": 1.0,
+    "grade_assumption": 0.001,
+    "clay_kg": 1000.0,
+    "bulk_density_kg_m3_assumption": 1200.0,
+    "bed_m3": 0.8333333333333334,
+    "mgso4_wt_fraction_literature": 0.03,
+    "liquid_to_solid_literature": 3.0,
+    "liquor_kg": 3000.0,
+    "mgso4_kg": 90.0,
+    "campaign_clay_kg": 100.0,
+    "campaign_liquor_l": 300.0,
+    "campaigns": 10.0,
+    "liquor_tank_working_l": 400.0,
+    "cerium": {
+      "cerium_g": 10.0,
+      "cerium_mol": 0.07136943675240515,
+      "faradays_per_mol": 8.0,
+      "current_a": 25.0,
+      "electrolysis_h": 0.6120981161640672
+    },
+    "europium_g": 10.0,
+    "europium_mol": 0.06580505909294307,
+    "europium_faradays": 3.0
+  },
+  "magnet": {
+    "scrap_kg": 1.0,
+    "acid_mol_per_l_literature": 1.0,
+    "liquid_ml_per_g_literature": 15.0,
+    "liquor_l": 15.0,
+    "sulfuric_acid_kg": 1.471185,
+    "iron_polish_pH": 5.0,
+    "iron_cake_g_model": 659.7
+  },
+  "monazite": {
+    "reo_kg": 1.0,
+    "concentrate_reo_grade_assumption": 0.55,
+    "concentrate_kg": 1.8181818181818181,
+    "tho2_fraction_assumption": 0.06,
+    "tho2_kg_assumption": 0.10909090909090909,
+    "grind_um_literature": 45.0,
+    "naoh_wt_fraction_literature": 0.45,
+    "naoh_to_sand_literature": 1.5,
+    "crack_temperature_c_literature": 140.0,
+    "crack_hold_h_literature": 2.0,
+    "naoh_kg": 2.727272727272727,
+    "naoh_solution_kg": 6.06060606060606,
+    "wash_temperature_c_literature": 80.0,
+    "hydroxide_dissolution_acid": "H2SO4",
+    "cerium": {
+      "cerium_g": 470.0,
+      "cerium_mol": 3.354363527363042,
+      "faradays_per_mol": 8.0,
+      "current_a": 25.0,
+      "electrolysis_h": 28.768611459711156
+    }
+  },
+  "xenotime": {
+    "reo_kg": 1.0,
+    "concentrate_reo_grade_assumption": 0.5,
+    "concentrate_kg": 2.0,
+    "tho2_fraction_assumption": 0.01,
+    "tho2_kg_assumption": 0.02,
+    "same_crack_as_monazite": true,
+    "naoh_kg": 3.0,
+    "naoh_solution_kg": 6.666666666666666,
+    "cerium": {
+      "cerium_g": 40.0,
+      "cerium_mol": 0.2854777470096206,
+      "faradays_per_mol": 8.0,
+      "current_a": 25.0,
+      "electrolysis_h": 2.4483924646562687
+    }
+  },
+  "metal_nd_from_bastnasite": {
+    "nd2o3_g": 120.0,
+    "nd2o3_mol": 0.3566312611075778,
+    "nh4hf2_mol_per_mol_oxide_literature": 3.5,
+    "nh4hf2_g": 71.20160959575846,
+    "ndf3_mol": 0.7132625222151556,
+    "calcium_stoich_mol_per_mol_ndf3": 1.5,
+    "calcium_excess_design": 1.1,
+    "calcium_g": 47.16712335280937,
+    "cacl2_mol_per_mol_ndf3_design": 2.0,
+    "cacl2_g": 158.32145553105366,
+    "reduction_c": 850.0,
+    "first_hold_min_literature": 50.0,
+    "metal_nd_g_if_complete": 102.88241272935846
+  },
+  "waste_bastnasite": {
+    "tailings_kg_on_grade_assumptions": 15.000000000000002,
+    "fluoride_fraction_assumption": 0.08,
+    "caf2_kg_if_all_fluoride_sunk": 0.27396548850347835,
+    "oxalate_mother_liquor": "returned",
+    "scrubber_brine": "held for fluoride assay before discharge"
+  }
+}

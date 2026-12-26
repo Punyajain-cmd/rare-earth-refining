@@ -32,6 +32,12 @@
 - Alloy C-276: sulfuric-acid service is established; hydrofluoric-acid service is not recommended by the alloy producer. Dirty-side wetted parts are PTFE.
 - 42CrMo4 shaft practice: austenitize near 850 °C, oil quench, temper near 580 °C.
 
+## Clay, magnet, and phosphate starting points
+
+- Magnesium-sulfate clay exchange: published column and batch work uses about 2–4 wt% MgSO4. The design starting point is 3 wt% at liquid-to-solid 3. Recovery on this plant is unmeasured. Kill if recovery is under 80%.
+- NdFeB sulfuric dissolution: published starting point near 1 mol/L H2SO4 and about 15 mL per gram of scrap. Used as the magnet leach charge, not as a measured dissolution.
+- Monazite caustic crack: Calkins and later summaries place a working window near 45% NaOH, 140 °C, NaOH-to-sand 1.5, and about 2 h, with a fine grind. Wash near 80 °C. Used as the first crack setpoint. Phosphate removal on this plant is unmeasured.
+
 ## Metal finish
 
 - Calciothermic reduction of NdF3 without flux: published optimum 1740 K and 0.9 ks at 1.2 times stoichiometric calcium. CaF2 melts at 1418 °C, so the unfluxed route needs a hotter furnace than this plant builds.

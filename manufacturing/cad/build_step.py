@@ -388,6 +388,50 @@ def reduction_furnace():
     return save(assy, "22_reduction_furnace.step")
 
 
+def alkali_cracker():
+    """Hot sodium-hydroxide cracker for monazite and xenotime. Nickel wetted parts."""
+    assy = cq.Assembly(name="alkali_cracker")
+    add(assy, bolted_base(420, 320, 16, (0, 0, 0)), "base", (0.35, 0.37, 0.40))
+    add(assy, tube(280, 250, 320, (0, 0, 16)), "nickel_shell", (0.62, 0.64, 0.60))
+    add(assy, cyl(240, 12, (0, 0, 28)), "nickel_floor", (0.58, 0.60, 0.56))
+    add(assy, cyl(16, 280, (0, 0, 40)), "agitator_shaft", (0.25, 0.27, 0.30))
+    add(assy, box(70, 16, 8, (0, 0, 70)), "impeller", (0.45, 0.48, 0.52))
+    add(assy, box(80, 70, 70, (0, 0, 340)), "motor", (0.20, 0.35, 0.55))
+    add(assy, cyl(18, 40, (-90, 0, 336)), "caustic_inlet", (0.40, 0.42, 0.46))
+    add(assy, cyl(18, 40, (90, 0, 336)), "vent", (0.40, 0.42, 0.46))
+    add(assy, cyl(8, 140, (70, 40, 180)), "thermocouple", (0.70, 0.70, 0.65))
+    add(assy, box(40, 80, 120, (-180, 0, 80)), "heater_jacket", (0.55, 0.28, 0.22))
+    add(assy, cyl(250, 12, (0, 0, 336)), "lid", (0.70, 0.72, 0.68))
+    return save(assy, "23_alkali_cracker.step")
+
+
+def cold_trap():
+    """Condenses ammonium fluoride and hydrogen fluoride ahead of the scrubber."""
+    assy = cq.Assembly(name="cold_trap")
+    add(assy, bolted_base(280, 180, 12, (0, 0, 0)), "base", (0.35, 0.37, 0.40))
+    add(assy, tube(140, 120, 220, (0, 0, 12)), "trap_shell", (0.55, 0.62, 0.70))
+    add(assy, cyl(110, 16, (0, 0, 28)), "trap_floor", (0.50, 0.56, 0.64))
+    add(assy, cyl(18, 40, (-40, 0, 232)), "gas_inlet", (0.40, 0.42, 0.46))
+    add(assy, cyl(18, 40, (40, 0, 232)), "gas_outlet", (0.40, 0.42, 0.46))
+    add(assy, cyl(12, 30, (0, 0, 12)), "drain", (0.40, 0.42, 0.46))
+    add(assy, box(160, 140, 40, (0, 0, 12)), "coolant_jacket", (0.30, 0.42, 0.55))
+    return save(assy, "24_cold_trap.step")
+
+
+def clay_liquor_tank():
+    """Holds one clay-exchange campaign and precipitates the rare-earth group."""
+    assy = cq.Assembly(name="clay_liquor_tank")
+    add(assy, bolted_base(900, 900, 20, (0, 0, 0)), "base", (0.35, 0.37, 0.40))
+    add(assy, tube(820, 780, 900, (0, 0, 20)), "shell", (0.55, 0.60, 0.62))
+    add(assy, cyl(760, 16, (0, 0, 36)), "floor", (0.50, 0.54, 0.56))
+    add(assy, cyl(20, 820, (0, 0, 50)), "agitator_shaft", (0.25, 0.27, 0.30))
+    add(assy, box(160, 24, 10, (0, 0, 120)), "impeller", (0.45, 0.48, 0.52))
+    add(assy, box(90, 80, 80, (0, 0, 920)), "motor", (0.20, 0.35, 0.55))
+    add(assy, cyl(30, 50, (-280, 0, 860)), "liquor_inlet", (0.40, 0.42, 0.46))
+    add(assy, cyl(30, 40, (0, 0, 20)), "drain", (0.40, 0.42, 0.46))
+    return save(assy, "25_clay_liquor_tank.step")
+
+
 def main():
     written = [
         jaw_crusher(),
@@ -412,6 +456,9 @@ def main():
         kinetic_cell(),
         fluoride_dryer(),
         reduction_furnace(),
+        alkali_cracker(),
+        cold_trap(),
+        clay_liquor_tank(),
     ]
     probe = OUT / "_probe.step"
     if probe.exists():

@@ -26,6 +26,14 @@ See `BATCH_SHEET.md`. Acid, calcium carbonate, magnesium oxide, oxalic acid, ext
 | Heat-treat furnace | Steel shell, refractory, elements, 1150 °C capability |
 | Quench tank | Steel tank about 500 mm inside, agitator, water charge and a separate oil charge |
 | Dehydration cell | Two PTFE chambers, membrane clamp, two pumps, sample ports |
+| Clay exchange column | Shell 600 mm inside diameter, 3000 mm tall, support plate, feed pump |
+| Europium cell | PTFE box, cation membrane, titanium electrodes, inert-gas inlet |
+| Kinetic cell | Two chambers, contact valve, two stirrers |
+| Fluoride dryer | Steel shell, nickel boat, dry-gas ports, 600 °C capability |
+| Reduction furnace | Steel shell, refractory, mild-steel crucible, argon ports, 900 °C capability |
+| Alkali cracker | Nickel shell about 250 mm inside, agitator, heater, 160 °C capability |
+| Cold trap | Cooled shell, gas inlet and outlet, drain |
+| Clay liquor tank | Shell about 780 mm inside, 900 mm tall, agitator |
 
 ## Bought-in, not made in this shop
 

@@ -102,6 +102,30 @@ Two chambers, a clamped membrane, two pumps, two sample ports. It measures a tra
 
 - STEP: `17_dehydration_cell.step`
 
+## Clay exchange column and liquor tank
+
+Magnesium exchange, not acid. Column 600 mm inside diameter, 3000 mm tall, on the 0.10% grade assumption. The liquor tank holds one 300 L campaign and precipitates the rare-earth group.
+
+- STEP: `18_clay_exchange_column.step`, `25_clay_liquor_tank.step`
+
+## Europium cell and kinetic cell
+
+The europium cell is inerted and used on clay. The kinetic cell only tests whether selectivity changes with time.
+
+- STEP: `19_europium_cell.step`, `20_kinetic_cell.step`
+
+## Fluoride dryer, cold trap, and reduction furnace
+
+The dryer makes anhydrous fluoride. The cold trap takes ammonium fluoride and hydrogen fluoride before the scrubber. The reduction furnace holds 850 °C under argon.
+
+- STEP: `21_fluoride_dryer.step`, `24_cold_trap.step`, `22_reduction_furnace.step`
+
+## Alkali cracker
+
+Hot sodium hydroxide opens monazite and xenotime. Wetted parts are nickel. The cracker is not the PTFE dirty tank.
+
+- STEP: `23_alkali_cracker.step`
+
 ## Loads that still need a measurement
 
 - Real ore grade and concentrate grade

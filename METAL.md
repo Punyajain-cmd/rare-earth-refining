@@ -14,7 +14,7 @@ Water left in the fluoride becomes oxide or oxyfluoride in the reduction and rui
 
 Machine: `manufacturing/cad/step/21_fluoride_dryer.step`. Off-gas goes through the cold trap to the scrubber. Ammonia and hydrogen fluoride both dissolve in the scrubber water.
 
-For the bastnäsite neodymium lot, 120 g Nd2O3 is 0.357 mol of oxide. At the 3.5 ratio that is 1.25 mol of NH4HF2, about 71 g. That mass is stoichiometry from the literature ratio, not a weighed charge from this plant.
+For the bastnäsite neodymium lot, 120 g Nd2O3 is 0.357 mol of oxide. At the 3.5 ratio that is 1.25 mol of NH4HF2, about 71 g. That mass is stoichiometry from the literature ratio, not a weighed charge from this plant. Off-gas leaves through `manufacturing/cad/step/24_cold_trap.step` before the scrubber.
 
 ## 2. Fluoride to metal
 
@@ -26,7 +26,8 @@ Charge, design basis:
 
 - Dry NdF3
 - Calcium at 1.1 times the stoichiometric 1.5 mol Ca per mol Nd. The 1.1 factor is inside the published ±10% band. It is a design choice, not a measured optimum on this furnace.
-- CaCl2 flux, dried
+- CaCl2 flux, dried. The design charge is 2 mol of CaCl2 per mol of NdF3, about 158 g on this lot. That ratio is a design choice, not a measured optimum
+- Calcium on this lot is about 47 g at 1.1 times stoichiometry
 - Argon atmosphere
 - Mild-steel crucible. A tantalum crucible is reported to leave about 0.03–0.1 wt% Ta in the metal, so steel is the first crucible and the metal is assayed for iron.
 
@@ -35,6 +36,8 @@ Hold at 850 °C. A published fluxed example stirred for 50 minutes. Use that as 
 ## 3. After the furnace
 
 Separate the metal from the salt. Record mass, and assay rare-earth purity, calcium, iron, oxygen, and nitrogen. The separation purity is already set by the oxide. This finish can only keep it or spoil it.
+
+The design lot rule, written before any metal is made: rare-earth purity stays at least the oxide-lot purity, and calcium, oxygen, and nitrogen are each assayed. The numeric calcium, oxygen, and nitrogen limits are written on the lot sheet before the run. This file does not invent those measured limits.
 
 Vacuum remelting is not built. Add it only if the first metal lot fails the calcium or oxygen assay.
 
