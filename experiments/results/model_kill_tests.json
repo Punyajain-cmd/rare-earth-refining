@@ -1,0 +1,821 @@
+{
+  "status": "model predictions, not laboratory measurements",
+  "assumptions": {
+    "ce_formal_V": {
+      "H2SO4": 1.44,
+      "HNO3": 1.61,
+      "HClO4": 1.74
+    },
+    "eu_formal_V": -0.35,
+    "sm_formal_V": -1.56,
+    "ce4_precipitation_pH": 2.7,
+    "ln3_precipitation_pH": 7.2,
+    "oer_onset_V": 1.7,
+    "her_kinetic_onset_V": -0.7,
+    "charge_equivalents": 3.0,
+    "eu_sulfate_ksp": 1.5e-09,
+    "sulfate_M": 0.1,
+    "organic_log10_slope": 0.23,
+    "holdback_log10_slope": -0.18
+  },
+  "experiment_A": {
+    "icp_lines": [
+      {
+        "element": "Ce",
+        "primary_nm": 418.66,
+        "backup_nm": 413.765,
+        "avoid_when": "Zr present near 418.67 nm"
+      },
+      {
+        "element": "Pr",
+        "primary_nm": 414.311,
+        "backup_nm": 422.535,
+        "avoid_when": "Dy or Mo on 414.311; use 422.535 if Tb/Nb is high"
+      },
+      {
+        "element": "Nd",
+        "primary_nm": 406.109,
+        "backup_nm": 415.608,
+        "avoid_when": "Ce-rich liquor: do not use 401.225 nm (Ce 401.239 nm)"
+      },
+      {
+        "element": "Sm",
+        "primary_nm": 359.26,
+        "backup_nm": 442.434,
+        "avoid_when": "Confirm against a second line in Fe-rich magnet liquor"
+      },
+      {
+        "element": "Eu",
+        "primary_nm": 381.967,
+        "backup_nm": 412.97,
+        "avoid_when": "Strong line; check neighbors within 30 pm"
+      },
+      {
+        "element": "Gd",
+        "primary_nm": 342.247,
+        "backup_nm": 336.223,
+        "avoid_when": "Use the backup if the primary sits on a matrix line"
+      },
+      {
+        "element": "Tb",
+        "primary_nm": 350.917,
+        "backup_nm": 367.635,
+        "avoid_when": "Low abundance; ICP-MS if the oxide spec is sub-100 ppm"
+      },
+      {
+        "element": "Dy",
+        "primary_nm": 353.17,
+        "backup_nm": 364.54,
+        "avoid_when": "Confirm in Nd-rich magnet liquor"
+      },
+      {
+        "element": "Y",
+        "primary_nm": 371.03,
+        "backup_nm": 324.228,
+        "avoid_when": "371.030 can sit near Fe; switch if Fe is not yet rejected"
+      },
+      {
+        "element": "Fe",
+        "primary_nm": 259.94,
+        "backup_nm": 238.204,
+        "avoid_when": "Use 238.204 if 259.940 is saturated in magnet liquor"
+      },
+      {
+        "element": "Al",
+        "primary_nm": 396.152,
+        "backup_nm": 308.215,
+        "avoid_when": "396.152 is sensitive and easy to contaminate"
+      },
+      {
+        "element": "Th",
+        "primary_nm": 283.73,
+        "backup_nm": 401.913,
+        "avoid_when": "Prefer ICP-MS below 1 mg/L"
+      }
+    ],
+    "claim_99_9_with_400_ppm_impurity_rsd_5pct": {
+      "supported": true,
+      "reason": "uncertainty inside budget",
+      "budget": 0.0010000000000000009,
+      "uncertainty": 2e-05
+    },
+    "claim_99_9_with_0_8pct_impurity_rsd_10pct": {
+      "supported": false,
+      "reason": "uncertainty larger than one third of the purity budget",
+      "budget": 0.0010000000000000009,
+      "uncertainty": 0.0008
+    },
+    "valence_crosscheck_example": {
+      "ce4_of_total_ce": 0.96,
+      "eu2_of_total_eu": 0.93,
+      "ce_valence_closed": true,
+      "eu_valence_closed": true
+    },
+    "kill": "A separation claim is refused when the impurity uncertainty exceeds one third of the purity budget, or when the valence titration does not close against the ICP total."
+  },
+  "experiment_C_hydrolysis": {
+    "window": {
+      "fe_th_pH_min": 4.6,
+      "fe_th_pH_max": 6.1,
+      "al_pH_min": 5.9,
+      "al_pH_max": 6.1,
+      "single_cut_rejects_fe_th_and_al": true
+    },
+    "curve": [
+      {
+        "pH": 1.5,
+        "Fe": 0.09231302875229805,
+        "Th": 0.003287661385934009,
+        "Al": 8.038750379403455e-05,
+        "Ln": 8.45676213220998e-08,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 1.6,
+        "Fe": 0.11920292202211763,
+        "Th": 0.004370179543444354,
+        "Al": 0.00010696978801555756,
+        "Ln": 1.12535162055095e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 1.7,
+        "Fe": 0.15260866484263114,
+        "Th": 0.005807058446379339,
+        "Al": 0.00014234096618622824,
+        "Ln": 1.4975190721514953e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 1.8,
+        "Fe": 0.19332136980230888,
+        "Th": 0.007712711512912037,
+        "Al": 0.00018940594382518605,
+        "Ln": 1.992766796530689e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 1.9,
+        "Fe": 0.24179617240741033,
+        "Th": 0.010237287162433691,
+        "Al": 0.0002520290129081827,
+        "Ln": 2.651798908049362e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.0,
+        "Fe": 0.2979366301210708,
+        "Th": 0.013576916943744377,
+        "Al": 0.00033535013046647843,
+        "Ln": 3.5287808426510443e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.1,
+        "Fe": 0.3609072548371492,
+        "Th": 0.017986209962091583,
+        "Al": 0.0004462050229365238,
+        "Ln": 4.6957911614303466e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.2,
+        "Fe": 0.4290534031165343,
+        "Th": 0.023792942398164648,
+        "Al": 0.0005936828595093575,
+        "Ln": 6.248745604778482e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.3,
+        "Fe": 0.5000000000000007,
+        "Th": 0.031414371031570174,
+        "Al": 0.0007898659417364635,
+        "Ln": 8.315280276641321e-07,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.4,
+        "Fe": 0.5709465968834669,
+        "Th": 0.04137365106007547,
+        "Al": 0.0010508097522784906,
+        "Ln": 1.1065241846417657e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.5,
+        "Fe": 0.6390927451628519,
+        "Th": 0.05431326613264074,
+        "Al": 0.0013978395834888767,
+        "Ln": 1.472464690438013e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.6,
+        "Fe": 0.7020633698789304,
+        "Th": 0.07100001915079926,
+        "Al": 0.001859262679037401,
+        "Ln": 1.959425769710441e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.7,
+        "Fe": 0.7582038275925905,
+        "Th": 0.09231302875229823,
+        "Al": 0.002472623156634783,
+        "Ln": 2.6074300821160053e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.8,
+        "Fe": 0.8066786301976919,
+        "Th": 0.11920292202211788,
+        "Al": 0.0032876613859340207,
+        "Ln": 3.469736022278558e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 2.9,
+        "Fe": 0.8473913351573695,
+        "Th": 0.15260866484263147,
+        "Al": 0.00437017954344437,
+        "Ln": 4.61721474858836e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.0,
+        "Fe": 0.8807970779778829,
+        "Th": 0.19332136980230927,
+        "Al": 0.00580705844637936,
+        "Ln": 6.144174602214729e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.1,
+        "Fe": 0.9076869712477025,
+        "Th": 0.2417961724074108,
+        "Al": 0.007712711512912064,
+        "Ln": 8.17611147293517e-06,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.2,
+        "Fe": 0.9289999808492012,
+        "Th": 0.2979366301210713,
+        "Al": 0.010237287162433729,
+        "Ln": 1.0880021845800053e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.3,
+        "Fe": 0.9456867338673596,
+        "Th": 0.36090725483714986,
+        "Al": 0.013576916943744426,
+        "Ln": 1.4478125684145946e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.4,
+        "Fe": 0.9586263489399248,
+        "Th": 0.42905340311653484,
+        "Al": 0.017986209962091645,
+        "Ln": 1.92661261960694e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.5,
+        "Fe": 0.96858562896843,
+        "Th": 0.5000000000000013,
+        "Al": 0.02379294239816473,
+        "Ln": 2.5637505776200796e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.6,
+        "Fe": 0.9762070576018355,
+        "Th": 0.5709465968834676,
+        "Al": 0.031414371031570285,
+        "Ln": 3.411585239262741e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.7,
+        "Fe": 0.9820137900379086,
+        "Th": 0.6390927451628525,
+        "Al": 0.04137365106007561,
+        "Ln": 4.539786870243464e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.8,
+        "Fe": 0.9864230830562558,
+        "Th": 0.7020633698789308,
+        "Al": 0.05431326613264094,
+        "Ln": 6.041059063825245e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 3.9,
+        "Fe": 0.9897627128375664,
+        "Th": 0.7582038275925911,
+        "Al": 0.07100001915079952,
+        "Ln": 8.038750379403497e-05,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.0,
+        "Fe": 0.9922872884870879,
+        "Th": 0.8066786301976921,
+        "Al": 0.09231302875229845,
+        "Ln": 0.00010696978801555793,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.1,
+        "Fe": 0.9941929415536206,
+        "Th": 0.8473913351573695,
+        "Al": 0.11920292202211803,
+        "Ln": 0.00014234096618622849,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.2,
+        "Fe": 0.9956298204565557,
+        "Th": 0.8807970779778826,
+        "Al": 0.15260866484263147,
+        "Ln": 0.0001894059438251864,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.3,
+        "Fe": 0.9967123386140659,
+        "Th": 0.9076869712477021,
+        "Al": 0.19332136980230907,
+        "Ln": 0.0002520290129081827,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.4,
+        "Fe": 0.9975273768433653,
+        "Th": 0.9289999808492011,
+        "Al": 0.24179617240741033,
+        "Ln": 0.0003353501304664781,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.5,
+        "Fe": 0.9981407373209626,
+        "Th": 0.9456867338673594,
+        "Al": 0.2979366301210705,
+        "Ln": 0.00044620502293652266,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.6,
+        "Fe": 0.9986021604165112,
+        "Th": 0.9586263489399246,
+        "Al": 0.36090725483714864,
+        "Ln": 0.0005936828595093553,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.7,
+        "Fe": 0.9989491902477217,
+        "Th": 0.9685856289684298,
+        "Al": 0.4290534031165334,
+        "Ln": 0.0007898659417364594,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.8,
+        "Fe": 0.9992101340582635,
+        "Th": 0.9762070576018352,
+        "Al": 0.49999999999999933,
+        "Ln": 0.001050809752278484,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 4.9,
+        "Fe": 0.9994063171404907,
+        "Th": 0.9820137900379085,
+        "Al": 0.5709465968834655,
+        "Ln": 0.0013978395834888654,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.0,
+        "Fe": 0.9995537949770634,
+        "Th": 0.9864230830562556,
+        "Al": 0.6390927451628502,
+        "Ln": 0.0018592626790373845,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.1,
+        "Fe": 0.9996646498695336,
+        "Th": 0.9897627128375662,
+        "Al": 0.7020633698789285,
+        "Ln": 0.0024726231566347566,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.2,
+        "Fe": 0.9997479709870917,
+        "Th": 0.9922872884870879,
+        "Al": 0.7582038275925888,
+        "Ln": 0.003287661385933983,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.3,
+        "Fe": 0.9998105940561749,
+        "Th": 0.9941929415536206,
+        "Al": 0.80667863019769,
+        "Ln": 0.004370179543444316,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.4,
+        "Fe": 0.9998576590338137,
+        "Th": 0.9956298204565557,
+        "Al": 0.8473913351573679,
+        "Ln": 0.005807058446379278,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.5,
+        "Fe": 0.9998930302119844,
+        "Th": 0.9967123386140659,
+        "Al": 0.8807970779778815,
+        "Ln": 0.007712711512911947,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.6,
+        "Fe": 0.9999196124962059,
+        "Th": 0.9975273768433651,
+        "Al": 0.9076869712477011,
+        "Ln": 0.010237287162433557,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.7,
+        "Fe": 0.9999395894093617,
+        "Th": 0.9981407373209626,
+        "Al": 0.9289999808492001,
+        "Ln": 0.013576916943744188,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.8,
+        "Fe": 0.9999546021312976,
+        "Th": 0.9986021604165112,
+        "Al": 0.9456867338673588,
+        "Ln": 0.017986209962091305,
+        "fe_th_cut": true,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 5.9,
+        "Fe": 0.9999658841476072,
+        "Th": 0.9989491902477214,
+        "Al": 0.958626348939924,
+        "Ln": 0.023792942398164266,
+        "fe_th_cut": true,
+        "al_cut_without_ln": true
+      },
+      {
+        "pH": 6.0,
+        "Fe": 0.9999743624942238,
+        "Th": 0.9992101340582635,
+        "Al": 0.9685856289684294,
+        "Ln": 0.03141437103156964,
+        "fe_th_cut": true,
+        "al_cut_without_ln": true
+      },
+      {
+        "pH": 6.1,
+        "Fe": 0.9999807338738039,
+        "Th": 0.9994063171404907,
+        "Al": 0.976207057601835,
+        "Ln": 0.04137365106007471,
+        "fe_th_cut": true,
+        "al_cut_without_ln": true
+      },
+      {
+        "pH": 6.2,
+        "Fe": 0.9999855218743159,
+        "Th": 0.9995537949770634,
+        "Al": 0.9820137900379082,
+        "Ln": 0.05431326613263971,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.3,
+        "Fe": 0.9999891199781543,
+        "Th": 0.9996646498695334,
+        "Al": 0.9864230830562554,
+        "Ln": 0.07100001915079784,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.4,
+        "Fe": 0.9999918238885269,
+        "Th": 0.9997479709870917,
+        "Al": 0.9897627128375662,
+        "Ln": 0.09231302875229633,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.5,
+        "Fe": 0.9999938558253978,
+        "Th": 0.9998105940561749,
+        "Al": 0.9922872884870879,
+        "Ln": 0.11920292202211535,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.6,
+        "Fe": 0.9999953827852515,
+        "Th": 0.9998576590338137,
+        "Al": 0.9941929415536206,
+        "Ln": 0.1526086648426282,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.7,
+        "Fe": 0.9999965302639778,
+        "Th": 0.9998930302119844,
+        "Al": 0.9956298204565555,
+        "Ln": 0.19332136980230513,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.8,
+        "Fe": 0.9999973925699178,
+        "Th": 0.9999196124962059,
+        "Al": 0.9967123386140659,
+        "Ln": 0.2417961724074057,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 6.9,
+        "Fe": 0.9999980405742304,
+        "Th": 0.9999395894093617,
+        "Al": 0.9975273768433651,
+        "Ln": 0.2979366301210652,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.0,
+        "Fe": 0.9999985275353095,
+        "Th": 0.9999546021312976,
+        "Al": 0.9981407373209624,
+        "Ln": 0.3609072548371428,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.1,
+        "Fe": 0.9999988934758153,
+        "Th": 0.9999658841476072,
+        "Al": 0.9986021604165112,
+        "Ln": 0.4290534031165272,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.2,
+        "Fe": 0.9999991684719722,
+        "Th": 0.9999743624942238,
+        "Al": 0.9989491902477214,
+        "Ln": 0.499999999999993,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.3,
+        "Fe": 0.9999993751254396,
+        "Th": 0.9999807338738039,
+        "Al": 0.9992101340582635,
+        "Ln": 0.5709465968834593,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.4,
+        "Fe": 0.9999995304208837,
+        "Th": 0.9999855218743159,
+        "Al": 0.9994063171404907,
+        "Ln": 0.6390927451628444,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.5,
+        "Fe": 0.9999996471219157,
+        "Th": 0.9999891199781543,
+        "Al": 0.9995537949770634,
+        "Ln": 0.7020633698789231,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.6,
+        "Fe": 0.9999997348201092,
+        "Th": 0.9999918238885269,
+        "Al": 0.9996646498695334,
+        "Ln": 0.7582038275925842,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.7,
+        "Fe": 0.9999998007233204,
+        "Th": 0.9999938558253978,
+        "Al": 0.9997479709870917,
+        "Ln": 0.8066786301976862,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.8,
+        "Fe": 0.9999998502480927,
+        "Th": 0.9999953827852515,
+        "Al": 0.9998105940561749,
+        "Ln": 0.8473913351573645,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 7.9,
+        "Fe": 0.9999998874648379,
+        "Th": 0.9999965302639778,
+        "Al": 0.9998576590338137,
+        "Ln": 0.8807970779778788,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      },
+      {
+        "pH": 8.0,
+        "Fe": 0.9999999154323786,
+        "Th": 0.9999973925699178,
+        "Al": 0.9998930302119844,
+        "Ln": 0.907686971247699,
+        "fe_th_cut": false,
+        "al_cut_without_ln": false
+      }
+    ],
+    "reading": "Fe and Th share a broad cut near pH 4.6-5.5 that leaves Ln3+ dissolved. Al only reaches the same spec on a thin edge near pH 5.9-6.1. Operate Fe/Th and Al as two cuts."
+  },
+  "experiment_D1_cerium": {
+    "sulfate_3F_fails": {
+      "anode_v": 1.55,
+      "pH": 4.4,
+      "ce_removal": 0.9434142770987581,
+      "nd_loss": 0.0003353501304664781,
+      "passed": false,
+      "notes": "medium=H2SO4 E'=1.44 V f_eq=0.986 CE=0.977 f_ox=0.947 Ce4_ppt=0.997",
+      "passing_cells": 0
+    },
+    "sulfate_setpoint_1_55V_pH_4_2_4F": {
+      "ce_removal": 0.973366532017559,
+      "nd_loss": 0.00018940594382518605,
+      "passed": true,
+      "notes": "medium=H2SO4 E'=1.44 V f_eq=0.986 CE=0.977 f_ox=0.980 Ce4_ppt=0.993"
+    },
+    "nitrate_setpoint_1_69V_pH_4_2_8F": {
+      "ce_removal": 0.9510558922490757,
+      "nd_loss": 0.00018940594382518605,
+      "passed": true,
+      "notes": "medium=HNO3 E'=1.61 V f_eq=0.957 CE=0.562 f_ox=0.957 Ce4_ppt=0.993"
+    },
+    "passing_band_sulfate_4F": {
+      "count": 18,
+      "first": {
+        "anode_v": 1.55,
+        "pH": 3.8,
+        "ce_removal": 0.9554984344677981,
+        "nd_loss": 6.041059063825212e-05,
+        "passed": true
+      },
+      "span": {
+        "anode_v": {
+          "min": 1.55,
+          "max": 1.65
+        },
+        "pH": {
+          "min": 3.8,
+          "max": 5.0
+        }
+      }
+    },
+    "energy_kwh_per_kg_reo_50pct_CeO2_stoichiometric_85pct_CE": 0.20151214100133816,
+    "energy_kwh_per_kg_reo_50pct_CeO2_at_4F_and_2_2V": 0.6851412794045497,
+    "kill_rule": "Fail if Ce removal < 0.95 or Nd loss > 0.05.",
+    "design_choice": "Use sulfuric acid. Three faradays miss the 95% bar. Four faradays open a window. Nitric acid sits on the oxygen-evolution edge and needs about eight faradays."
+  },
+  "experiment_D1_europium": {
+    "setpoint_minus_0_55V_purged": {
+      "eu_removal": 0.9425856546324002,
+      "sm_reduction": 0.0,
+      "passed": true,
+      "notes": "E'Eu=-0.35 V f_eu_eq=1.000 CE=0.953 f_eu=0.943 f_sm=0.000e+00 O2=False"
+    },
+    "same_setpoint_air_exposed": {
+      "eu_removal": 0.0,
+      "sm_reduction": 0.0,
+      "passed": false,
+      "notes": "E'Eu=-0.35 V f_eu_eq=1.000 CE=0.953 f_eu=0.000 f_sm=0.000e+00 O2=True"
+    },
+    "passing_band_purged": {
+      "count": 4,
+      "first": {
+        "cathode_v": -0.45,
+        "eu_removal": 0.9491881760604466,
+        "sm_reduction": 0.0,
+        "passed": true
+      },
+      "span": {
+        "cathode_v": {
+          "min": -0.6,
+          "max": -0.45
+        }
+      }
+    },
+    "passing_band_air": {
+      "count": 0,
+      "first": null,
+      "span": null
+    },
+    "kill_rule": "Fail if Eu removal < 0.90 or Sm reduction > 0.01. Air exposure is an automatic fail."
+  },
+  "experiment_D4_pr_nd": {
+    "design_holdback": {
+      "beta_organic": 1.6982436524617444,
+      "beta_holdback_alone": 1.446049000265631,
+      "beta_combined": 2.4557435358497592,
+      "beats_best_single": true,
+      "delta_g_extra_kj": 0.9143051061150036
+    },
+    "weak_holdback": {
+      "beta_organic": 1.6982436524617444,
+      "beta_holdback_alone": 1.0599408102750785,
+      "beta_combined": 1.80003775303481,
+      "beats_best_single": false,
+      "delta_g_extra_kj": 0.14430437228646015
+    },
+    "kill_rule": "Fail unless combined beta exceeds the better single-ligand beta by at least 15%."
+  }
+}

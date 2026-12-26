@@ -1,0 +1,129 @@
+{
+  "status": "model balances, not plant assays",
+  "beta_per_z": 2.4557435358497592,
+  "bastnasite_stages": {
+    "heavies": 20,
+    "neodymium": 32,
+    "praseodymium": 33,
+    "residual_cerium": 45,
+    "organic_neodymium": 56,
+    "nd_without_heavies_ceiling": 0.8955223880597014
+  },
+  "magnet": {
+    "beta_per_z": 2.4557435358497592,
+    "iron": {
+      "pH": 5.0,
+      "iron_rejected_g": 659.7055046848618,
+      "iron_left_in_liquor_g": 0.2944953151381924,
+      "ree_loss_fraction": 0.0018592626790373944,
+      "dissolved_ree": {
+        "Nd": 222.58538442257466,
+        "Pr": 67.87357013782545,
+        "Dy": 15.970251797135402,
+        "Tb": 2.994422211962888
+      }
+    },
+    "tb_dy_group": {
+      "n_stages": 7,
+      "feed_stage": 3,
+      "extract_purity": 0.9998439465322132,
+      "raffinate_purity": 0.9999833878236054,
+      "extract_recovery": 0.9997455697690781,
+      "raffinate_recovery": 0.9999898119434012,
+      "extract_g": 18.96280803466358,
+      "raffinate_g": 290.46082053451784,
+      "extract_purity_ceiling": 1.0
+    },
+    "neodymium": {
+      "n_stages": 37,
+      "feed_stage": 19,
+      "extract_purity": 0.9999184180840975,
+      "raffinate_purity": 0.9993561688757873,
+      "extract_recovery": 0.9998035843119439,
+      "raffinate_recovery": 0.9997325124578254,
+      "extract_g": 222.55687322430794,
+      "raffinate_g": 67.90394729643869,
+      "extract_purity_ceiling": 0.9999783222706631
+    },
+    "dysprosium_from_terbium": {
+      "n_stages": 38,
+      "feed_stage": 20,
+      "extract_purity": 0.9999632068800238,
+      "raffinate_purity": 0.9993317655804286,
+      "extract_recovery": 0.9998746609970097,
+      "raffinate_recovery": 0.9998037628477788,
+      "extract_g": 15.967560172319255,
+      "raffinate_g": 2.9952478496796324,
+      "extract_purity_ceiling": 1.0
+    }
+  },
+  "clay": {
+    "beta_per_z": 2.4557435358497592,
+    "cerium_cake_g": 9.921177204562523,
+    "cerium_cake_purity": 0.9810998351787626,
+    "heavies": {
+      "n_stages": 16,
+      "feed_stage": 7,
+      "extract_purity": 0.9999582844018923,
+      "raffinate_purity": 0.9998350286404359,
+      "extract_recovery": 0.9998624266703414,
+      "raffinate_recovery": 0.9999499756865164,
+      "extract_g": 539.8459652605371,
+      "raffinate_g": 450.2328575311593,
+      "extract_purity_ceiling": 1.0
+    },
+    "neodymium": {
+      "n_stages": 39,
+      "feed_stage": 20,
+      "extract_purity": 0.999552549463392,
+      "raffinate_purity": 0.9999165328834974,
+      "extract_recovery": 0.9998746525189833,
+      "raffinate_recovery": 0.9997020168132457,
+      "extract_g": 180.00137397618548,
+      "raffinate_g": 270.2314835411314,
+      "extract_purity_ceiling": 0.9995873986736092
+    },
+    "praseodymium": {
+      "n_stages": 27,
+      "feed_stage": 19,
+      "extract_purity": 0.9994317189096825,
+      "raffinate_purity": 0.9999561938562791,
+      "extract_recovery": 0.9998069919259288,
+      "raffinate_recovery": 0.9998709823545239,
+      "extract_g": 50.00303113700135,
+      "raffinate_g": 220.22845239628606,
+      "extract_purity_ceiling": 0.9995489526519519
+    },
+    "yttrium_group_cut": {
+      "n_stages": 34,
+      "feed_stage": 18,
+      "extract_purity": 0.9999365280013661,
+      "raffinate_purity": 0.9993846643177914,
+      "extract_recovery": 0.9997408746953791,
+      "raffinate_recovery": 0.9998492346971666,
+      "extract_g": 379.8536868486348,
+      "raffinate_g": 159.99227840038822,
+      "extract_purity_ceiling": 1.0
+    },
+    "tb_dy": {
+      "n_stages": null,
+      "feed_stage": null,
+      "extract_purity_ceiling": 0.998360904391481,
+      "reason": "heavier ions that extract with the target cap the purity"
+    },
+    "erbium_group": {
+      "n_stages": 36,
+      "feed_stage": 17,
+      "extract_purity": 0.9993322097490124,
+      "raffinate_purity": 0.9999547626698235,
+      "extract_recovery": 0.9997588095983678,
+      "raffinate_recovery": 0.9998747067355422,
+      "extract_g": 60.014243886359004,
+      "raffinate_g": 319.83944295217225,
+      "extract_purity_ceiling": 1.0
+    },
+    "yttrium_holmium_g": 319.83944295217225,
+    "yttrium_holmium_y_fraction": 0.9686331502183321,
+    "yttrium_holmium_not_split": true
+  }
+}

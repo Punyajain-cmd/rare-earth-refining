@@ -1,0 +1,104 @@
+{
+  "status": "model balances, not plant assays",
+  "bastnasite_combined_beta": {
+    "beta_per_z": 2.4557435358497592,
+    "cerium_gate_passed": true,
+    "cerium_removal": 0.973366532017559,
+    "other_ree_loss_to_cake": 0.00018940594382518605,
+    "cerium_cake_g": 478.0193748460285,
+    "cerium_cake_purity": 0.9997983185818815,
+    "filtrate_g": 521.9806251539716,
+    "heavies": {
+      "n_stages": 20,
+      "feed_stage": 9,
+      "extract_purity": 0.999821874680801,
+      "raffinate_purity": 0.9999951524874264,
+      "extract_recovery": 0.9998240770169982,
+      "raffinate_recovery": 0.9999950917859691,
+      "extract_g": 13.997379149145333,
+      "raffinate_g": 507.9832460017104,
+      "extract_purity_ceiling": 1.0
+    },
+    "neodymium": {
+      "n_stages": 32,
+      "feed_stage": 19,
+      "extract_purity": 0.999314644146476,
+      "raffinate_purity": 0.9999393586293088,
+      "extract_recovery": 0.9998039103982302,
+      "raffinate_recovery": 0.999787979671555,
+      "extract_g": 120.03351788232843,
+      "raffinate_g": 387.94972810748806,
+      "extract_purity_ceiling": 0.9999794756475265
+    },
+    "praseodymium": {
+      "n_stages": 33,
+      "feed_stage": 19,
+      "extract_purity": 0.9990914310959298,
+      "raffinate_purity": 0.9999755939243461,
+      "extract_recovery": 0.9998037783580965,
+      "raffinate_recovery": 0.9998869214396992,
+      "extract_g": 42.94264846356031,
+      "raffinate_g": 345.00707963087035,
+      "extract_purity_ceiling": 0.9994520673933804
+    },
+    "residual_cerium": {
+      "n_stages": 45,
+      "feed_stage": 21,
+      "extract_purity": 0.9990191387061655,
+      "raffinate_purity": 0.9999968521379667,
+      "extract_recovery": 0.9999200031748137,
+      "raffinate_recovery": 0.9999613697960203,
+      "extract_g": 13.07332091986506,
+      "raffinate_g": 331.93375870140477,
+      "extract_purity_ceiling": 0.9993557541888252
+    },
+    "lanthanum_raffinate_g": 331.93375870140477,
+    "lanthanum_purity": 0.9999968521379667,
+    "nd_cut_without_removing_heavies": {
+      "n_stages": null,
+      "feed_stage": null,
+      "extract_purity_ceiling": 0.8955223880597014,
+      "reason": "heavier ions that extract with the target cap the purity"
+    }
+  },
+  "bastnasite_organic_beta": {
+    "beta_per_z": 1.6982436524617444,
+    "neodymium_stages": 56,
+    "praseodymium_stages": 57,
+    "heavies_stages": 32
+  },
+  "magnet_iron_split": {
+    "pH": 4.5,
+    "iron_rejected_g": 658.7728866318354,
+    "iron_left_in_liquor_g": 1.2271133681646234,
+    "ree_loss_fraction": 0.00044620502293652266,
+    "dissolved_ree": {
+      "Nd": 222.90049627988515,
+      "Pr": 67.96965805844032,
+      "Dy": 15.992860719633015,
+      "Tb": 2.9986613849311903
+    }
+  },
+  "kinetic": {
+    "Gd/Yb": {
+      "pair": "Gd/Yb",
+      "kex_ratio": 25.319148936170215,
+      "aqua_half_time_s": 5.824766223192818e-10,
+      "apparent_beta_at_half_load": 18.5150459740081,
+      "apparent_beta_when_slow_is_99pct": 1.0101010101010102,
+      "kinetic_advantage": true,
+      "operable_on_aqua_ions": false,
+      "requirement": "A ligand must slow both exchanges by the same large factor into milliseconds or seconds. The aqua-ion half-time is not a contactor setting."
+    },
+    "Tb/Dy": {
+      "pair": "Tb/Dy",
+      "kex_ratio": 1.2857142857142858,
+      "aqua_half_time_s": 1.2421992483153142e-09,
+      "apparent_beta_at_half_load": 1.1998018497146248,
+      "apparent_beta_when_slow_is_99pct": 1.0073912163684045,
+      "kinetic_advantage": false,
+      "operable_on_aqua_ions": false,
+      "requirement": "A ligand must slow both exchanges by the same large factor into milliseconds or seconds. The aqua-ion half-time is not a contactor setting."
+    }
+  }
+}

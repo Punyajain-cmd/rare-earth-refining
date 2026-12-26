@@ -1,0 +1,146 @@
+{
+  "status": "model design targets, not measured membrane or ligand data",
+  "dehydration": [
+    {
+      "pair": "Pr/Nd",
+      "gap_kj": 30.0,
+      "beta_at_2pct": 1.2738416721823915,
+      "fenske_at_2pct": 57.07182769985053,
+      "beta_at_8pct": 2.633066385576218,
+      "fenske_at_8pct": 14.267956924962633,
+      "beta_at_14pct": 5.442621906828874,
+      "fenske_at_14pct": 8.15311824283579,
+      "fraction_for_beta_5": 0.13299091422211912
+    },
+    {
+      "pair": "Tb/Dy",
+      "gap_kj": 8.0,
+      "beta_at_2pct": 1.0666717351968784,
+      "fenske_at_2pct": 214.01935387443942,
+      "beta_at_8pct": 1.2945628770540902,
+      "fenske_at_8pct": 53.50483846860989,
+      "beta_at_14pct": 1.571142261810509,
+      "fenske_at_14pct": 30.574193410634212,
+      "fraction_for_beta_5": 0.4987159283329467
+    },
+    {
+      "pair": "Dy/Ho",
+      "gap_kj": 56.0,
+      "beta_at_2pct": 1.571142261810509,
+      "fenske_at_2pct": 30.574193410634212,
+      "beta_at_8pct": 6.093433039947682,
+      "fenske_at_8pct": 7.643548352658554,
+      "beta_at_14pct": 23.632440622874796,
+      "fenske_at_14pct": 4.367741915804888,
+      "fraction_for_beta_5": 0.07124513261899239
+    },
+    {
+      "pair": "Y/Ho",
+      "gap_kj": 40.0,
+      "beta_at_2pct": 1.3808736303887497,
+      "fenske_at_2pct": 42.803870774887905,
+      "beta_at_8pct": 3.6359319389052156,
+      "fenske_at_8pct": 10.700967693721976,
+      "beta_at_14pct": 9.573650168574291,
+      "fenske_at_14pct": 6.114838682126842,
+      "fraction_for_beta_5": 0.09974318566658934
+    },
+    {
+      "pair": "Y/Dy",
+      "gap_kj": -16.0,
+      "beta_at_2pct": 1.1377885906679195,
+      "fenske_at_2pct": 107.00967693721971,
+      "beta_at_8pct": 1.6758930426465637,
+      "fenske_at_8pct": 26.75241923430494,
+      "beta_at_14pct": 2.468488006847042,
+      "fenske_at_14pct": 15.28709670531711,
+      "fraction_for_beta_5": 0.24935796416647335
+    },
+    {
+      "pair": "Y/Er",
+      "gap_kj": 54.0,
+      "beta_at_2pct": 1.5459940351259587,
+      "fenske_at_2pct": 31.70657094436141,
+      "beta_at_8pct": 5.712566330280611,
+      "fenske_at_8pct": 7.9266427360903515,
+      "beta_at_14pct": 21.108369978411268,
+      "fenske_at_14pct": 4.529510134908772,
+      "fraction_for_beta_5": 0.07388384123451062
+    },
+    {
+      "pair": "Sm/Eu",
+      "gap_kj": 52.0,
+      "beta_at_2pct": 1.52124833933931,
+      "fenske_at_2pct": 32.926054442221464,
+      "beta_at_8pct": 5.355505486630548,
+      "fenske_at_8pct": 8.231513610555366,
+      "beta_at_14pct": 18.853883534746533,
+      "fenske_at_14pct": 4.703722063174494,
+      "fraction_for_beta_5": 0.07672552743583795
+    },
+    {
+      "pair": "Gd/Tb",
+      "gap_kj": 42.0,
+      "beta_at_2pct": 1.4033358923967043,
+      "fenske_at_2pct": 40.76559121417895,
+      "beta_at_8pct": 3.878345830329777,
+      "fenske_at_8pct": 10.191397803544739,
+      "beta_at_14pct": 10.718436306754365,
+      "fenske_at_14pct": 5.823655887739849,
+      "fraction_for_beta_5": 0.09499351015865651
+    }
+  ],
+  "kinetic_ligand": {
+    "Gd/Yb_1s": {
+      "pair": "Gd/Yb",
+      "contact_s": 1.0,
+      "slowdown_factor": 1716807098.6578665,
+      "apparent_beta": 18.5150459740081,
+      "preserves_rate_ratio": true,
+      "operable": true
+    },
+    "Gd/Yb_10s": {
+      "pair": "Gd/Yb",
+      "contact_s": 10.0,
+      "slowdown_factor": 17168070986.578665,
+      "apparent_beta": 18.5150459740081,
+      "preserves_rate_ratio": true,
+      "operable": true
+    },
+    "Tb/Dy_1s": {
+      "pair": "Tb/Dy",
+      "contact_s": 1.0,
+      "slowdown_factor": 805023832.8160416,
+      "apparent_beta": 1.1998018497146248,
+      "preserves_rate_ratio": true,
+      "operable": false
+    }
+  },
+  "cerium_finish": {
+    "feed_ce_g": 491.0,
+    "residual_limit_g": 1.0,
+    "nd_loss_limit": 0.005,
+    "passing_count": 10,
+    "chosen": {
+      "anode_v": 1.62,
+      "pH": 4.8,
+      "equivalents": 8,
+      "removal": 0.9981850416348332,
+      "nd_loss": 0.0010508097522784869,
+      "cerium_left_g": 0.8911445572968808,
+      "passed_finish": true,
+      "notes": "medium=H2SO4 E'=1.44 V f_eq=0.999 CE=0.881 f_ox=0.999 Ce4_ppt=0.999"
+    },
+    "energy_kwh_per_kg_reo": 1.3456174727505361,
+    "lowest_residual": {
+      "anode_v": 1.65,
+      "pH": 5.0,
+      "equivalents": 12,
+      "removal": 0.9992507684220879,
+      "nd_loss": 0.0018592626790373944,
+      "cerium_left_g": 0.3678727047548256,
+      "passed_finish": true,
+      "notes": "medium=H2SO4 E'=1.44 V f_eq=1.000 CE=0.777 f_ox=1.000 Ce4_ppt=1.000"
+    }
+  }
+}

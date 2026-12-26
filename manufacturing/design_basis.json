@@ -1,0 +1,77 @@
+{
+  "status": "design basis from stated assumptions and literature, not plant measurements",
+  "batch": {
+    "reo_kg": 1.0,
+    "ore_grade_assumption": 0.06,
+    "concentrate_grade_assumption": 0.6,
+    "ore_kg": 16.666666666666668,
+    "concentrate_kg": 1.6666666666666667,
+    "leach_liquid_to_solid": 8.0,
+    "leach_liquid_kg": 13.333333333333334,
+    "sulfuric_acid_mol_per_l": 1.5,
+    "sulfuric_acid_kg": 1.9616,
+    "oxalic_acid_dihydrate_kg_order": 1.1346299999999998
+  },
+  "comminution": {
+    "crusher_gape_mm": 80,
+    "crusher_width_mm": 120,
+    "crusher_closed_side_mm": 12,
+    "nip_angle_deg": 22,
+    "mill_inside_diameter_m": 0.3,
+    "mill_inside_length_m": 0.4,
+    "mill_critical_rpm": 77.22888060822842,
+    "mill_operating_rpm": 57.92166045617132,
+    "ball_charge_kg": 44.53207586463532,
+    "bond_work_index_kwh_per_t_literature": 6.96,
+    "grind_energy_kwh": 0.12335595967355992,
+    "screen_aperture_um": 75,
+    "leach_p80_um": 75.0
+  },
+  "vessels": {
+    "dirty_tank_working_l": 13.043478260869566,
+    "dirty_tank_total_l": 18.63354037267081,
+    "dirty_tank_diameter_m": 0.32,
+    "dirty_tank_straight_side_m": 0.28,
+    "leach_temperature_c": 50,
+    "leach_heat_kj": 1393.3333333333333,
+    "heater_kw": 1.0,
+    "filter_area_m2": 0.058333333333333334,
+    "filter_diameter_m": 0.27252946038220865,
+    "clean_tank_working_l": 20.0
+  },
+  "cerium_cell": {
+    "cerium_mol": 3.5042393445430924,
+    "faradays_per_mol": 8.0,
+    "charge_c": 2704861.5753290127,
+    "current_a": 25.0,
+    "electrolysis_h": 30.054017503655697,
+    "anode_area_m2": 0.1,
+    "anode_v_vs_she": 1.62,
+    "precipitation_pH": 4.8,
+    "cell_voltage_v": 2.2
+  },
+  "separation": {
+    "method": "one mixer-settler, batch countercurrent",
+    "stages_heavies": 20,
+    "stages_nd": 32,
+    "stages_pr": 33,
+    "feed_stage_heavies": 9,
+    "feed_stage_nd": 19,
+    "feed_stage_pr": 19,
+    "settler_area_m2": 0.05555555555555555,
+    "settling_velocity_m_s_assumption": 0.0004,
+    "rejected_column_height_m_at_literature_hets": 31.349999999999998,
+    "literature_hets_m": 0.95
+  },
+  "heat": {
+    "calcine_dry_c": 120,
+    "calcine_decompose_c": 450,
+    "calcine_oxide_c": 900,
+    "calcine_hold_h": 2,
+    "afterburner_c": 800,
+    "hadfield_solution_c": 1050,
+    "shaft_austenitize_c": 850,
+    "shaft_temper_c": 580,
+    "heat_treat_furnace_max_c": 1150
+  }
+}

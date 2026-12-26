@@ -1,0 +1,378 @@
+{
+  "elements": [
+    {
+      "symbol": "La",
+      "z": 57,
+      "r_cn8_A": 1.16,
+      "r_cn9_A": 1.216,
+      "hydration_enthalpy_kj": 3278.0,
+      "water_cn": "9",
+      "kex_1e8_s": null,
+      "mu_eff": 0.0
+    },
+    {
+      "symbol": "Ce",
+      "z": 58,
+      "r_cn8_A": 1.143,
+      "r_cn9_A": 1.196,
+      "hydration_enthalpy_kj": 3326.0,
+      "water_cn": "9",
+      "kex_1e8_s": null,
+      "mu_eff": 2.54
+    },
+    {
+      "symbol": "Pr",
+      "z": 59,
+      "r_cn8_A": 1.126,
+      "r_cn9_A": 1.179,
+      "hydration_enthalpy_kj": 3373.0,
+      "water_cn": "9",
+      "kex_1e8_s": null,
+      "mu_eff": 3.58
+    },
+    {
+      "symbol": "Nd",
+      "z": 60,
+      "r_cn8_A": 1.109,
+      "r_cn9_A": 1.163,
+      "hydration_enthalpy_kj": 3403.0,
+      "water_cn": "9 / 8-9",
+      "kex_1e8_s": null,
+      "mu_eff": 3.62
+    },
+    {
+      "symbol": "Pm",
+      "z": 61,
+      "r_cn8_A": 1.093,
+      "r_cn9_A": 1.144,
+      "hydration_enthalpy_kj": 3427.0,
+      "water_cn": "8-9",
+      "kex_1e8_s": null,
+      "mu_eff": 2.68
+    },
+    {
+      "symbol": "Sm",
+      "z": 62,
+      "r_cn8_A": 1.079,
+      "r_cn9_A": 1.132,
+      "hydration_enthalpy_kj": 3449.0,
+      "water_cn": "8-9",
+      "kex_1e8_s": null,
+      "mu_eff": 1.55
+    },
+    {
+      "symbol": "Eu",
+      "z": 63,
+      "r_cn8_A": 1.066,
+      "r_cn9_A": 1.12,
+      "hydration_enthalpy_kj": 3501.0,
+      "water_cn": "8-9",
+      "kex_1e8_s": null,
+      "mu_eff": 3.45
+    },
+    {
+      "symbol": "Gd",
+      "z": 64,
+      "r_cn8_A": 1.053,
+      "r_cn9_A": 1.107,
+      "hydration_enthalpy_kj": 3517.0,
+      "water_cn": "8-9",
+      "kex_1e8_s": 11.9,
+      "mu_eff": 7.94
+    },
+    {
+      "symbol": "Tb",
+      "z": 65,
+      "r_cn8_A": 1.04,
+      "r_cn9_A": 1.095,
+      "hydration_enthalpy_kj": 3559.0,
+      "water_cn": "8-9",
+      "kex_1e8_s": 5.58,
+      "mu_eff": 9.7
+    },
+    {
+      "symbol": "Dy",
+      "z": 66,
+      "r_cn8_A": 1.027,
+      "r_cn9_A": 1.083,
+      "hydration_enthalpy_kj": 3567.0,
+      "water_cn": "8",
+      "kex_1e8_s": 4.34,
+      "mu_eff": 10.6
+    },
+    {
+      "symbol": "Ho",
+      "z": 67,
+      "r_cn8_A": 1.015,
+      "r_cn9_A": 1.072,
+      "hydration_enthalpy_kj": 3623.0,
+      "water_cn": "8",
+      "kex_1e8_s": 2.14,
+      "mu_eff": 10.6
+    },
+    {
+      "symbol": "Er",
+      "z": 68,
+      "r_cn8_A": 1.004,
+      "r_cn9_A": 1.062,
+      "hydration_enthalpy_kj": 3637.0,
+      "water_cn": "8",
+      "kex_1e8_s": 1.33,
+      "mu_eff": 9.6
+    },
+    {
+      "symbol": "Tm",
+      "z": 69,
+      "r_cn8_A": 0.994,
+      "r_cn9_A": 1.052,
+      "hydration_enthalpy_kj": 3664.0,
+      "water_cn": "8",
+      "kex_1e8_s": 0.91,
+      "mu_eff": 7.6
+    },
+    {
+      "symbol": "Yb",
+      "z": 70,
+      "r_cn8_A": 0.985,
+      "r_cn9_A": 1.042,
+      "hydration_enthalpy_kj": 3706.0,
+      "water_cn": "8",
+      "kex_1e8_s": 0.47,
+      "mu_eff": 4.5
+    },
+    {
+      "symbol": "Lu",
+      "z": 71,
+      "r_cn8_A": 0.977,
+      "r_cn9_A": 1.032,
+      "hydration_enthalpy_kj": 3722.0,
+      "water_cn": "8",
+      "kex_1e8_s": null,
+      "mu_eff": 0.0
+    }
+  ],
+  "neighbors": [
+    {
+      "pair": "La/Ce",
+      "delta_r_cn8_A": 0.016999999999999904,
+      "delta_hydration_kj": 48.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.4729388714143805,
+      "beta_if_8pct_hydration": 4.7069425116019925
+    },
+    {
+      "pair": "Ce/Pr",
+      "delta_r_cn8_A": 0.017000000000000126,
+      "delta_hydration_kj": 47.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.4611031434651474,
+      "beta_if_8pct_hydration": 4.557466661795985
+    },
+    {
+      "pair": "Pr/Nd",
+      "delta_r_cn8_A": 0.016999999999999904,
+      "delta_hydration_kj": 30.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.2738416721823915,
+      "beta_if_8pct_hydration": 2.633066385576218
+    },
+    {
+      "pair": "Nd/Pm",
+      "delta_r_cn8_A": 0.016000000000000014,
+      "delta_hydration_kj": 24.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.2136469302949604,
+      "beta_if_8pct_hydration": 2.169548918923469
+    },
+    {
+      "pair": "Pm/Sm",
+      "delta_r_cn8_A": 0.014000000000000012,
+      "delta_hydration_kj": 22.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.1942208930353584,
+      "beta_if_8pct_hydration": 2.0339424467106832
+    },
+    {
+      "pair": "Sm/Eu",
+      "delta_r_cn8_A": 0.0129999999999999,
+      "delta_hydration_kj": 52.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.52124833933931,
+      "beta_if_8pct_hydration": 5.355505486630548
+    },
+    {
+      "pair": "Eu/Gd",
+      "delta_r_cn8_A": 0.013000000000000123,
+      "delta_hydration_kj": 16.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.1377885906679195,
+      "beta_if_8pct_hydration": 1.6758930426465637
+    },
+    {
+      "pair": "Gd/Tb",
+      "delta_r_cn8_A": 0.0129999999999999,
+      "delta_hydration_kj": 42.0,
+      "kex_ratio": 2.132616487455197,
+      "beta_if_2pct_hydration": 1.4033358923967043,
+      "beta_if_8pct_hydration": 3.878345830329777
+    },
+    {
+      "pair": "Tb/Dy",
+      "delta_r_cn8_A": 0.013000000000000123,
+      "delta_hydration_kj": 8.0,
+      "kex_ratio": 1.2857142857142858,
+      "beta_if_2pct_hydration": 1.0666717351968784,
+      "beta_if_8pct_hydration": 1.2945628770540902
+    },
+    {
+      "pair": "Dy/Ho",
+      "delta_r_cn8_A": 0.01200000000000001,
+      "delta_hydration_kj": 56.0,
+      "kex_ratio": 2.02803738317757,
+      "beta_if_2pct_hydration": 1.571142261810509,
+      "beta_if_8pct_hydration": 6.093433039947682
+    },
+    {
+      "pair": "Ho/Er",
+      "delta_r_cn8_A": 0.010999999999999899,
+      "delta_hydration_kj": 14.0,
+      "kex_ratio": 1.6090225563909775,
+      "beta_if_2pct_hydration": 1.1195767672750212,
+      "beta_if_8pct_hydration": 1.571142261810509
+    },
+    {
+      "pair": "Er/Tm",
+      "delta_r_cn8_A": 0.010000000000000009,
+      "delta_hydration_kj": 27.0,
+      "kex_ratio": 1.4615384615384617,
+      "beta_if_2pct_hydration": 1.2433800847391592,
+      "beta_if_8pct_hydration": 2.390097556645044
+    },
+    {
+      "pair": "Tm/Yb",
+      "delta_r_cn8_A": 0.009000000000000008,
+      "delta_hydration_kj": 42.0,
+      "kex_ratio": 1.9361702127659577,
+      "beta_if_2pct_hydration": 1.4033358923967043,
+      "beta_if_8pct_hydration": 3.878345830329777
+    },
+    {
+      "pair": "Yb/Lu",
+      "delta_r_cn8_A": 0.008000000000000007,
+      "delta_hydration_kj": 16.0,
+      "kex_ratio": null,
+      "beta_if_2pct_hydration": 1.1377885906679195,
+      "beta_if_8pct_hydration": 1.6758930426465637
+    }
+  ],
+  "cascade": [
+    {
+      "beta": 1.2,
+      "delta_g_kj": 0.4519673048540948,
+      "fenske_min_stages": 75.76454370071029
+    },
+    {
+      "beta": 1.4,
+      "delta_g_kj": 0.834100216222821,
+      "fenske_min_stages": 41.053935670917795
+    },
+    {
+      "beta": 1.5,
+      "delta_g_kj": 1.0051305799847015,
+      "fenske_min_stages": 34.06830644873178
+    },
+    {
+      "beta": 1.7,
+      "delta_g_kj": 1.3154046330519447,
+      "fenske_min_stages": 26.032367348791357
+    },
+    {
+      "beta": 2.0,
+      "delta_g_kj": 1.7182820757664836,
+      "fenske_min_stages": 19.928681735584835
+    },
+    {
+      "beta": 3.0,
+      "delta_g_kj": 2.7234126557511855,
+      "fenske_min_stages": 12.573598256436544
+    },
+    {
+      "beta": 5.0,
+      "delta_g_kj": 3.9897274266635736,
+      "fenske_min_stages": 8.58281605682177
+    },
+    {
+      "beta": 10.0,
+      "delta_g_kj": 5.708009502430058,
+      "fenske_min_stages": 5.999130976451964
+    }
+  ],
+  "redox": {
+    "Ce4+/Ce3+": {
+      "E_V": 1.72,
+      "medium": "acidic aqueous",
+      "stable_in_water": true
+    },
+    "Pr4+/Pr3+": {
+      "E_V": 3.2,
+      "medium": "acidic aqueous",
+      "stable_in_water": false
+    },
+    "Tb4+/Tb3+": {
+      "E_V": 3.1,
+      "medium": "acidic aqueous",
+      "stable_in_water": false
+    },
+    "Eu3+/Eu2+": {
+      "E_V": -0.35,
+      "medium": "acidic aqueous",
+      "stable_in_water": true
+    },
+    "Yb3+/Yb2+": {
+      "E_V": -1.15,
+      "medium": "acidic aqueous",
+      "stable_in_water": false
+    },
+    "Sm3+/Sm2+": {
+      "E_V": -1.56,
+      "medium": "acidic aqueous",
+      "stable_in_water": false
+    }
+  },
+  "valence_radii_cn8": {
+    "Ce4+": 0.97,
+    "Eu2+": 1.25,
+    "Yb2+": 1.14,
+    "Sm2+": 1.22
+  },
+  "industrial_baseline": {
+    "extractants": [
+      "D2EHPA / P204",
+      "HEHEHP / P507 / PC88A",
+      "Cyanex 272",
+      "TBP",
+      "Aliquat 336"
+    ],
+    "neighbor_beta_typical": [
+      1.2,
+      3.2
+    ],
+    "hard_pairs": {
+      "Pr/Nd": 1.4,
+      "Gd/Eu": 1.5,
+      "Lu/Yb": 1.6,
+      "Nd/Pr_P507_example": 1.7
+    },
+    "high_purity_stages": "dozens to hundreds of mixer-settlers",
+    "example_pr_nd_stages_at_beta_1_70": 62
+  },
+  "pr_nd_example": {
+    "beta": 1.7,
+    "delta_g_kj": 1.3154046330519447,
+    "fenske_min_stages_99_9": 26.032367348791357,
+    "fenske_min_stages_99_99": 34.71447420501874
+  },
+  "design_rule": {
+    "statement": "A neighboring-pair process that samples only a few percent of the hydration-enthalpy difference stays in the industrial beta range. New techniques must raise the sampled residual, change valence, or separate on kinetics rather than equilibrium radius trends."
+  }
+}
