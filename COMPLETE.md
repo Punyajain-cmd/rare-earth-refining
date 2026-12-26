@@ -1,8 +1,8 @@
 # Completion state
 
-The design project is complete as a first-principles package: three feeds, the separation rules, the machines, the heat treatment, the batch sheets, and the STEP models.
+The design project is complete as a first-principles package: five feeds, the separation rules, the machines, the heat treatment, the batch sheets, the safety limits, and the STEP models.
 
-It is not a commissioned plant. No ore, clay, or magnet lot has been processed, and no cell has been run. Those measurements cannot be written in from the model.
+It is not a commissioned plant. No ore, clay, magnet, monazite, or xenotime lot has been processed, and no cell has been run. Those measurements cannot be written in from the model.
 
 ## Finished feeds
 
@@ -14,7 +14,7 @@ It is not a commissioned plant. No ore, clay, or magnet lot has been processed, 
 | Monazite | `PHOSPHATE.md` | La, Ce, Pr, Nd oxides and one mixed heavy oxide, after the thorium cake |
 | Xenotime | `PHOSPHATE.md` | Heavy-group oxides and a Y/Ho pair unless the dehydration cell passes |
 
-Oxide is the product of the three separation lines. Metal is a separate finish in `METAL.md`: dry fluoride, then calcium reduction in a CaCl2 flux at 850 °C. Aqueous electrowinning is not used. The metal machines are designed. No metal lot has been made.
+Oxide is the product of the five separation lines. Metal is a separate finish in `METAL.md`: dry fluoride, then calcium reduction in a CaCl2 flux at 850 °C. Aqueous electrowinning is not used. The metal machines are designed. No metal lot has been made.
 
 ## What a measurement can still change
 
@@ -27,6 +27,6 @@ Oxide is the product of the three separation lines. Metal is a separate finish i
 - Fluoride dryness and metal assays
 - Clay terbium/dysprosium purity, currently capped at 99.84% by yttrium bleed
 - Phosphate-crack recovery and residual phosphate
-- Monazite lanthanum purity after the 8-faraday finish. The 4-faraday raffinate is 95.0% and is not a lanthanum product
+- Monazite lanthanum purity. The 4-faraday raffinate is 95.0%. The 8-faraday finish model raises it to 99.65%, still short of 99.9%
 
 Until those exist, product claims stay inside the model limits written in the feed documents.

@@ -4,6 +4,9 @@
   "thorium_removed_before_cascade": true,
   "monazite": {
     "beta_per_z": 2.4557435358497592,
+    "finish": false,
+    "cerium_removal": 0.973366532017559,
+    "cerium_left_g": 12.517729951747288,
     "cerium_cake_g": 457.58265519848004,
     "cerium_cake_purity": 0.9997806185416189,
     "heavies": {
@@ -41,6 +44,49 @@
     },
     "lanthanum_raffinate_g": 252.46724219999084,
     "lanthanum_purity": 0.9504383225462761
+  },
+  "monazite_finish": {
+    "beta_per_z": 2.4557435358497592,
+    "finish": true,
+    "cerium_removal": 0.9981850416348332,
+    "cerium_left_g": 0.8530304316283788,
+    "cerium_cake_g": 469.7038987370792,
+    "cerium_cake_purity": 0.9988142973260281,
+    "heavies": {
+      "n_stages": 17,
+      "feed_stage": 9,
+      "extract_purity": 0.9992529792930053,
+      "raffinate_purity": 0.9999833026045535,
+      "extract_recovery": 0.9998900812122056,
+      "raffinate_recovery": 0.9998864612197249,
+      "extract_g": 69.97102689343536,
+      "raffinate_g": 460.32507436594204,
+      "extract_purity_ceiling": 1.0
+    },
+    "neodymium": {
+      "n_stages": 33,
+      "feed_stage": 19,
+      "extract_purity": 0.9996063078542705,
+      "raffinate_purity": 0.9998853363846001,
+      "extract_recovery": 0.9998037784337851,
+      "raffinate_recovery": 0.999769923945946,
+      "extract_g": 169.80263487211488,
+      "raffinate_g": 290.5224394799127,
+      "extract_purity_ceiling": 0.9999547274389211
+    },
+    "praseodymium": {
+      "n_stages": 27,
+      "feed_stage": 19,
+      "extract_purity": 0.9990071404994416,
+      "raffinate_purity": 0.9999599789366599,
+      "extract_recovery": 0.999806991925929,
+      "raffinate_recovery": 0.9997939954729325,
+      "extract_g": 49.92823391542906,
+      "raffinate_g": 240.59420555489442,
+      "extract_purity_ceiling": 0.9993327066639839
+    },
+    "lanthanum_raffinate_g": 240.59420555489442,
+    "lanthanum_purity": 0.9964766610402684
   },
   "xenotime": {
     "beta_per_z": 2.4557435358497592,

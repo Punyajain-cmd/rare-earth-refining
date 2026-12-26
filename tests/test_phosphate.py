@@ -17,9 +17,13 @@ def main() -> None:
     assert abs(sum(XENOTIME_REO_G.values()) - 1000.0) < 1e-9
     balance = json.loads((ROOT / "experiments" / "results" / "phosphate_balance.json").read_text(encoding="utf-8"))
     monazite = balance["monazite"]
+    finish = balance["monazite_finish"]
     xenotime = balance["xenotime"]
     assert monazite["neodymium"]["extract_purity"] > 0.999
     assert monazite["lanthanum_purity"] < 0.99
+    assert finish["cerium_left_g"] < 1.0
+    assert finish["lanthanum_purity"] > 0.99
+    assert finish["lanthanum_purity"] < 0.999
     assert xenotime["yttrium_holmium_not_split"] is True
     assert xenotime["yttrium_holmium_y_fraction"] < 0.97
     assert xenotime["cerium_cake_purity"] < 0.999

@@ -26,17 +26,19 @@ After dissolution, drop thorium before the rare-earth cascade. The thorium cake 
 
 ## Monazite separation, 1 kg oxide
 
-The cascade balance uses the 4-faraday cerium gate, the same model used for the bastnäsite closeout.
+The 4-faraday gate is the kill test. It leaves 12.5 g of cerium, and the lanthanum raffinate is then 95.0%. That raffinate is not a product.
+
+The plant setpoint is the 8-faraday finish at 1.62 V and pH 4.8, 28.8 h at 25 A. The model then leaves 0.85 g of cerium.
 
 | Product | Model mass | Model purity | Stages |
 | --- | --- | --- | --- |
-| Cerium cake | 458 g | 99.98% Ce | electrochemical |
+| Cerium cake | 470 g | 99.88% Ce | electrochemical |
 | Heavy group | 70.0 g | 99.93% as a group | 17 |
 | Neodymium | 170 g | 99.96% | 33 |
-| Praseodymium | 50.0 g | 99.90% | 33 |
-| Lanthanum raffinate | 252 g | 95.0% | not a 99.9% product on this gate |
+| Praseodymium | 49.9 g | 99.90% | 27 |
+| Lanthanum raffinate | 241 g | 99.65% | not a 99.9% product |
 
-The lanthanum raffinate is 95.0% because the 4-faraday gate leaves cerium in that liquor. Do not call it lanthanum oxide. Run the 8-faraday finish at 1.62 V and pH 4.8 before the cascade, the same finish used on bastnäsite. On the design cerium mass that finish is 28.8 h at 25 A. Re-assay lanthanum after the finish. Europium is 2 g per kg and leaves with the heavy oxide. No europium cell.
+The finish raises lanthanum from 95.0% to 99.65%. That is still short of 99.9%. Do not claim 99.9% lanthanum oxide from this monazite model. Re-assay the raffinate. A further lanthanum polish is a measurement decision, not a stage already designed here. Europium is 2 g per kg and leaves with the heavy oxide. No europium cell.
 
 ## Xenotime separation, 1 kg oxide
 

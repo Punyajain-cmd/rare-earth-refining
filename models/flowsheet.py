@@ -187,14 +187,19 @@ def magnet_train(beta_per_z: float = 2.46, pH: float = 5.0) -> dict:
     }
 
 
-def monazite_train(beta_per_z: float = 2.46) -> dict:
+def monazite_train(beta_per_z: float = 2.46, finish: bool = False) -> dict:
     """1 kg monazite REO after the phosphate crack and the thorium cake.
 
     Thorium is removed before this balance. The cascade starts on the rare-earth
     liquor, then follows the bastnäsite cut order: cerium, heavies, neodymium,
-    praseodymium.
+    praseodymium. The 4-faraday gate is the kill test. The 8-faraday finish is
+    the plant setpoint, because the kill-test filtrate leaves lanthanum short of
+    99.9%.
     """
-    gate = cerium_gate(1.55, 4.2, medium="H2SO4", equivalents=4.0)
+    if finish:
+        gate = cerium_gate(1.62, 4.8, medium="H2SO4", equivalents=8.0)
+    else:
+        gate = cerium_gate(1.55, 4.2, medium="H2SO4", equivalents=4.0)
     cake, filtrate = cerium_split(MONAZITE_REO_G, gate.removal, gate.co_loss)
     heavies = _cut(filtrate, beta_per_z, light_z=60, heavy_z=62, extract_elements=HEAVY)
     lights = _stream_after(heavies)
@@ -204,6 +209,9 @@ def monazite_train(beta_per_z: float = 2.46) -> dict:
     after_pr = _stream_after(praseodymium)
     return {
         "beta_per_z": beta_per_z,
+        "finish": finish,
+        "cerium_removal": gate.removal,
+        "cerium_left_g": MONAZITE_REO_G["Ce"] * (1.0 - gate.removal),
         "cerium_cake_g": sum(cake.values()),
         "cerium_cake_purity": purity_of(cake, "Ce"),
         "heavies": _public(heavies),

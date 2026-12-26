@@ -111,7 +111,7 @@ Cerium(IV)/cerium(III) formal potentials: 1.44 V in 1 mol/L sulfuric acid, 1.61 
 
 ## File index
 
-The full file list, including the batch plant and STEP models, is `INDEX.md`. Phosphate feeds are in `PHOSPHATE.md`. On the 4-faraday monazite balance the lanthanum raffinate is 95.0% and is not a lanthanum product.
+The full file list, including the batch plant and STEP models, is `INDEX.md`. Phosphate feeds are in `PHOSPHATE.md`. On the 4-faraday monazite balance the lanthanum raffinate is 95.0%. The 8-faraday finish raises it to 99.65%, still short of 99.9%.
 
 | File | What it is |
 | --- | --- |

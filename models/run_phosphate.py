@@ -14,8 +14,10 @@ from opposing import effective_beta
 
 def main() -> None:
     beta = effective_beta()["beta_combined"]
-    print("monazite train...")
-    monazite = monazite_train(beta)
+    print("monazite kill-test train...")
+    monazite = monazite_train(beta, finish=False)
+    print("monazite finish train...")
+    monazite_finish = monazite_train(beta, finish=True)
     print("xenotime train...")
     xenotime = xenotime_train(beta)
     payload = {
@@ -23,6 +25,7 @@ def main() -> None:
         "beta_per_z": beta,
         "thorium_removed_before_cascade": True,
         "monazite": monazite,
+        "monazite_finish": monazite_finish,
         "xenotime": xenotime,
     }
     out = Path(__file__).resolve().parents[1] / "experiments" / "results" / "phosphate_balance.json"
@@ -32,6 +35,10 @@ def main() -> None:
     print("monazite Nd", monazite["neodymium"])
     print("monazite Pr", monazite["praseodymium"])
     print("monazite La", monazite["lanthanum_raffinate_g"], monazite["lanthanum_purity"])
+    print("monazite finish Ce left", monazite_finish["cerium_left_g"])
+    print("monazite finish La", monazite_finish["lanthanum_raffinate_g"], monazite_finish["lanthanum_purity"])
+    print("monazite finish Nd", monazite_finish["neodymium"])
+    print("monazite finish Pr", monazite_finish["praseodymium"])
     print("xenotime Ce cake", round(xenotime["cerium_cake_g"], 1), round(xenotime["cerium_cake_purity"], 4))
     print("xenotime heavies", xenotime["heavies"])
     print("xenotime Y cut", xenotime["yttrium_group_cut"])

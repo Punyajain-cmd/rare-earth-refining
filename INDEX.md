@@ -24,6 +24,9 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `CLAY.md` | Ionic-clay line |
 | `MAGNET.md` | Magnet-scrap line |
 | `PHOSPHATE.md` | Monazite and xenotime lines |
+| `LINE_OPERATIONS.md` | Clay, magnet, and phosphate operating procedures |
+| `LINE_BATCH.md` | Clay, magnet, phosphate, and metal batch sheets |
+| `SAFETY.md` | Hydrogen fluoride, hydrogen, caustic, thorium, and furnace limits |
 | `WASTE.md` | Returned streams and held wastes |
 | `COMMISSIONING.md` | Measurements required before the plant is called commissioned |
 | `COMPLETE.md` | What is finished and what only a measurement can close |
@@ -74,10 +77,10 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `models/hydrolysis.py` | Precipitation windows |
 | `models/opposing.py` | Holdback separation factor |
 | `models/analytics.py` | Assay lines and purity rule |
-| `models/feeds.py` | Bastnäsite, clay, magnet design feeds |
+| `models/feeds.py` | Bastnäsite, clay, magnet, monazite, and xenotime design feeds |
 | `models/cascade.py` | Countercurrent stage search |
 | `models/kinetic.py` | Kinetic beta and ligand slowdown |
-| `models/flowsheet.py` | Three feed trains |
+| `models/flowsheet.py` | Bastnäsite, clay, magnet, monazite, and xenotime trains |
 | `models/dehydration.py` | Hydration-gap separation factors |
 | `models/cerium_finish.py` | 8-faraday finish search |
 | `models/size_plant.py` | 1 kg batch machine sizing |
@@ -144,4 +147,4 @@ Every project file, from the first-principles notes through the batch plant. Mod
 
 ## Still unmeasured
 
-The design package is closed in `COMPLETE.md`. No bench cell and no feed lot have been run. The open measurements are ore, clay, and magnet assays, direct-leach recovery, solvent settling time, mixer equilibrium time, ICP calibration, the dehydration transport ratio, kinetic-ligand slowdown, fluoride dryness, and metal assays. Clay terbium/dysprosium stays at a 99.8% claim until yttrium bleed is measured lower.
+The design package is closed in `COMPLETE.md`. No bench cell and no feed lot have been run. The open measurements are the feed assays, direct-leach recovery, clay exchange recovery, phosphate-crack recovery, solvent settling time, mixer equilibrium time, ICP calibration, the dehydration transport ratio, kinetic-ligand slowdown, fluoride dryness, and metal assays. Clay terbium/dysprosium stays at a 99.8% claim until yttrium bleed is measured lower.
