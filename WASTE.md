@@ -33,3 +33,15 @@ Scrubber brine is held until a fluoride assay exists. Hydrogen fluoride from the
 ## Not recovered on this plant
 
 Cobalt from magnet scrap stays out of the rare-earth cascade. A cobalt cell is not built. Scandium is chemically smaller than the lanthanides and is not a product of these five feeds.
+
+## Expansion streams
+
+| Stream | Source | Handling |
+| --- | --- | --- |
+| Mercury | Lamp phosphor retort | Sealed and sent to a licensed handler |
+| Nickel liquor | NiMH double sulfate | Held for nickel recovery |
+| Silica residue | Polishing powder | Washed and assayed |
+| Gypsum | Lime neutralization | About 1.9 kg per kg REO on the scale-up assumptions |
+| Polish bleeds | Element trains | Recycled upstream |
+| La2O3 residue | Reduction-distillation | Held for lanthanum recovery |
+| Leached bauxite residue | Scandium route | Returned to the residue site |

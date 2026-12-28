@@ -60,3 +60,15 @@ PTFE and PVDF are formed, not quenched. The MMO anode coating is fired by the co
 ## Furnace capability
 
 The parts furnace is sized to take a jaw liner and a mill liner. Maximum design temperature is 1150 °C, above the 1050 °C manganese soak and above the 850 °C shaft austenitize. The quench tank agitator is required for the manganese-steel water quench. A still bath cools thick sections too slowly and lets carbides return.
+
+## Expansion heat schedules
+
+| Process | Schedule |
+| --- | --- |
+| Lamp phosphor retort | 700 °C until mercury stops condensing |
+| Polishing-powder acid bake | 300 °C, 2 h |
+| Cobalt oxalate calcination | 450 °C |
+| CaCl2 drying | 450 °C, 4 h, argon |
+| Reduction-distillation | 1150–1400 °C under vacuum, condenser 300–400 °C |
+| Intermediate-alloy reduction | 960 °C |
+| Magnesium removal | 900 °C for 4 h, then 950 °C for 20 h, under vacuum |

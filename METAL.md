@@ -46,3 +46,7 @@ Vacuum remelting is not built. Add it only if the first metal lot fails the calc
 - Fluoride that still loses mass on reheating is not dry. Do not reduce it.
 - Metal with oxygen or calcium above the lot specification fails, even if the rare-earth assay passes.
 - Do not feed a mixed oxide into this furnace. The reduction does not separate neighbors.
+
+## 5. Product form and other elements
+
+Neodymium melts near 1020 °C, so the 850 °C product forms as solid particles. Consolidate it in the arc melter or reduce into a Nd-Fe pool. Routes for the other rare earths are in `METAL_ROUTES.md`.

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Expansion study</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">Home</a><a href="paper.html">Design study</a><a href="expansion.html" aria-current="page">Expansion study</a><a href="feeds.html">Feeds</a><a href="phosphate.html">Phosphates</a><a href="secondary.html">Secondary feeds</a><a href="trains.html">Element trains</a><a href="calculator.html">Calculator</a><a href="metals.html">Metals</a><a href="scale.html">Scale-up</a><a href="machines.html">Machines</a><a href="layout.html">Layout</a><a href="limits.html">Limits</a></nav>
+    <h1>Expansion study</h1>
+    <p class="note">Model results and design assumptions. No plant lot from this project has been assayed.</p>
+<h2>Status</h2>
+<p>This is a design study that extends papers/design_study.md. Every number is a model result, a design assumption, or a literature starting point. No feed lot or machine from this project has been run.</p>
+<h2>Abstract</h2>
+<p>The earlier study separated five feeds into light oxides and mixed heavy groups. This study solves the same linear cascade exactly, plans complete element-by-element trains, adds five secondary feeds, assigns a metal route to each of the sixteen stable rare earths, and scales the plant to 1000 kg of oxide per day.</p>
+<h2>Exact cascade solution</h2>
+<p>The countercurrent cascade with constant extraction factors is a tridiagonal linear system. Solving it directly reproduces the iterative solution to about 1e-8 g and makes exhaustive searches practical.</p>
+<h2>Element trains</h2>
+<p>A dynamic-programming planner chooses the cut order with the fewest stages and carries upstream bleed into every later cut. At β = 2.46 per step, bastnäsite needs 93 stages, monazite 187, xenotime 273, and ionic clay 325. A short polish cascade raises monazite lanthanum from 99.65% to 99.91%. Yttrium and holmium remain paired, and clay terbium remains below 99.9%.</p>
+<p>The neodymium cut is sensitive to drift. A 10% increase in the extraction factors lowers purity from 99.93% to 99.75%.</p>
+<h2>Batch countercurrent operation</h2>
+<p>A 32-stage cascade run as batch contacts needs 184 cycles to approach steady state. One mixer-settler would need about 980 hours at 10 minutes per contact. Production therefore uses banks of mixer-settlers.</p>
+<h2>Secondary feeds</h2>
+<p>Lamp phosphor, NiMH batteries, polishing powder, SmCo scrap, and bauxite residue are routed through the same sulfuric chemistry using literature leach conditions. Leaching lamp phosphor selectively and treating the two streams separately needs 26 stages, compared with 62 for a combined stream. SmCo scrap needs no cascade. Scandium from bauxite residue needs about 34 tonnes of residue per kilogram of oxide.</p>
+<h2>Technique screens</h2>
+<p>Screens of the remaining separation techniques show that a coordination-number split is a group cut, temperature swing needs several kJ/mol of enthalpy difference, crystallization needs many crops, and photochemical valence switching costs far more energy than the electrochemical gate unless the quantum yield is high.</p>
+<h2>Metal routes</h2>
+<p>Light metals use fluxed calcium reduction, volatile metals use lanthanothermic reduction-distillation, and high-melting metals use a magnesium intermediate alloy. Neodymium reduced at 850 °C forms as solid particles and needs consolidation or an alloy pool.</p>
+<h2>Scale-up</h2>
+<p>On the stated assumptions the plant uses about 3.5 kWh per kilogram of oxide. Correcting the cerium charge to the oxide basis shortens the 1 kg batch electrolysis from 30.1 to 24.5 hours.</p>
+<h2>Limits</h2>
+<p>The cascade assumes constant extraction factors and ideal stages. Leach recoveries are taken from the literature. The next measurements are the separation factor and stage efficiency on the bench mixer-settler, the recovery from each secondary feed, and a trial of each metal route.</p>
+<h2>References</h2>
+<p>See SOURCES.md.</p>
+  </main>
+
+</body>
+</html>

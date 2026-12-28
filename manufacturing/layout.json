@@ -1,0 +1,367 @@
+{
+  "aisle_mm": 1000.0,
+  "width_mm": 17910,
+  "depth_mm": 7540,
+  "machines": [
+    {
+      "machine": "01_jaw_crusher",
+      "zone": "comminution",
+      "x_mm": 0,
+      "y_mm": 0,
+      "dx_mm": 650,
+      "dy_mm": 590,
+      "dz_mm": 540
+    },
+    {
+      "machine": "02_ball_mill",
+      "zone": "comminution",
+      "x_mm": 1650,
+      "y_mm": 0,
+      "dx_mm": 680,
+      "dy_mm": 398,
+      "dz_mm": 378
+    },
+    {
+      "machine": "03_screen",
+      "zone": "comminution",
+      "x_mm": 3330,
+      "y_mm": 0,
+      "dx_mm": 470,
+      "dy_mm": 405,
+      "dz_mm": 194
+    },
+    {
+      "machine": "04_flotation_rougher",
+      "zone": "comminution",
+      "x_mm": 4800,
+      "y_mm": 0,
+      "dx_mm": 360,
+      "dy_mm": 360,
+      "dz_mm": 500
+    },
+    {
+      "machine": "05_flotation_cleaner",
+      "zone": "comminution",
+      "x_mm": 6160,
+      "y_mm": 0,
+      "dx_mm": 290,
+      "dy_mm": 290,
+      "dz_mm": 435
+    },
+    {
+      "machine": "06_dirty_tank",
+      "zone": "leaching",
+      "x_mm": 0,
+      "y_mm": 1590,
+      "dx_mm": 400,
+      "dy_mm": 400,
+      "dz_mm": 450
+    },
+    {
+      "machine": "07_nutsche_filter",
+      "zone": "leaching",
+      "x_mm": 1400,
+      "y_mm": 1590,
+      "dx_mm": 350,
+      "dy_mm": 340,
+      "dz_mm": 364
+    },
+    {
+      "machine": "08_scrubber",
+      "zone": "leaching",
+      "x_mm": 2750,
+      "y_mm": 1590,
+      "dx_mm": 315,
+      "dy_mm": 220,
+      "dz_mm": 970
+    },
+    {
+      "machine": "18_clay_exchange_column",
+      "zone": "leaching",
+      "x_mm": 4065,
+      "y_mm": 1590,
+      "dx_mm": 800,
+      "dy_mm": 760,
+      "dz_mm": 3120
+    },
+    {
+      "machine": "23_alkali_cracker",
+      "zone": "leaching",
+      "x_mm": 5865,
+      "y_mm": 1590,
+      "dx_mm": 420,
+      "dy_mm": 320,
+      "dz_mm": 410
+    },
+    {
+      "machine": "25_clay_liquor_tank",
+      "zone": "leaching",
+      "x_mm": 7285,
+      "y_mm": 1590,
+      "dx_mm": 900,
+      "dy_mm": 900,
+      "dz_mm": 1000
+    },
+    {
+      "machine": "27_mercury_retort",
+      "zone": "leaching",
+      "x_mm": 9185,
+      "y_mm": 1590,
+      "dx_mm": 970,
+      "dy_mm": 500,
+      "dz_mm": 560
+    },
+    {
+      "machine": "28_mercury_condenser",
+      "zone": "leaching",
+      "x_mm": 11155,
+      "y_mm": 1590,
+      "dx_mm": 360,
+      "dy_mm": 300,
+      "dz_mm": 1040
+    },
+    {
+      "machine": "29_double_sulfate_tank",
+      "zone": "leaching",
+      "x_mm": 12515,
+      "y_mm": 1590,
+      "dx_mm": 640,
+      "dy_mm": 640,
+      "dz_mm": 666
+    },
+    {
+      "machine": "30_acid_bake_kiln",
+      "zone": "leaching",
+      "x_mm": 14155,
+      "y_mm": 1590,
+      "dx_mm": 800,
+      "dy_mm": 500,
+      "dz_mm": 620
+    },
+    {
+      "machine": "09_cerium_cell",
+      "zone": "separation",
+      "x_mm": 0,
+      "y_mm": 3490,
+      "dx_mm": 300,
+      "dy_mm": 200,
+      "dz_mm": 260
+    },
+    {
+      "machine": "10_rectifier",
+      "zone": "separation",
+      "x_mm": 1300,
+      "y_mm": 3490,
+      "dx_mm": 400,
+      "dy_mm": 280,
+      "dz_mm": 300
+    },
+    {
+      "machine": "11_mixer_settler",
+      "zone": "separation",
+      "x_mm": 2700,
+      "y_mm": 3490,
+      "dx_mm": 535,
+      "dy_mm": 240,
+      "dz_mm": 280
+    },
+    {
+      "machine": "12_clean_tank",
+      "zone": "separation",
+      "x_mm": 4235,
+      "y_mm": 3490,
+      "dx_mm": 360,
+      "dy_mm": 360,
+      "dz_mm": 460
+    },
+    {
+      "machine": "17_dehydration_cell",
+      "zone": "separation",
+      "x_mm": 5595,
+      "y_mm": 3490,
+      "dx_mm": 360,
+      "dy_mm": 180,
+      "dz_mm": 156
+    },
+    {
+      "machine": "19_europium_cell",
+      "zone": "separation",
+      "x_mm": 6955,
+      "y_mm": 3490,
+      "dx_mm": 320,
+      "dy_mm": 200,
+      "dz_mm": 242
+    },
+    {
+      "machine": "20_kinetic_cell",
+      "zone": "separation",
+      "x_mm": 8275,
+      "y_mm": 3490,
+      "dx_mm": 280,
+      "dy_mm": 160,
+      "dz_mm": 250
+    },
+    {
+      "machine": "26_mixer_settler_bank",
+      "zone": "separation",
+      "x_mm": 9555,
+      "y_mm": 3490,
+      "dx_mm": 2700,
+      "dy_mm": 520,
+      "dz_mm": 280
+    },
+    {
+      "machine": "31_ion_exchange_column",
+      "zone": "separation",
+      "x_mm": 13255,
+      "y_mm": 3490,
+      "dx_mm": 700,
+      "dy_mm": 360,
+      "dz_mm": 1112
+    },
+    {
+      "machine": "13_calciner",
+      "zone": "thermal",
+      "x_mm": 0,
+      "y_mm": 5010,
+      "dx_mm": 700,
+      "dy_mm": 460,
+      "dz_mm": 500
+    },
+    {
+      "machine": "15_heat_treat_furnace",
+      "zone": "thermal",
+      "x_mm": 1700,
+      "y_mm": 5010,
+      "dx_mm": 740,
+      "dy_mm": 600,
+      "dz_mm": 660
+    },
+    {
+      "machine": "16_quench_tank",
+      "zone": "thermal",
+      "x_mm": 3440,
+      "y_mm": 5010,
+      "dx_mm": 560,
+      "dy_mm": 560,
+      "dz_mm": 520
+    },
+    {
+      "machine": "21_fluoride_dryer",
+      "zone": "thermal",
+      "x_mm": 5000,
+      "y_mm": 5010,
+      "dx_mm": 610,
+      "dy_mm": 320,
+      "dz_mm": 356
+    },
+    {
+      "machine": "22_reduction_furnace",
+      "zone": "thermal",
+      "x_mm": 6610,
+      "y_mm": 5010,
+      "dx_mm": 520,
+      "dy_mm": 400,
+      "dz_mm": 490
+    },
+    {
+      "machine": "24_cold_trap",
+      "zone": "thermal",
+      "x_mm": 8130,
+      "y_mm": 5010,
+      "dx_mm": 280,
+      "dy_mm": 180,
+      "dz_mm": 272
+    },
+    {
+      "machine": "32_distillation_retort",
+      "zone": "thermal",
+      "x_mm": 9410,
+      "y_mm": 5010,
+      "dx_mm": 600,
+      "dy_mm": 600,
+      "dz_mm": 1320
+    },
+    {
+      "machine": "33_vacuum_pump_set",
+      "zone": "thermal",
+      "x_mm": 11010,
+      "y_mm": 5010,
+      "dx_mm": 800,
+      "dy_mm": 400,
+      "dz_mm": 616
+    },
+    {
+      "machine": "34_alloy_reduction_retort",
+      "zone": "thermal",
+      "x_mm": 12810,
+      "y_mm": 5010,
+      "dx_mm": 600,
+      "dy_mm": 600,
+      "dz_mm": 1200
+    },
+    {
+      "machine": "35_arc_melter",
+      "zone": "thermal",
+      "x_mm": 14410,
+      "y_mm": 5010,
+      "dx_mm": 900,
+      "dy_mm": 500,
+      "dz_mm": 500
+    },
+    {
+      "machine": "36_dry_box",
+      "zone": "thermal",
+      "x_mm": 16310,
+      "y_mm": 5010,
+      "dx_mm": 1600,
+      "dy_mm": 730,
+      "dz_mm": 1900
+    },
+    {
+      "machine": "14_icp_enclosure",
+      "zone": "support",
+      "x_mm": 0,
+      "y_mm": 6740,
+      "dx_mm": 640,
+      "dy_mm": 420,
+      "dz_mm": 400
+    },
+    {
+      "machine": "37_neutralization_tank",
+      "zone": "support",
+      "x_mm": 1640,
+      "y_mm": 6740,
+      "dx_mm": 800,
+      "dy_mm": 800,
+      "dz_mm": 1026
+    },
+    {
+      "machine": "38_water_recycle_skid",
+      "zone": "support",
+      "x_mm": 3440,
+      "y_mm": 6740,
+      "dx_mm": 1400,
+      "dy_mm": 600,
+      "dz_mm": 820
+    },
+    {
+      "machine": "39_control_cabinet",
+      "zone": "support",
+      "x_mm": 5840,
+      "y_mm": 6740,
+      "dx_mm": 800,
+      "dy_mm": 450,
+      "dz_mm": 2100
+    },
+    {
+      "machine": "40_product_packaging_station",
+      "zone": "support",
+      "x_mm": 7640,
+      "y_mm": 6740,
+      "dx_mm": 1200,
+      "dy_mm": 700,
+      "dz_mm": 1800
+    }
+  ]
+}

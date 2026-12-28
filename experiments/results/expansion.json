@@ -1,0 +1,3722 @@
+{
+  "status": "model results on design feeds and literature starting points, not measurements",
+  "oxides": [
+    {
+      "element": "Sc",
+      "oxide": "Sc2O3",
+      "oxide_molar_mass": 137.909,
+      "metal_fraction": 0.652,
+      "melting_c": 1541,
+      "boiling_c": 2836
+    },
+    {
+      "element": "Y",
+      "oxide": "Y2O3",
+      "oxide_molar_mass": 225.809,
+      "metal_fraction": 0.7874,
+      "melting_c": 1526,
+      "boiling_c": 2930
+    },
+    {
+      "element": "La",
+      "oxide": "La2O3",
+      "oxide_molar_mass": 325.807,
+      "metal_fraction": 0.8527,
+      "melting_c": 920,
+      "boiling_c": 3464
+    },
+    {
+      "element": "Ce",
+      "oxide": "CeO2",
+      "oxide_molar_mass": 172.114,
+      "metal_fraction": 0.8141,
+      "melting_c": 795,
+      "boiling_c": 3443
+    },
+    {
+      "element": "Pr",
+      "oxide": "Pr6O11",
+      "oxide_molar_mass": 1021.44,
+      "metal_fraction": 0.8277,
+      "melting_c": 935,
+      "boiling_c": 3130
+    },
+    {
+      "element": "Nd",
+      "oxide": "Nd2O3",
+      "oxide_molar_mass": 336.481,
+      "metal_fraction": 0.8574,
+      "melting_c": 1024,
+      "boiling_c": 3074
+    },
+    {
+      "element": "Sm",
+      "oxide": "Sm2O3",
+      "oxide_molar_mass": 348.717,
+      "metal_fraction": 0.8624,
+      "melting_c": 1072,
+      "boiling_c": 1900
+    },
+    {
+      "element": "Eu",
+      "oxide": "Eu2O3",
+      "oxide_molar_mass": 351.925,
+      "metal_fraction": 0.8636,
+      "melting_c": 826,
+      "boiling_c": 1529
+    },
+    {
+      "element": "Gd",
+      "oxide": "Gd2O3",
+      "oxide_molar_mass": 362.497,
+      "metal_fraction": 0.8676,
+      "melting_c": 1312,
+      "boiling_c": 3000
+    },
+    {
+      "element": "Tb",
+      "oxide": "Tb4O7",
+      "oxide_molar_mass": 747.693,
+      "metal_fraction": 0.8502,
+      "melting_c": 1356,
+      "boiling_c": 3123
+    },
+    {
+      "element": "Dy",
+      "oxide": "Dy2O3",
+      "oxide_molar_mass": 372.997,
+      "metal_fraction": 0.8713,
+      "melting_c": 1407,
+      "boiling_c": 2567
+    },
+    {
+      "element": "Ho",
+      "oxide": "Ho2O3",
+      "oxide_molar_mass": 377.857,
+      "metal_fraction": 0.873,
+      "melting_c": 1461,
+      "boiling_c": 2600
+    },
+    {
+      "element": "Er",
+      "oxide": "Er2O3",
+      "oxide_molar_mass": 382.515,
+      "metal_fraction": 0.8745,
+      "melting_c": 1529,
+      "boiling_c": 2868
+    },
+    {
+      "element": "Tm",
+      "oxide": "Tm2O3",
+      "oxide_molar_mass": 385.865,
+      "metal_fraction": 0.8756,
+      "melting_c": 1545,
+      "boiling_c": 1950
+    },
+    {
+      "element": "Yb",
+      "oxide": "Yb2O3",
+      "oxide_molar_mass": 394.087,
+      "metal_fraction": 0.8782,
+      "melting_c": 824,
+      "boiling_c": 1196
+    },
+    {
+      "element": "Lu",
+      "oxide": "Lu2O3",
+      "oxide_molar_mass": 397.931,
+      "metal_fraction": 0.8794,
+      "melting_c": 1652,
+      "boiling_c": 3402
+    }
+  ],
+  "trains": {
+    "bastnasite": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 8.0,
+          "removal": 0.998185,
+          "co_loss": 0.00105081,
+          "cake_purity": 0.99891
+        }
+      ],
+      "total_stages": 93,
+      "cuts": [
+        {
+          "cut": "La+Pr | Nd+Sm+Gd+Dy",
+          "n_stages": 40,
+          "feed_stage": 22,
+          "spec": 0.9999,
+          "extract_g": 133.861,
+          "raffinate_g": 375.495,
+          "extract_purity": 0.999938,
+          "raffinate_purity": 0.999984
+        },
+        {
+          "cut": "La | Pr",
+          "n_stages": 23,
+          "feed_stage": 16,
+          "spec": 0.999,
+          "extract_g": 42.9524,
+          "raffinate_g": 332.542,
+          "extract_purity": 0.999277,
+          "raffinate_purity": 0.999906
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 12,
+          "feed_stage": 3,
+          "spec": 0.999,
+          "extract_g": 3.40966,
+          "raffinate_g": 329.133,
+          "raffinate_purity": 0.999321,
+          "raffinate_recovery": 0.991753
+        },
+        {
+          "cut": "Nd | Sm+Eu+Gd+Dy+Y",
+          "n_stages": 18,
+          "feed_stage": 8,
+          "spec": 0.999,
+          "extract_g": 13.9853,
+          "raffinate_g": 119.876,
+          "extract_purity": 0.999571,
+          "raffinate_purity": 0.99995
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 490.644,
+          "purity": 0.99891,
+          "index_purity": 0.99891,
+          "composition": {
+            "La": 0.3489,
+            "Ce": 490.109,
+            "Pr": 0.0452,
+            "Nd": 0.1261,
+            "Sm": 0.0084,
+            "Eu": 0.0011,
+            "Gd": 0.0021,
+            "Y": 0.0011,
+            "Dy": 0.0021
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 329.133,
+          "purity": 0.999321,
+          "index_purity": 0.999321,
+          "composition": {
+            "La": 328.909,
+            "Ce": 0.2228
+          }
+        },
+        {
+          "product": "La+Ce",
+          "main": "La",
+          "grams": 3.40966,
+          "purity": 0.802143,
+          "index_purity": 0.802143,
+          "composition": {
+            "La": 2.735,
+            "Ce": 0.644,
+            "Pr": 0.0306
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Pr",
+          "main": "Pr",
+          "grams": 42.9524,
+          "purity": 0.999137,
+          "index_purity": 0.999137,
+          "composition": {
+            "La": 0.0068,
+            "Ce": 0.0243,
+            "Pr": 42.9154,
+            "Nd": 0.006
+          }
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 119.876,
+          "purity": 0.999881,
+          "index_purity": 0.999881,
+          "composition": {
+            "Pr": 0.0083,
+            "Nd": 119.862,
+            "Sm": 0.006
+          }
+        },
+        {
+          "product": "Sm+Eu+Gd+Dy+Y",
+          "main": "Sm",
+          "grams": 13.9853,
+          "purity": 0.571001,
+          "index_purity": 0.571001,
+          "composition": {
+            "Nd": 0.006,
+            "Sm": 7.9856,
+            "Eu": 0.9989,
+            "Gd": 1.9979,
+            "Y": 0.9989,
+            "Dy": 1.9979
+          },
+          "note": "mixed group of minor elements"
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "clay": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 4.0,
+          "removal": 0.973367,
+          "co_loss": 0.000189406,
+          "cake_purity": 0.9811
+        },
+        {
+          "gate": "europium",
+          "removal": 0.942595,
+          "eu_mol_per_l": 0.00284098,
+          "left_g": 0.573938
+        }
+      ],
+      "total_stages": 325,
+      "cuts": [
+        {
+          "cut": "La+Pr+Nd+Sm+Gd | Tb+Dy+Ho+Y+Er+Yb+Lu",
+          "n_stages": 29,
+          "feed_stage": 14,
+          "spec": 0.9999,
+          "extract_g": 439.936,
+          "raffinate_g": 540.719,
+          "extract_purity": 0.999915,
+          "raffinate_purity": 0.999966
+        },
+        {
+          "cut": "La+Pr | Nd+Sm+Gd",
+          "n_stages": 36,
+          "feed_stage": 20,
+          "spec": 0.9999,
+          "extract_g": 270.506,
+          "raffinate_g": 270.214,
+          "extract_purity": 0.999912,
+          "raffinate_purity": 0.999918
+        },
+        {
+          "cut": "La | Pr",
+          "n_stages": 22,
+          "feed_stage": 16,
+          "spec": 0.999,
+          "extract_g": 49.9819,
+          "raffinate_g": 220.232,
+          "extract_purity": 0.999426,
+          "raffinate_purity": 0.999838
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 9,
+          "feed_stage": 1,
+          "spec": 0.999,
+          "extract_g": 1.52319,
+          "raffinate_g": 218.708,
+          "raffinate_purity": 0.999219,
+          "raffinate_recovery": 0.993619
+        },
+        {
+          "cut": "Nd | Sm+Gd",
+          "n_stages": 19,
+          "feed_stage": 9,
+          "spec": 0.999778,
+          "extract_g": 90.5349,
+          "raffinate_g": 179.971,
+          "extract_purity": 0.9999,
+          "raffinate_purity": 0.999933
+        },
+        {
+          "cut": "Sm+Eu | Gd",
+          "n_stages": 22,
+          "feed_stage": 16,
+          "spec": 0.999,
+          "extract_g": 49.9637,
+          "raffinate_g": 40.5712,
+          "extract_purity": 0.999446,
+          "raffinate_purity": 0.999121
+        },
+        {
+          "cut": "Sm polish",
+          "n_stages": 17,
+          "feed_stage": 7,
+          "spec": 0.999,
+          "extract_g": 0.832543,
+          "raffinate_g": 39.7387,
+          "raffinate_purity": 0.999185,
+          "raffinate_recovery": 0.993224
+        },
+        {
+          "cut": "Tb+Dy | Ho+Y+Er+Yb+Lu",
+          "n_stages": 46,
+          "feed_stage": 26,
+          "spec": 0.9999,
+          "extract_g": 379.929,
+          "raffinate_g": 60.0062,
+          "extract_purity": 0.99999,
+          "raffinate_purity": 0.999956
+        },
+        {
+          "cut": "Tb | Dy",
+          "n_stages": 35,
+          "feed_stage": 20,
+          "spec": 0.999,
+          "extract_g": 49.9905,
+          "raffinate_g": 10.0157,
+          "extract_purity": 0.999851,
+          "raffinate_purity": 0.999386
+        },
+        {
+          "cut": "Ho+Y+Er | Yb+Lu",
+          "n_stages": 20,
+          "feed_stage": 10,
+          "spec": 0.9999,
+          "extract_g": 29.9934,
+          "raffinate_g": 349.936,
+          "extract_purity": 0.99995,
+          "raffinate_purity": 0.999993
+        },
+        {
+          "cut": "Ho+Y | Er",
+          "n_stages": 37,
+          "feed_stage": 17,
+          "spec": 0.999,
+          "extract_g": 30.0061,
+          "raffinate_g": 319.93,
+          "extract_purity": 0.999163,
+          "raffinate_purity": 0.999955
+        },
+        {
+          "cut": "Yb | Lu",
+          "n_stages": 33,
+          "feed_stage": 17,
+          "spec": 0.999,
+          "extract_g": 10.0029,
+          "raffinate_g": 19.9905,
+          "extract_purity": 0.99905,
+          "raffinate_purity": 0.999762
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 9.92118,
+          "purity": 0.9811,
+          "index_purity": 0.9811,
+          "composition": {
+            "La": 0.0417,
+            "Ce": 9.7337,
+            "Pr": 0.0095,
+            "Nd": 0.0341,
+            "Sm": 0.0076,
+            "Eu": 0.0019,
+            "Gd": 0.0095,
+            "Tb": 0.0019,
+            "Dy": 0.0095,
+            "Y": 0.0587,
+            "Ho": 0.0019,
+            "Er": 0.0057,
+            "Yb": 0.0038,
+            "Lu": 0.0019
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "Eu",
+          "main": "Eu",
+          "grams": 9.42417,
+          "purity": 1.0,
+          "index_purity": 1.0,
+          "composition": {
+            "Eu": 9.4242
+          },
+          "note": "europium gate cake"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 218.708,
+          "purity": 0.999219,
+          "index_purity": 0.999219,
+          "composition": {
+            "La": 218.538,
+            "Ce": 0.1615,
+            "Pr": 0.0092
+          }
+        },
+        {
+          "product": "La+Ce+Pr",
+          "main": "La",
+          "grams": 1.52319,
+          "purity": 0.921316,
+          "index_purity": 0.921316,
+          "composition": {
+            "La": 1.4033,
+            "Ce": 0.0934,
+            "Pr": 0.0264
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Pr",
+          "main": "Pr",
+          "grams": 49.9819,
+          "purity": 0.998983,
+          "index_purity": 0.998983,
+          "composition": {
+            "La": 0.0173,
+            "Ce": 0.0114,
+            "Pr": 49.9311,
+            "Nd": 0.0222
+          }
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 179.971,
+          "purity": 0.999801,
+          "index_purity": 0.999801,
+          "composition": {
+            "Pr": 0.0238,
+            "Nd": 179.935,
+            "Sm": 0.0121
+          }
+        },
+        {
+          "product": "Sm",
+          "main": "Sm",
+          "grams": 39.7387,
+          "purity": 0.999185,
+          "index_purity": 0.999185,
+          "composition": {
+            "Nd": 0.009,
+            "Sm": 39.7063,
+            "Eu": 0.0234
+          }
+        },
+        {
+          "product": "Sm+Eu+Gd",
+          "main": "Eu",
+          "grams": 0.832543,
+          "purity": 0.631805,
+          "index_purity": 0.631805,
+          "composition": {
+            "Sm": 0.2709,
+            "Eu": 0.526,
+            "Gd": 0.0356
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Gd",
+          "main": "Gd",
+          "grams": 49.9637,
+          "purity": 0.999079,
+          "index_purity": 0.999079,
+          "composition": {
+            "Sm": 0.0031,
+            "Eu": 0.0246,
+            "Gd": 49.9177,
+            "Tb": 0.0183
+          }
+        },
+        {
+          "product": "Tb",
+          "main": "Tb",
+          "grams": 10.0157,
+          "purity": 0.995671,
+          "index_purity": 0.995671,
+          "composition": {
+            "Gd": 0.0372,
+            "Tb": 9.9723,
+            "Dy": 0.0062
+          }
+        },
+        {
+          "product": "Dy",
+          "main": "Dy",
+          "grams": 49.9905,
+          "purity": 0.999798,
+          "index_purity": 0.999798,
+          "composition": {
+            "Tb": 0.0074,
+            "Dy": 49.9804,
+            "Y": 0.0026
+          }
+        },
+        {
+          "product": "Ho+Y",
+          "main": "Y",
+          "grams": 319.93,
+          "purity": 0.968695,
+          "index_purity": 0.999943,
+          "composition": {
+            "Dy": 0.0039,
+            "Y": 309.914,
+            "Ho": 9.9972,
+            "Er": 0.0143
+          }
+        },
+        {
+          "product": "Er",
+          "main": "Er",
+          "grams": 30.0061,
+          "purity": 0.999081,
+          "index_purity": 0.999081,
+          "composition": {
+            "Y": 0.0243,
+            "Er": 29.9786,
+            "Yb": 0.0025
+          }
+        },
+        {
+          "product": "Yb",
+          "main": "Yb",
+          "grams": 19.9905,
+          "purity": 0.999687,
+          "index_purity": 0.999687,
+          "composition": {
+            "Er": 0.0015,
+            "Yb": 19.9842,
+            "Lu": 0.0048
+          }
+        },
+        {
+          "product": "Lu",
+          "main": "Lu",
+          "grams": 10.0029,
+          "purity": 0.99905,
+          "index_purity": 0.99905,
+          "composition": {
+            "Yb": 0.0095,
+            "Lu": 9.9934
+          }
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "monazite": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 8.0,
+          "removal": 0.998185,
+          "co_loss": 0.00105081,
+          "cake_purity": 0.998814
+        },
+        {
+          "gate": "europium",
+          "removal": 0.942574,
+          "eu_mol_per_l": 0.000567706,
+          "left_g": 0.114731
+        }
+      ],
+      "total_stages": 187,
+      "cuts": [
+        {
+          "cut": "La+Pr | Nd+Sm+Gd+Dy+Y",
+          "n_stages": 36,
+          "feed_stage": 20,
+          "spec": 0.9999,
+          "extract_g": 237.867,
+          "raffinate_g": 290.545,
+          "extract_purity": 0.9999,
+          "raffinate_purity": 0.999928
+        },
+        {
+          "cut": "La | Pr",
+          "n_stages": 23,
+          "feed_stage": 16,
+          "spec": 0.999,
+          "extract_g": 49.9366,
+          "raffinate_g": 240.609,
+          "extract_purity": 0.999436,
+          "raffinate_purity": 0.99985
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 12,
+          "feed_stage": 3,
+          "spec": 0.999,
+          "extract_g": 2.62918,
+          "raffinate_g": 237.98,
+          "raffinate_purity": 0.999101,
+          "raffinate_recovery": 0.991753
+        },
+        {
+          "cut": "Nd | Sm+Gd+Dy+Y",
+          "n_stages": 21,
+          "feed_stage": 10,
+          "spec": 0.9999,
+          "extract_g": 68.0437,
+          "raffinate_g": 169.824,
+          "extract_purity": 0.999949,
+          "raffinate_purity": 0.999982
+        },
+        {
+          "cut": "Sm+Gd | Dy+Y",
+          "n_stages": 17,
+          "feed_stage": 9,
+          "spec": 0.999821,
+          "extract_g": 27.9721,
+          "raffinate_g": 40.0716,
+          "extract_purity": 0.999838,
+          "raffinate_purity": 0.999924
+        },
+        {
+          "cut": "Sm | Gd",
+          "n_stages": 22,
+          "feed_stage": 16,
+          "spec": 0.999,
+          "extract_g": 14.9789,
+          "raffinate_g": 25.0927,
+          "extract_purity": 0.999541,
+          "raffinate_purity": 0.999574
+        },
+        {
+          "cut": "Sm polish",
+          "n_stages": 13,
+          "feed_stage": 4,
+          "spec": 0.999,
+          "extract_g": 0.334265,
+          "raffinate_g": 24.7584,
+          "raffinate_purity": 0.999132,
+          "raffinate_recovery": 0.990717
+        },
+        {
+          "cut": "Dy | Y",
+          "n_stages": 32,
+          "feed_stage": 17,
+          "spec": 0.999,
+          "extract_g": 17.98,
+          "raffinate_g": 9.9921,
+          "extract_purity": 0.999586,
+          "raffinate_purity": 0.999145
+        },
+        {
+          "cut": "Dy polish",
+          "n_stages": 11,
+          "feed_stage": 2,
+          "spec": 0.999,
+          "extract_g": 0.0711305,
+          "raffinate_g": 9.92097,
+          "raffinate_purity": 0.999195,
+          "raffinate_recovery": 0.993382
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 469.704,
+          "purity": 0.998814,
+          "index_purity": 0.998814,
+          "composition": {
+            "La": 0.2522,
+            "Ce": 469.147,
+            "Pr": 0.0525,
+            "Nd": 0.1786,
+            "Sm": 0.0263,
+            "Eu": 0.0021,
+            "Gd": 0.0158,
+            "Y": 0.0189,
+            "Dy": 0.0105
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "Eu",
+          "main": "Eu",
+          "grams": 1.88317,
+          "purity": 1.0,
+          "index_purity": 1.0,
+          "composition": {
+            "Eu": 1.8832
+          },
+          "note": "europium gate cake"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 237.98,
+          "purity": 0.999101,
+          "index_purity": 0.999101,
+          "composition": {
+            "La": 237.766,
+            "Ce": 0.2133
+          }
+        },
+        {
+          "product": "La+Ce+Pr",
+          "main": "La",
+          "grams": 2.62918,
+          "purity": 0.751994,
+          "index_purity": 0.751994,
+          "composition": {
+            "La": 1.9771,
+            "Ce": 0.6165,
+            "Pr": 0.0356
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Pr",
+          "main": "Pr",
+          "grams": 49.9366,
+          "purity": 0.999017,
+          "index_purity": 0.999017,
+          "composition": {
+            "La": 0.0049,
+            "Ce": 0.0233,
+            "Pr": 49.8875,
+            "Nd": 0.0209
+          }
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 169.824,
+          "purity": 0.999842,
+          "index_purity": 0.999842,
+          "composition": {
+            "Pr": 0.0237,
+            "Nd": 169.797,
+            "Sm": 0.0031
+          }
+        },
+        {
+          "product": "Sm",
+          "main": "Sm",
+          "grams": 24.7584,
+          "purity": 0.999132,
+          "index_purity": 0.999132,
+          "composition": {
+            "Nd": 0.0035,
+            "Sm": 24.7369,
+            "Eu": 0.018
+          }
+        },
+        {
+          "product": "Sm+Eu+Gd",
+          "main": "Sm",
+          "grams": 0.334265,
+          "purity": 0.693403,
+          "index_purity": 0.693403,
+          "composition": {
+            "Sm": 0.2318,
+            "Eu": 0.0918,
+            "Gd": 0.0106
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Gd",
+          "main": "Gd",
+          "grams": 14.9789,
+          "purity": 0.999339,
+          "index_purity": 0.999339,
+          "composition": {
+            "Sm": 0.002,
+            "Eu": 0.0049,
+            "Gd": 14.969,
+            "Dy": 0.003
+          }
+        },
+        {
+          "product": "Dy",
+          "main": "Dy",
+          "grams": 9.92097,
+          "purity": 0.999195,
+          "index_purity": 0.999195,
+          "composition": {
+            "Gd": 0.0045,
+            "Y": 0.0034,
+            "Dy": 9.913
+          }
+        },
+        {
+          "product": "Dy+Y",
+          "main": "Dy",
+          "grams": 0.0711305,
+          "purity": 0.928407,
+          "index_purity": 0.928407,
+          "composition": {
+            "Y": 0.0051,
+            "Dy": 0.066
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Y",
+          "main": "Y",
+          "grams": 17.98,
+          "purity": 0.999586,
+          "index_purity": 0.999586,
+          "composition": {
+            "Y": 17.9725,
+            "Dy": 0.0074
+          }
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "xenotime": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 4.0,
+          "removal": 0.973367,
+          "co_loss": 0.000189406,
+          "cake_purity": 0.995352
+        }
+      ],
+      "total_stages": 273,
+      "cuts": [
+        {
+          "cut": "La+Nd+Sm+Gd+Tb+Dy | Ho+Y+Er+Yb+Lu",
+          "n_stages": 43,
+          "feed_stage": 26,
+          "spec": 0.9999,
+          "extract_g": 709.882,
+          "raffinate_g": 251.002,
+          "extract_purity": 0.99997,
+          "raffinate_purity": 0.99998
+        },
+        {
+          "cut": "La+Nd+Sm+Gd | Tb+Dy",
+          "n_stages": 35,
+          "feed_stage": 17,
+          "spec": 0.9999,
+          "extract_g": 84.9683,
+          "raffinate_g": 166.033,
+          "extract_purity": 0.999909,
+          "raffinate_purity": 0.999957
+        },
+        {
+          "cut": "La+Ce+Nd | Sm+Gd",
+          "n_stages": 18,
+          "feed_stage": 9,
+          "spec": 0.999833,
+          "extract_g": 74.982,
+          "raffinate_g": 91.0515,
+          "extract_purity": 0.999901,
+          "raffinate_purity": 0.999884
+        },
+        {
+          "cut": "La+Ce | Nd",
+          "n_stages": 13,
+          "feed_stage": 9,
+          "spec": 0.999,
+          "extract_g": 59.9894,
+          "raffinate_g": 31.0621,
+          "extract_purity": 0.999741,
+          "raffinate_purity": 0.999421
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 18,
+          "feed_stage": 8,
+          "spec": 0.999,
+          "extract_g": 1.24942,
+          "raffinate_g": 29.8127,
+          "raffinate_purity": 0.999042,
+          "raffinate_recovery": 0.993115
+        },
+        {
+          "cut": "Sm | Gd",
+          "n_stages": 15,
+          "feed_stage": 8,
+          "spec": 0.999,
+          "extract_g": 39.9881,
+          "raffinate_g": 34.9939,
+          "extract_purity": 0.999348,
+          "raffinate_purity": 0.999149
+        },
+        {
+          "cut": "Sm polish",
+          "n_stages": 5,
+          "feed_stage": 1,
+          "spec": 0.999,
+          "extract_g": 0.249094,
+          "raffinate_g": 34.7448,
+          "raffinate_purity": 0.999441,
+          "raffinate_recovery": 0.993382
+        },
+        {
+          "cut": "Tb | Dy",
+          "n_stages": 35,
+          "feed_stage": 20,
+          "spec": 0.999,
+          "extract_g": 69.9731,
+          "raffinate_g": 14.9952,
+          "extract_purity": 0.99984,
+          "raffinate_purity": 0.999426
+        },
+        {
+          "cut": "Ho+Y+Er | Yb+Lu",
+          "n_stages": 20,
+          "feed_stage": 10,
+          "spec": 0.9999,
+          "extract_g": 54.9872,
+          "raffinate_g": 654.895,
+          "extract_purity": 0.999954,
+          "raffinate_purity": 0.999992
+        },
+        {
+          "cut": "Ho+Y | Er",
+          "n_stages": 37,
+          "feed_stage": 17,
+          "spec": 0.999,
+          "extract_g": 50.0167,
+          "raffinate_g": 604.878,
+          "extract_purity": 0.99905,
+          "raffinate_purity": 0.999961
+        },
+        {
+          "cut": "Yb | Lu",
+          "n_stages": 34,
+          "feed_stage": 17,
+          "spec": 0.999,
+          "extract_g": 15.0021,
+          "raffinate_g": 39.985,
+          "extract_purity": 0.999192,
+          "raffinate_purity": 0.999822
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 39.1165,
+          "purity": 0.995352,
+          "index_purity": 0.995352,
+          "composition": {
+            "La": 0.0057,
+            "Ce": 38.9347,
+            "Nd": 0.0114,
+            "Sm": 0.0066,
+            "Gd": 0.0076,
+            "Tb": 0.0028,
+            "Dy": 0.0133,
+            "Y": 0.1099,
+            "Ho": 0.0047,
+            "Er": 0.0095,
+            "Yb": 0.0076,
+            "Lu": 0.0028
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 29.8127,
+          "purity": 0.999042,
+          "index_purity": 0.999042,
+          "composition": {
+            "La": 29.7841,
+            "Ce": 0.0286
+          }
+        },
+        {
+          "product": "La+Ce+Nd",
+          "main": "Ce",
+          "grams": 1.24942,
+          "purity": 0.82034,
+          "index_purity": 0.82034,
+          "composition": {
+            "La": 0.2065,
+            "Ce": 1.0249,
+            "Nd": 0.018
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 59.9894,
+          "purity": 0.999565,
+          "index_purity": 0.999565,
+          "composition": {
+            "La": 0.0037,
+            "Ce": 0.0118,
+            "Nd": 59.9633,
+            "Sm": 0.0106
+          }
+        },
+        {
+          "product": "Sm",
+          "main": "Sm",
+          "grams": 34.7448,
+          "purity": 0.999441,
+          "index_purity": 0.999441,
+          "composition": {
+            "Nd": 0.0074,
+            "Sm": 34.7254,
+            "Gd": 0.012
+          }
+        },
+        {
+          "product": "Sm+Gd",
+          "main": "Sm",
+          "grams": 0.249094,
+          "purity": 0.928697,
+          "index_purity": 0.928697,
+          "composition": {
+            "Sm": 0.2313,
+            "Gd": 0.0178
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Gd",
+          "main": "Gd",
+          "grams": 39.9881,
+          "purity": 0.99917,
+          "index_purity": 0.99917,
+          "composition": {
+            "Sm": 0.0261,
+            "Gd": 39.9549,
+            "Tb": 0.0071
+          }
+        },
+        {
+          "product": "Tb",
+          "main": "Tb",
+          "grams": 14.9952,
+          "purity": 0.99891,
+          "index_purity": 0.99891,
+          "composition": {
+            "Gd": 0.0077,
+            "Tb": 14.9789,
+            "Dy": 0.0086
+          }
+        },
+        {
+          "product": "Dy",
+          "main": "Dy",
+          "grams": 69.9731,
+          "purity": 0.999769,
+          "index_purity": 0.999769,
+          "composition": {
+            "Tb": 0.0112,
+            "Dy": 69.9569,
+            "Y": 0.0048
+          }
+        },
+        {
+          "product": "Ho+Y",
+          "main": "Y",
+          "grams": 604.878,
+          "purity": 0.958606,
+          "index_purity": 0.999926,
+          "composition": {
+            "Dy": 0.0212,
+            "Y": 579.84,
+            "Ho": 24.9931,
+            "Er": 0.0238
+          }
+        },
+        {
+          "product": "Er",
+          "main": "Er",
+          "grams": 50.0167,
+          "purity": 0.998952,
+          "index_purity": 0.998952,
+          "composition": {
+            "Y": 0.0455,
+            "Ho": 0.002,
+            "Er": 49.9643,
+            "Yb": 0.0049
+          }
+        },
+        {
+          "product": "Yb",
+          "main": "Yb",
+          "grams": 39.985,
+          "purity": 0.999759,
+          "index_purity": 0.999759,
+          "composition": {
+            "Er": 0.0025,
+            "Yb": 39.9754,
+            "Lu": 0.0071
+          }
+        },
+        {
+          "product": "Lu",
+          "main": "Lu",
+          "grams": 15.0021,
+          "purity": 0.999192,
+          "index_purity": 0.999192,
+          "composition": {
+            "Yb": 0.0121,
+            "Lu": 14.99
+          }
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "lamp_phosphor": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 4.0,
+          "removal": 0.973367,
+          "co_loss": 0.000189406,
+          "cake_purity": 0.997298
+        },
+        {
+          "gate": "europium",
+          "removal": 0.9426,
+          "eu_mol_per_l": 0.014489,
+          "left_g": 2.92686
+        }
+      ],
+      "total_stages": 62,
+      "cuts": [
+        {
+          "cut": "La+Ce+Eu | Tb+Y",
+          "n_stages": 18,
+          "feed_stage": 11,
+          "spec": 0.9999,
+          "extract_g": 841.84,
+          "raffinate_g": 44.7038,
+          "extract_purity": 0.999997,
+          "raffinate_purity": 0.99995
+        },
+        {
+          "cut": "La+Ce | Eu",
+          "n_stages": 7,
+          "feed_stage": 4,
+          "spec": 0.999,
+          "extract_g": 2.92693,
+          "raffinate_g": 41.7769,
+          "extract_purity": 0.999879,
+          "raffinate_purity": 0.999991
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 19,
+          "feed_stage": 9,
+          "spec": 0.999,
+          "extract_g": 2.03187,
+          "raffinate_g": 39.745,
+          "raffinate_purity": 0.999224,
+          "raffinate_recovery": 0.993045
+        },
+        {
+          "cut": "Tb | Y",
+          "n_stages": 18,
+          "feed_stage": 11,
+          "spec": 0.999,
+          "extract_g": 796.843,
+          "raffinate_g": 44.9977,
+          "extract_purity": 0.999958,
+          "raffinate_purity": 0.999114
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 65.3923,
+          "purity": 0.997298,
+          "index_purity": 0.997298,
+          "composition": {
+            "La": 0.0076,
+            "Ce": 65.2156,
+            "Eu": 0.0097,
+            "Tb": 0.0085,
+            "Y": 0.151
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "Eu",
+          "main": "Eu",
+          "grams": 48.0635,
+          "purity": 1.0,
+          "index_purity": 1.0,
+          "composition": {
+            "Eu": 48.0635
+          },
+          "note": "europium gate cake"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 39.745,
+          "purity": 0.999224,
+          "index_purity": 0.999224,
+          "composition": {
+            "La": 39.7142,
+            "Ce": 0.0308
+          }
+        },
+        {
+          "product": "La+Ce",
+          "main": "Ce",
+          "grams": 2.03187,
+          "purity": 0.862936,
+          "index_purity": 0.862936,
+          "composition": {
+            "La": 0.2781,
+            "Ce": 1.7534
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Eu",
+          "main": "Eu",
+          "grams": 2.92693,
+          "purity": 0.99911,
+          "index_purity": 0.99911,
+          "composition": {
+            "Eu": 2.9243,
+            "Tb": 0.0023
+          }
+        },
+        {
+          "product": "Tb",
+          "main": "Tb",
+          "grams": 44.9977,
+          "purity": 0.999065,
+          "index_purity": 0.999065,
+          "composition": {
+            "Eu": 0.0022,
+            "Tb": 44.9557,
+            "Y": 0.0399
+          }
+        },
+        {
+          "product": "Y",
+          "main": "Y",
+          "grams": 796.843,
+          "purity": 0.999958,
+          "index_purity": 0.999958,
+          "composition": {
+            "Tb": 0.0335,
+            "Y": 796.809
+          }
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "nimh": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 8.0,
+          "removal": 0.998185,
+          "co_loss": 0.00105081,
+          "cake_purity": 0.996677
+        }
+      ],
+      "total_stages": 67,
+      "cuts": [
+        {
+          "cut": "La | Pr+Nd",
+          "n_stages": 26,
+          "feed_stage": 18,
+          "spec": 0.999818,
+          "extract_g": 109.884,
+          "raffinate_g": 649.753,
+          "extract_purity": 0.9999,
+          "raffinate_purity": 0.999982
+        },
+        {
+          "cut": "Pr | Nd",
+          "n_stages": 32,
+          "feed_stage": 17,
+          "spec": 0.999,
+          "extract_g": 69.923,
+          "raffinate_g": 39.9605,
+          "extract_purity": 0.999574,
+          "raffinate_purity": 0.999169
+        },
+        {
+          "cut": "Pr polish",
+          "n_stages": 9,
+          "feed_stage": 1,
+          "spec": 0.999,
+          "extract_g": 0.266861,
+          "raffinate_g": 39.6937,
+          "raffinate_purity": 0.999193,
+          "raffinate_recovery": 0.993619
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 240.363,
+          "purity": 0.996677,
+          "index_purity": 0.996677,
+          "composition": {
+            "La": 0.683,
+            "Ce": 239.564,
+            "Pr": 0.042,
+            "Nd": 0.0736
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 649.753,
+          "purity": 0.999323,
+          "index_purity": 0.999323,
+          "composition": {
+            "La": 649.313,
+            "Ce": 0.428,
+            "Pr": 0.0119
+          }
+        },
+        {
+          "product": "Pr",
+          "main": "Pr",
+          "grams": 39.6937,
+          "purity": 0.999193,
+          "index_purity": 0.999193,
+          "composition": {
+            "La": 0.0034,
+            "Ce": 0.0076,
+            "Pr": 39.6616,
+            "Nd": 0.021
+          }
+        },
+        {
+          "product": "Pr+Nd",
+          "main": "Pr",
+          "grams": 0.266861,
+          "purity": 0.954381,
+          "index_purity": 0.954381,
+          "composition": {
+            "Pr": 0.2547,
+            "Nd": 0.0122
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 69.923,
+          "purity": 0.999574,
+          "index_purity": 0.999574,
+          "composition": {
+            "Pr": 0.0298,
+            "Nd": 69.8932
+          }
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "polishing": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 8.0,
+          "removal": 0.998185,
+          "co_loss": 0.00105081,
+          "cake_purity": 0.999862
+        }
+      ],
+      "total_stages": 30,
+      "cuts": [
+        {
+          "cut": "La+Ce | Nd",
+          "n_stages": 13,
+          "feed_stage": 8,
+          "spec": 0.999,
+          "extract_g": 12.986,
+          "raffinate_g": 104.497,
+          "extract_purity": 0.999282,
+          "raffinate_purity": 0.999908
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 17,
+          "feed_stage": 7,
+          "spec": 0.999,
+          "extract_g": 2.23608,
+          "raffinate_g": 102.26,
+          "raffinate_purity": 0.999336,
+          "raffinate_recovery": 0.993224
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 882.517,
+          "purity": 0.999862,
+          "index_purity": 0.999862,
+          "composition": {
+            "La": 0.1082,
+            "Ce": 882.396,
+            "Nd": 0.0137
+          },
+          "note": "cerium gate cake"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 102.26,
+          "purity": 0.999336,
+          "index_purity": 0.999336,
+          "composition": {
+            "La": 102.192,
+            "Ce": 0.0679
+          }
+        },
+        {
+          "product": "La+Ce",
+          "main": "Ce",
+          "grams": 2.23608,
+          "purity": 0.683898,
+          "index_purity": 0.683898,
+          "composition": {
+            "La": 0.6972,
+            "Ce": 1.5292,
+            "Nd": 0.0096
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 12.986,
+          "purity": 0.999282,
+          "index_purity": 0.999282,
+          "composition": {
+            "La": 0.0021,
+            "Ce": 0.0072,
+            "Nd": 12.9767
+          }
+        }
+      ],
+      "mass_out_g": 1000.0,
+      "mass_in_g": 1000.0
+    },
+    "magnet": {
+      "beta_per_z": 2.46,
+      "gates": [],
+      "total_stages": 79,
+      "cuts": [
+        {
+          "cut": "Pr+Nd | Tb+Dy",
+          "n_stages": 9,
+          "feed_stage": 4,
+          "spec": 0.9999,
+          "extract_g": 21.8506,
+          "raffinate_g": 341.621,
+          "extract_purity": 0.999984,
+          "raffinate_purity": 0.999999
+        },
+        {
+          "cut": "Pr | Nd",
+          "n_stages": 35,
+          "feed_stage": 20,
+          "spec": 0.999,
+          "extract_g": 259.648,
+          "raffinate_g": 81.973,
+          "extract_purity": 0.999765,
+          "raffinate_purity": 0.99961
+        },
+        {
+          "cut": "Tb | Dy",
+          "n_stages": 35,
+          "feed_stage": 20,
+          "spec": 0.999,
+          "extract_g": 18.3291,
+          "raffinate_g": 3.52151,
+          "extract_purity": 0.999857,
+          "raffinate_purity": 0.999359
+        }
+      ],
+      "products": [
+        {
+          "product": "Pr",
+          "main": "Pr",
+          "grams": 81.973,
+          "purity": 0.99961,
+          "index_purity": 0.99961,
+          "composition": {
+            "Nd": 0.032,
+            "Pr": 81.941
+          }
+        },
+        {
+          "product": "Nd",
+          "main": "Nd",
+          "grams": 259.648,
+          "purity": 0.999763,
+          "index_purity": 0.999763,
+          "composition": {
+            "Nd": 259.586,
+            "Pr": 0.0611
+          }
+        },
+        {
+          "product": "Tb",
+          "main": "Tb",
+          "grams": 3.52151,
+          "purity": 0.999258,
+          "index_purity": 0.999258,
+          "composition": {
+            "Dy": 0.0023,
+            "Tb": 3.5189
+          }
+        },
+        {
+          "product": "Dy",
+          "main": "Dy",
+          "grams": 18.3291,
+          "purity": 0.999857,
+          "index_purity": 0.999857,
+          "composition": {
+            "Dy": 18.3265,
+            "Tb": 0.0026
+          }
+        }
+      ],
+      "mass_out_g": 363.471,
+      "mass_in_g": 363.471
+    },
+    "lamp_y_eu_liquor": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "europium",
+          "removal": 0.9426,
+          "eu_mol_per_l": 0.0144917,
+          "left_g": 2.92742
+        }
+      ],
+      "total_stages": 10,
+      "cuts": [
+        {
+          "cut": "Eu | Y",
+          "n_stages": 10,
+          "feed_stage": 7,
+          "spec": 0.999,
+          "extract_g": 797.0,
+          "raffinate_g": 2.92792,
+          "extract_purity": 0.999997,
+          "raffinate_purity": 0.999085
+        }
+      ],
+      "products": [
+        {
+          "product": "Eu",
+          "main": "Eu",
+          "grams": 48.0726,
+          "purity": 1.0,
+          "index_purity": 1.0,
+          "composition": {
+            "Eu": 48.0726
+          },
+          "note": "europium gate cake"
+        },
+        {
+          "product": "Eu",
+          "main": "Eu",
+          "grams": 2.92792,
+          "purity": 0.999085,
+          "index_purity": 0.999085,
+          "composition": {
+            "Y": 0.0027,
+            "Eu": 2.9252
+          }
+        },
+        {
+          "product": "Y",
+          "main": "Y",
+          "grams": 797.0,
+          "purity": 0.999997,
+          "index_purity": 0.999997,
+          "composition": {
+            "Y": 796.997,
+            "Eu": 0.0022
+          }
+        }
+      ],
+      "mass_out_g": 848.0,
+      "mass_in_g": 848.0
+    },
+    "lamp_residue": {
+      "beta_per_z": 2.46,
+      "gates": [
+        {
+          "gate": "cerium",
+          "faradays": 8.0,
+          "removal": 0.998185,
+          "co_loss": 0.00105081,
+          "cake_purity": 0.998666
+        }
+      ],
+      "total_stages": 16,
+      "cuts": [
+        {
+          "cut": "La | Tb",
+          "n_stages": 4,
+          "feed_stage": 3,
+          "spec": 0.999,
+          "extract_g": 44.9615,
+          "raffinate_g": 40.0708,
+          "extract_purity": 0.999726,
+          "raffinate_purity": 0.999912
+        },
+        {
+          "cut": "La polish",
+          "n_stages": 12,
+          "feed_stage": 3,
+          "spec": 0.999,
+          "extract_g": 0.423134,
+          "raffinate_g": 39.6476,
+          "raffinate_purity": 0.999213,
+          "raffinate_recovery": 0.991753
+        }
+      ],
+      "products": [
+        {
+          "product": "Ce",
+          "main": "Ce",
+          "grams": 66.9677,
+          "purity": 0.998666,
+          "index_purity": 0.998666,
+          "composition": {
+            "La": 0.042,
+            "Ce": 66.8784,
+            "Tb": 0.0473
+          },
+          "note": "cerium gate cake, needs a wash or a second gate pass"
+        },
+        {
+          "product": "La",
+          "main": "La",
+          "grams": 39.6476,
+          "purity": 0.999213,
+          "index_purity": 0.999213,
+          "composition": {
+            "La": 39.6164,
+            "Ce": 0.0312
+          }
+        },
+        {
+          "product": "La+Ce",
+          "main": "La",
+          "grams": 0.423134,
+          "purity": 0.778546,
+          "index_purity": 0.778546,
+          "composition": {
+            "La": 0.3294,
+            "Ce": 0.0902,
+            "Tb": 0.0035
+          },
+          "note": "polish bleed, recycle upstream",
+          "recycle": true
+        },
+        {
+          "product": "Tb",
+          "main": "Tb",
+          "grams": 44.9615,
+          "purity": 0.999726,
+          "index_purity": 0.999726,
+          "composition": {
+            "La": 0.0121,
+            "Tb": 44.9492
+          }
+        }
+      ],
+      "mass_out_g": 152.0,
+      "mass_in_g": 152.0
+    }
+  },
+  "sensitivity": {
+    "beta": [
+      {
+        "beta": 1.5,
+        "purity": 0.999,
+        "n_stages": 64,
+        "feed_stage": 35
+      },
+      {
+        "beta": 1.7,
+        "purity": 0.999,
+        "n_stages": 49,
+        "feed_stage": 27
+      },
+      {
+        "beta": 2.0,
+        "purity": 0.999,
+        "n_stages": 37,
+        "feed_stage": 21
+      },
+      {
+        "beta": 2.2,
+        "purity": 0.999,
+        "n_stages": 33,
+        "feed_stage": 19
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.999,
+        "n_stages": 30,
+        "feed_stage": 16
+      },
+      {
+        "beta": 3.0,
+        "purity": 0.999,
+        "n_stages": 24,
+        "feed_stage": 13
+      },
+      {
+        "beta": 4.0,
+        "purity": 0.999,
+        "n_stages": 18,
+        "feed_stage": 10
+      },
+      {
+        "beta": 5.0,
+        "purity": 0.999,
+        "n_stages": 16,
+        "feed_stage": 9
+      }
+    ],
+    "purity": [
+      {
+        "beta": 2.46,
+        "purity": 0.95,
+        "n_stages": 12
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.98,
+        "n_stages": 16
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.99,
+        "n_stages": 19
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.995,
+        "n_stages": 22
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.999,
+        "n_stages": 30
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.9995,
+        "n_stages": 32
+      },
+      {
+        "beta": 2.46,
+        "purity": 0.9999,
+        "n_stages": 40
+      }
+    ],
+    "drift": [
+      {
+        "factor_shift": 0.8,
+        "n_stages": 32,
+        "nd_purity": 0.999971,
+        "nd_recovery": 0.987143
+      },
+      {
+        "factor_shift": 0.9,
+        "n_stages": 32,
+        "nd_purity": 0.999849,
+        "nd_recovery": 0.998581
+      },
+      {
+        "factor_shift": 1.0,
+        "n_stages": 32,
+        "nd_purity": 0.999343,
+        "nd_recovery": 0.999807
+      },
+      {
+        "factor_shift": 1.1,
+        "n_stages": 32,
+        "nd_purity": 0.997513,
+        "nd_recovery": 0.999968
+      },
+      {
+        "factor_shift": 1.2,
+        "n_stages": 32,
+        "nd_purity": 0.991682,
+        "nd_recovery": 0.999994
+      }
+    ],
+    "efficiency": [
+      {
+        "efficiency_assumption": 1.0,
+        "actual_stages": 32
+      },
+      {
+        "efficiency_assumption": 0.9,
+        "actual_stages": 36
+      },
+      {
+        "efficiency_assumption": 0.8,
+        "actual_stages": 40
+      },
+      {
+        "efficiency_assumption": 0.7,
+        "actual_stages": 46
+      },
+      {
+        "efficiency_assumption": 0.6,
+        "actual_stages": 54
+      }
+    ],
+    "pairs": [
+      {
+        "pair": "La/Pr",
+        "beta": 6.0516,
+        "n_stages": 15,
+        "feed_stage": 8,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Pr/Nd",
+        "beta": 2.46,
+        "n_stages": 31,
+        "feed_stage": 16,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Nd/Sm",
+        "beta": 6.0516,
+        "n_stages": 15,
+        "feed_stage": 8,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Sm/Gd",
+        "beta": 6.0516,
+        "n_stages": 15,
+        "feed_stage": 8,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Gd/Tb",
+        "beta": 2.46,
+        "n_stages": 31,
+        "feed_stage": 16,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Tb/Dy",
+        "beta": 2.46,
+        "n_stages": 31,
+        "feed_stage": 16,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Dy/Ho",
+        "beta": 2.46,
+        "n_stages": 31,
+        "feed_stage": 16,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Ho/Er",
+        "beta": 2.46,
+        "n_stages": 31,
+        "feed_stage": 16,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Er/Yb",
+        "beta": 6.0516,
+        "n_stages": 15,
+        "feed_stage": 8,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      },
+      {
+        "pair": "Yb/Lu",
+        "beta": 2.46,
+        "n_stages": 31,
+        "feed_stage": 16,
+        "extract_purity": 0.999255,
+        "raffinate_purity": 0.999255,
+        "extract_recovery": 0.999255,
+        "raffinate_recovery": 0.999255,
+        "extract_g": 100.0,
+        "raffinate_g": 100.0
+      }
+    ],
+    "y_ho_dehydration": [
+      {
+        "pair": "Y/Ho",
+        "beta": 2.0,
+        "n_stages": 49,
+        "feed_stage": 20,
+        "extract_purity": 0.999055,
+        "raffinate_purity": 0.999968,
+        "extract_recovery": 0.999023,
+        "raffinate_recovery": 0.99997,
+        "extract_g": 9.99969,
+        "raffinate_g": 310.0
+      },
+      {
+        "pair": "Y/Ho",
+        "beta": 3.0,
+        "n_stages": 31,
+        "feed_stage": 13,
+        "extract_purity": 0.999092,
+        "raffinate_purity": 0.999974,
+        "extract_recovery": 0.999208,
+        "raffinate_recovery": 0.999971,
+        "extract_g": 10.0012,
+        "raffinate_g": 309.999
+      },
+      {
+        "pair": "Y/Ho",
+        "beta": 5.0,
+        "n_stages": 21,
+        "feed_stage": 9,
+        "extract_purity": 0.999114,
+        "raffinate_purity": 0.999977,
+        "extract_recovery": 0.999284,
+        "raffinate_recovery": 0.999971,
+        "extract_g": 10.0017,
+        "raffinate_g": 309.998
+      },
+      {
+        "pair": "Y/Ho",
+        "beta": 10.0,
+        "n_stages": 14,
+        "feed_stage": 6,
+        "extract_purity": 0.999021,
+        "raffinate_purity": 0.999968,
+        "extract_recovery": 0.999,
+        "raffinate_recovery": 0.999968,
+        "extract_g": 9.99979,
+        "raffinate_g": 310.0
+      }
+    ]
+  },
+  "batch_countercurrent": {
+    "heavy": {
+      "factor": 1.56844,
+      "n_stages": 32,
+      "feed_stage": 19,
+      "steady_extract_fraction": 0.999807,
+      "cycles_to_1pct": 184,
+      "contacts_to_1pct": 5888,
+      "extract_fraction_at_end": 0.999807,
+      "holdup_feed_portions": 62.229
+    },
+    "light": {
+      "factor": 0.637577,
+      "n_stages": 32,
+      "feed_stage": 19,
+      "steady_extract_fraction": 0.00183388,
+      "cycles_to_1pct": 184,
+      "contacts_to_1pct": 5888,
+      "extract_fraction_at_end": 0.00183388,
+      "holdup_feed_portions": 84.5763
+    },
+    "minutes_per_contact_assumption": 10.0,
+    "startup_hours": {
+      "1": 981.333,
+      "4": 245.333,
+      "8": 122.667,
+      "16": 61.3333,
+      "32": 30.6667
+    }
+  },
+  "techniques": {
+    "status": "screens with stated assumptions, not measurements",
+    "coordination": [
+      {
+        "pair": "La/Nd",
+        "cn9_light": 0.970688,
+        "cn9_heavy": 0.721115,
+        "beta": 1.32734,
+        "fenske_stages_99_9": 48.7804
+      },
+      {
+        "pair": "Nd/Sm",
+        "cn9_light": 0.721115,
+        "cn9_heavy": 0.365864,
+        "beta": 1.87248,
+        "fenske_stages_99_9": 22.0218
+      },
+      {
+        "pair": "Pr/Nd",
+        "cn9_light": 0.858149,
+        "cn9_heavy": 0.721115,
+        "beta": 1.17973,
+        "fenske_stages_99_9": 83.5717
+      },
+      {
+        "pair": "Sm/Gd",
+        "cn9_light": 0.365864,
+        "cn9_heavy": 0.135873,
+        "beta": 2.29806,
+        "fenske_stages_99_9": 16.6015
+      },
+      {
+        "pair": "La/Dy",
+        "cn9_light": 0.970688,
+        "cn9_heavy": 0.0410913,
+        "beta": 12.2815,
+        "fenske_stages_99_9": 5.50757
+      }
+    ],
+    "temperature_swing": [
+      {
+        "beta_t1": 2.46,
+        "t1_k": 298.15,
+        "t2_k": 338.15,
+        "delta_delta_h_kj": 1.0,
+        "beta_t2": 2.58023,
+        "change_pct": 4.88748
+      },
+      {
+        "beta_t1": 2.46,
+        "t1_k": 298.15,
+        "t2_k": 338.15,
+        "delta_delta_h_kj": 2.0,
+        "beta_t2": 2.70634,
+        "change_pct": 10.0138
+      },
+      {
+        "beta_t1": 2.46,
+        "t1_k": 298.15,
+        "t2_k": 338.15,
+        "delta_delta_h_kj": 5.0,
+        "beta_t2": 3.12287,
+        "change_pct": 26.9458
+      },
+      {
+        "beta_t1": 2.46,
+        "t1_k": 298.15,
+        "t2_k": 338.15,
+        "delta_delta_h_kj": 10.0,
+        "beta_t2": 3.96435,
+        "change_pct": 61.1522
+      }
+    ],
+    "crystallization": [
+      {
+        "beta": 1.1,
+        "start_purity": 0.5,
+        "target": 0.999,
+        "crops": 73,
+        "passes_kill_test": false
+      },
+      {
+        "beta": 1.3,
+        "start_purity": 0.5,
+        "target": 0.999,
+        "crops": 27,
+        "passes_kill_test": true
+      },
+      {
+        "beta": 1.5,
+        "start_purity": 0.5,
+        "target": 0.999,
+        "crops": 18,
+        "passes_kill_test": true
+      },
+      {
+        "beta": 2.0,
+        "start_purity": 0.5,
+        "target": 0.999,
+        "crops": 10,
+        "passes_kill_test": true
+      },
+      {
+        "beta": 3.0,
+        "start_purity": 0.5,
+        "target": 0.999,
+        "crops": 7,
+        "passes_kill_test": true
+      }
+    ],
+    "electromigration": [
+      {
+        "k_ratio": 1.2,
+        "level": 1.0,
+        "mobility_weak": 0.35,
+        "mobility_strong": 0.290909,
+        "difference": 0.0590909,
+        "opposite_directions": false
+      },
+      {
+        "k_ratio": 1.5,
+        "level": 0.794328,
+        "mobility_weak": 0.424505,
+        "mobility_strong": 0.293203,
+        "difference": 0.131302,
+        "opposite_directions": false
+      },
+      {
+        "k_ratio": 2.0,
+        "level": 0.630957,
+        "mobility_weak": 0.497078,
+        "mobility_strong": 0.274734,
+        "difference": 0.222344,
+        "opposite_directions": false
+      },
+      {
+        "k_ratio": 3.0,
+        "level": 0.630957,
+        "mobility_weak": 0.497078,
+        "mobility_strong": 0.14938,
+        "difference": 0.347697,
+        "opposite_directions": false
+      }
+    ],
+    "photochemical_eu_10g": [
+      {
+        "moles": 0.0568311,
+        "wavelength_nm": 254.0,
+        "quantum_yield_assumption": 0.01,
+        "lamp_efficiency_assumption": 0.3,
+        "optical_kwh": 0.743494,
+        "electrical_kwh": 2.47831
+      },
+      {
+        "moles": 0.0568311,
+        "wavelength_nm": 254.0,
+        "quantum_yield_assumption": 0.1,
+        "lamp_efficiency_assumption": 0.3,
+        "optical_kwh": 0.0743494,
+        "electrical_kwh": 0.247831
+      },
+      {
+        "moles": 0.0568311,
+        "wavelength_nm": 254.0,
+        "quantum_yield_assumption": 0.5,
+        "lamp_efficiency_assumption": 0.3,
+        "optical_kwh": 0.0148699,
+        "electrical_kwh": 0.0495663
+      }
+    ],
+    "magnetic_carrier": [
+      {
+        "radius_um": 0.05,
+        "gradient_t_m": 100.0,
+        "drift_mm_s": 0.0111111,
+        "seconds_per_cm": 900.0
+      },
+      {
+        "radius_um": 0.1,
+        "gradient_t_m": 100.0,
+        "drift_mm_s": 0.0444444,
+        "seconds_per_cm": 225.0
+      },
+      {
+        "radius_um": 0.5,
+        "gradient_t_m": 100.0,
+        "drift_mm_s": 1.11111,
+        "seconds_per_cm": 9.0
+      },
+      {
+        "radius_um": 1.0,
+        "gradient_t_m": 100.0,
+        "drift_mm_s": 4.44444,
+        "seconds_per_cm": 2.25
+      }
+    ],
+    "free_ion_magnetism": {
+      "element": "Dy",
+      "field_t": 1.0,
+      "energy_over_kT": 0.0238812
+    },
+    "beta_per_kj": {
+      "1": 1.4969,
+      "2": 2.24071,
+      "4": 5.02076,
+      "6": 11.2501
+    }
+  },
+  "secondary": {
+    "lamp_phosphor": {
+      "feed": "spent fluorescent-lamp phosphor",
+      "reo_kg": 1.0,
+      "powder_grade_assumption": 0.2,
+      "powder_kg": 5.0,
+      "mercury_retort_c": 700,
+      "selective_leach": {
+        "h2so4_mol_l": 1.5,
+        "temperature_c": 70,
+        "pulp_kg_m3": 30.0,
+        "liquor_l": 166.667,
+        "h2so4_kg": 24.5197,
+        "literature_recovery": {
+          "Y": 0.92,
+          "Eu": 0.98
+        }
+      },
+      "y_eu_liquor_g": {
+        "Y": 797.0,
+        "Eu": 51.0
+      },
+      "refractory_residue_g": {
+        "La": 40.0,
+        "Ce": 67.0,
+        "Tb": 45.0
+      },
+      "residue_route": "alkali crack on the phosphate cracker; recovery unmeasured",
+      "oxalate": {
+        "rare_earth_mol": 8.22446,
+        "oxalic_dihydrate_stoich_g": 1555.22,
+        "oxalic_dihydrate_charge_g": 1710.75,
+        "excess_design": 1.1,
+        "co_released_mol": 12.3367,
+        "co2_released_mol": 12.3367
+      }
+    },
+    "nimh": {
+      "feed": "NiMH battery leach liquor",
+      "reo_kg": 1.0,
+      "pls_reo_g_l_literature": 15.9269,
+      "liquor_l": 62.7868,
+      "nickel_in_liquor_kg": 2.87563,
+      "double_sulfate": {
+        "temperature_c": 60,
+        "na2so4_kg": 1.37166,
+        "sodium_per_ree": 3.2,
+        "literature_ree_precipitation": 0.99
+      },
+      "conversion": "caustic conversion to hydroxide, then redissolve in sulfuric acid",
+      "naoh_kg_stoich": 0.724266,
+      "oxalate": {
+        "rare_earth_mol": 6.03555,
+        "oxalic_dihydrate_stoich_g": 1141.31,
+        "oxalic_dihydrate_charge_g": 1255.44,
+        "excess_design": 1.1,
+        "co_released_mol": 9.05333,
+        "co2_released_mol": 9.05333
+      }
+    },
+    "polishing": {
+      "feed": "spent glass-polishing powder",
+      "reo_kg": 1.0,
+      "powder_grade_literature_sample": 0.78,
+      "powder_kg": 1.28205,
+      "acid_bake": {
+        "temperature_c": 300,
+        "hours": 2,
+        "h2so4_l": 1.28205,
+        "literature_recovery": {
+          "La": 0.9939,
+          "Ce": 0.8902
+        }
+      },
+      "peroxide_leach": {
+        "temperature_c": 80,
+        "hours": 2,
+        "liquor_l": 51.2821,
+        "h2so4_mol_l": 4.0,
+        "h2o2_mol_l": 0.8,
+        "literature_recovery": {
+          "Ce": 0.993,
+          "La": 0.991
+        }
+      },
+      "h2o2_redox_minimum_mol": 2.56807,
+      "chosen": "acid bake, because the peroxide leach needs 40 times the liquor volume",
+      "oxalate": {
+        "rare_earth_mol": 5.84568,
+        "oxalic_dihydrate_stoich_g": 1105.4,
+        "oxalic_dihydrate_charge_g": 1215.94,
+        "excess_design": 1.1,
+        "co_released_mol": 8.76852,
+        "co2_released_mol": 8.76852
+      }
+    },
+    "smco": {
+      "feed": "SmCo5 magnet scrap",
+      "scrap_kg": 1.0,
+      "sm2o3_g": 391.947,
+      "co3o4_g": 901.643,
+      "leach": {
+        "h2so4_vol_pct": 10,
+        "temperature_c": 80,
+        "hours": 1,
+        "literature_recovery_min": 0.95
+      },
+      "samarium_double_sulfate": {
+        "temperature_c": 80,
+        "na2so4_per_sm": 4.0,
+        "na2so4_kg": 1.27719,
+        "literature_precipitation": 0.984
+      },
+      "cobalt_oxalate": {
+        "temperature_c": 60,
+        "oxalate_per_co": 1.25,
+        "oxalic_dihydrate_kg": 1.77013,
+        "calcine_c": 450,
+        "literature_precipitation": 0.997
+      },
+      "cascade_needed": false
+    },
+    "bauxite_residue": {
+      "feed": "bauxite residue",
+      "residue_t": 1.0,
+      "sc_contained_g": 100.0,
+      "h2so4_kg": 275.0,
+      "water_m3": 2.36,
+      "sc_leached_g": 20.5,
+      "sc_in_liquor_mg_l": 8.68644,
+      "sc_recovered_g": 19.065,
+      "sc2o3_g": 29.2423,
+      "concentrate_g_at_22pct": 86.6591,
+      "residue_t_per_kg_sc2o3": 34.197,
+      "literature": {
+        "sc_extraction": 0.205,
+        "resin_recovery": 0.93,
+        "concentrate_sc_fraction": 0.22
+      }
+    }
+  },
+  "metal_routes": [
+    {
+      "element": "Sc",
+      "melting_c": 1541,
+      "boiling_c": 2836,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 144.77,
+        "fluoride": 147.851,
+        "Ca": 95.9019,
+        "Mg": 20.5884,
+        "CaCl2": 133.066
+      },
+      "metal_g_if_complete": 65.1966,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for this element"
+    },
+    {
+      "element": "Y",
+      "melting_c": 1526,
+      "boiling_c": 2930,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 88.4157,
+        "fluoride": 129.224,
+        "Ca": 58.5705,
+        "Mg": 24.8667,
+        "CaCl2": 116.302
+      },
+      "metal_g_if_complete": 78.7444,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for this element"
+    },
+    {
+      "element": "La",
+      "melting_c": 920,
+      "boiling_c": 3464,
+      "oxide_g": 100.0,
+      "route": "CaCl2-fluxed calcium reduction of fluoride",
+      "temperature_c": 850,
+      "crucible": "mild steel",
+      "atmosphere": "argon",
+      "charge_g": {
+        "NH4HF2": 61.2788,
+        "fluoride": 120.255,
+        "Ca": 40.5938,
+        "CaCl2": 136.252
+      },
+      "metal_g_if_complete": 85.2683,
+      "finish": "consolidate above the melting point"
+    },
+    {
+      "element": "Ce",
+      "melting_c": 795,
+      "boiling_c": 3443,
+      "oxide_g": 100.0,
+      "route": "CaCl2-fluxed calcium reduction of fluoride",
+      "temperature_c": 850,
+      "crucible": "mild steel",
+      "atmosphere": "argon",
+      "charge_g": {
+        "NH4HF2": 57.9995,
+        "fluoride": 114.523,
+        "Ca": 38.4215,
+        "CaCl2": 128.961
+      },
+      "metal_g_if_complete": 81.4088,
+      "finish": "separate from salt"
+    },
+    {
+      "element": "Pr",
+      "melting_c": 935,
+      "boiling_c": 3130,
+      "oxide_g": 100.0,
+      "route": "CaCl2-fluxed calcium reduction of fluoride",
+      "temperature_c": 850,
+      "crucible": "mild steel",
+      "atmosphere": "argon",
+      "charge_g": {
+        "NH4HF2": 58.6381,
+        "fluoride": 116.249,
+        "Ca": 38.8445,
+        "CaCl2": 130.381
+      },
+      "metal_g_if_complete": 82.7704,
+      "finish": "consolidate above the melting point"
+    },
+    {
+      "element": "Nd",
+      "melting_c": 1024,
+      "boiling_c": 3074,
+      "oxide_g": 100.0,
+      "route": "CaCl2-fluxed calcium reduction of fluoride",
+      "temperature_c": 850,
+      "crucible": "mild steel",
+      "atmosphere": "argon",
+      "charge_g": {
+        "NH4HF2": 59.3349,
+        "fluoride": 119.612,
+        "Ca": 39.3061,
+        "CaCl2": 131.93
+      },
+      "metal_g_if_complete": 85.7356,
+      "finish": "consolidate above the melting point"
+    },
+    {
+      "element": "Sm",
+      "melting_c": 1072,
+      "boiling_c": 1900,
+      "oxide_g": 100.0,
+      "route": "lanthanothermic reduction-distillation",
+      "temperature_c": 1350,
+      "condenser_c": 350,
+      "crucible": "tantalum",
+      "atmosphere": "vacuum",
+      "charge_g": {
+        "oxide": 100.0,
+        "La": 87.633
+      },
+      "metal_g_if_complete": 86.2361,
+      "finish": "collect condensate"
+    },
+    {
+      "element": "Eu",
+      "melting_c": 826,
+      "boiling_c": 1529,
+      "oxide_g": 100.0,
+      "route": "lanthanothermic reduction-distillation",
+      "temperature_c": 1150,
+      "condenser_c": 350,
+      "crucible": "tantalum",
+      "atmosphere": "vacuum",
+      "charge_g": {
+        "oxide": 100.0,
+        "La": 86.8341
+      },
+      "metal_g_if_complete": 86.3616,
+      "finish": "collect condensate"
+    },
+    {
+      "element": "Gd",
+      "melting_c": 1312,
+      "boiling_c": 3000,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 55.0765,
+        "fluoride": 118.205,
+        "Ca": 36.4851,
+        "Mg": 27.3977,
+        "CaCl2": 106.384
+      },
+      "metal_g_if_complete": 86.7593,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for Y and Sc; carried over to this element as a starting point"
+    },
+    {
+      "element": "Tb",
+      "melting_c": 1356,
+      "boiling_c": 3123,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 53.4044,
+        "fluoride": 115.512,
+        "Ca": 35.3775,
+        "Mg": 26.8489,
+        "CaCl2": 103.961
+      },
+      "metal_g_if_complete": 85.0215,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for Y and Sc; carried over to this element as a starting point"
+    },
+    {
+      "element": "Dy",
+      "melting_c": 1407,
+      "boiling_c": 2567,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 53.526,
+        "fluoride": 117.692,
+        "Ca": 35.458,
+        "Mg": 27.5154,
+        "CaCl2": 105.923
+      },
+      "metal_g_if_complete": 87.1321,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for Y and Sc; carried over to this element as a starting point"
+    },
+    {
+      "element": "Ho",
+      "melting_c": 1461,
+      "boiling_c": 2600,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 52.8376,
+        "fluoride": 117.465,
+        "Ca": 35.002,
+        "Mg": 27.5677,
+        "CaCl2": 105.718
+      },
+      "metal_g_if_complete": 87.2976,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for Y and Sc; carried over to this element as a starting point"
+    },
+    {
+      "element": "Er",
+      "melting_c": 1529,
+      "boiling_c": 2868,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 52.1942,
+        "fluoride": 117.252,
+        "Ca": 34.5757,
+        "Mg": 27.6165,
+        "CaCl2": 105.527
+      },
+      "metal_g_if_complete": 87.4523,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for Y and Sc; carried over to this element as a starting point"
+    },
+    {
+      "element": "Tm",
+      "melting_c": 1545,
+      "boiling_c": 1950,
+      "oxide_g": 100.0,
+      "route": "lanthanothermic reduction-distillation",
+      "temperature_c": 1400,
+      "condenser_c": 350,
+      "crucible": "tantalum",
+      "atmosphere": "vacuum",
+      "charge_g": {
+        "oxide": 100.0,
+        "La": 79.1964
+      },
+      "metal_g_if_complete": 87.5612,
+      "finish": "resublime"
+    },
+    {
+      "element": "Yb",
+      "melting_c": 824,
+      "boiling_c": 1196,
+      "oxide_g": 100.0,
+      "route": "lanthanothermic reduction-distillation",
+      "temperature_c": 1300,
+      "condenser_c": 350,
+      "crucible": "tantalum",
+      "atmosphere": "vacuum",
+      "charge_g": {
+        "oxide": 100.0,
+        "La": 77.544
+      },
+      "metal_g_if_complete": 87.8207,
+      "finish": "collect condensate"
+    },
+    {
+      "element": "Lu",
+      "melting_c": 1652,
+      "boiling_c": 3402,
+      "oxide_g": 100.0,
+      "route": "magnesium intermediate-alloy reduction of fluoride",
+      "temperature_c": 960,
+      "crucible": "titanium",
+      "atmosphere": "helium or argon",
+      "charge_g": {
+        "NH4HF2": 50.1721,
+        "fluoride": 116.584,
+        "Ca": 33.2363,
+        "Mg": 27.77,
+        "CaCl2": 104.925
+      },
+      "metal_g_if_complete": 87.9384,
+      "finish": "sublime magnesium at 900-950 °C under vacuum, then arc melt",
+      "basis": "literature for Y and Sc; carried over to this element as a starting point"
+    }
+  ],
+  "magnet_alloy": {
+    "nd_g": 102.883,
+    "fe_g": 14.0295,
+    "alloy_g": 116.912,
+    "temperature_c": 850,
+    "basis": "88 wt% Nd / 12 wt% Fe pool described in EP 0492681 A2"
+  },
+  "scale_up": {
+    "status": "design scenarios from stated assumptions, not plant measurements",
+    "cerium_basis_correction": {
+      "old_metal_basis_mol": 3.50424,
+      "oxide_basis": {
+        "ceo2_g": 491.0,
+        "cerium_mol": 2.85276,
+        "faradays": 8.0,
+        "current_a": 25.0,
+        "hours": 24.4666,
+        "energy_kwh": 1.34566,
+        "anode_area_m2": 0.1
+      }
+    },
+    "plants": [
+      {
+        "reo_kg_per_day": 1,
+        "ore_kg_per_day": 16.6667,
+        "concentrate_kg_per_day": 1.66667,
+        "leach_liquor_l_per_day": 13.3333,
+        "h2so4_kg_per_day": 1.96158,
+        "oxalic_dihydrate_kg_per_day": 1.23532,
+        "lime_kg_per_day": 0.821791,
+        "gypsum_kg_per_day": 1.90967,
+        "mill": {
+          "diameter_m": 0.3,
+          "rpm": 57.9217
+        },
+        "leach_tank": {
+          "working_l": 3.26087,
+          "total_l": 4.65839,
+          "diameter_m": 0.181015,
+          "height_m": 0.181015
+        },
+        "cerium_cell": {
+          "ceo2_g": 491.0,
+          "cerium_mol": 2.85276,
+          "faradays": 8.0,
+          "current_a": 30.5833,
+          "hours": 20.0,
+          "energy_kwh": 1.34566,
+          "anode_area_m2": 0.122333
+        },
+        "mixer_settler": {
+          "theoretical_stages": 93,
+          "efficiency_assumption": 0.8,
+          "actual_stages": 117,
+          "mixer_l": 0.0666667,
+          "settler_m2": 0.000925926,
+          "bank_floor_m2": 0.140833
+        },
+        "energy_kwh_per_day": {
+          "grinding": 0.123356,
+          "leach_heating": 0.387037,
+          "cerium_cell": 1.34566,
+          "calcination": 1.5191,
+          "mixer_settlers": 0.156
+        },
+        "energy_kwh_per_kg_reo": 3.53115,
+        "co_from_calcine_kg_per_day": 0.249519
+      },
+      {
+        "reo_kg_per_day": 10,
+        "ore_kg_per_day": 166.667,
+        "concentrate_kg_per_day": 16.6667,
+        "leach_liquor_l_per_day": 133.333,
+        "h2so4_kg_per_day": 19.6158,
+        "oxalic_dihydrate_kg_per_day": 12.3532,
+        "lime_kg_per_day": 8.21791,
+        "gypsum_kg_per_day": 19.0967,
+        "mill": {
+          "diameter_m": 0.422786,
+          "rpm": 48.7912
+        },
+        "leach_tank": {
+          "working_l": 32.6087,
+          "total_l": 46.5839,
+          "diameter_m": 0.389986,
+          "height_m": 0.389986
+        },
+        "cerium_cell": {
+          "ceo2_g": 4910.0,
+          "cerium_mol": 28.5276,
+          "faradays": 8.0,
+          "current_a": 305.833,
+          "hours": 20.0,
+          "energy_kwh": 13.4566,
+          "anode_area_m2": 1.22333
+        },
+        "mixer_settler": {
+          "theoretical_stages": 93,
+          "efficiency_assumption": 0.8,
+          "actual_stages": 117,
+          "mixer_l": 0.666667,
+          "settler_m2": 0.00925926,
+          "bank_floor_m2": 1.40833
+        },
+        "energy_kwh_per_day": {
+          "grinding": 1.23356,
+          "leach_heating": 3.87037,
+          "cerium_cell": 13.4566,
+          "calcination": 15.191,
+          "mixer_settlers": 1.56
+        },
+        "energy_kwh_per_kg_reo": 3.53115,
+        "co_from_calcine_kg_per_day": 2.49519
+      },
+      {
+        "reo_kg_per_day": 100,
+        "ore_kg_per_day": 1666.67,
+        "concentrate_kg_per_day": 166.667,
+        "leach_liquor_l_per_day": 1333.33,
+        "h2so4_kg_per_day": 196.158,
+        "oxalic_dihydrate_kg_per_day": 123.532,
+        "lime_kg_per_day": 82.1791,
+        "gypsum_kg_per_day": 190.967,
+        "mill": {
+          "diameter_m": 0.910865,
+          "rpm": 33.241
+        },
+        "leach_tank": {
+          "working_l": 326.087,
+          "total_l": 465.839,
+          "diameter_m": 0.840198,
+          "height_m": 0.840198
+        },
+        "cerium_cell": {
+          "ceo2_g": 49100.0,
+          "cerium_mol": 285.276,
+          "faradays": 8.0,
+          "current_a": 3058.33,
+          "hours": 20.0,
+          "energy_kwh": 134.566,
+          "anode_area_m2": 12.2333
+        },
+        "mixer_settler": {
+          "theoretical_stages": 93,
+          "efficiency_assumption": 0.8,
+          "actual_stages": 117,
+          "mixer_l": 6.66667,
+          "settler_m2": 0.0925926,
+          "bank_floor_m2": 14.0833
+        },
+        "energy_kwh_per_day": {
+          "grinding": 12.3356,
+          "leach_heating": 38.7037,
+          "cerium_cell": 134.566,
+          "calcination": 151.91,
+          "mixer_settlers": 15.6
+        },
+        "energy_kwh_per_kg_reo": 3.53115,
+        "co_from_calcine_kg_per_day": 24.9519
+      },
+      {
+        "reo_kg_per_day": 1000,
+        "ore_kg_per_day": 16666.7,
+        "concentrate_kg_per_day": 1666.67,
+        "leach_liquor_l_per_day": 13333.3,
+        "h2so4_kg_per_day": 1961.58,
+        "oxalic_dihydrate_kg_per_day": 1235.32,
+        "lime_kg_per_day": 821.791,
+        "gypsum_kg_per_day": 1909.67,
+        "mill": {
+          "diameter_m": 1.9624,
+          "rpm": 22.6469
+        },
+        "leach_tank": {
+          "working_l": 3260.87,
+          "total_l": 4658.39,
+          "diameter_m": 1.81015,
+          "height_m": 1.81015
+        },
+        "cerium_cell": {
+          "ceo2_g": 491000.0,
+          "cerium_mol": 2852.76,
+          "faradays": 8.0,
+          "current_a": 30583.3,
+          "hours": 20.0,
+          "energy_kwh": 1345.66,
+          "anode_area_m2": 122.333
+        },
+        "mixer_settler": {
+          "theoretical_stages": 93,
+          "efficiency_assumption": 0.8,
+          "actual_stages": 117,
+          "mixer_l": 66.6667,
+          "settler_m2": 0.925926,
+          "bank_floor_m2": 140.833
+        },
+        "energy_kwh_per_day": {
+          "grinding": 123.356,
+          "leach_heating": 387.037,
+          "cerium_cell": 1345.66,
+          "calcination": 1519.1,
+          "mixer_settlers": 156.0
+        },
+        "energy_kwh_per_kg_reo": 3.53115,
+        "co_from_calcine_kg_per_day": 249.519
+      }
+    ],
+    "water": {
+      "leach_l": 13.3333,
+      "wash_l": 6.66667,
+      "scrub_l": 6.66667,
+      "gross_l": 26.6667,
+      "recycle_assumption": 0.8,
+      "fresh_l": 5.33333
+    }
+  },
+  "economics": {
+    "status": "illustrative prices only, not market quotes",
+    "oxide_prices_usd_kg": {
+      "La": 1.0,
+      "Ce": 1.0,
+      "Pr": 60.0,
+      "Nd": 60.0,
+      "Sm": 2.0,
+      "Eu": 30.0,
+      "Gd": 30.0,
+      "Tb": 1000.0,
+      "Dy": 250.0,
+      "Ho": 60.0,
+      "Y": 8.0,
+      "Er": 40.0,
+      "Tm": 100.0,
+      "Yb": 15.0,
+      "Lu": 800.0,
+      "Sc": 800.0
+    },
+    "baskets": {
+      "bastnasite": {
+        "total_usd": 10.5895,
+        "products": [
+          {
+            "product": "Nd",
+            "grams": 119.876,
+            "usd": 7.19257
+          },
+          {
+            "product": "Pr",
+            "grams": 42.9524,
+            "usd": 2.57715
+          },
+          {
+            "product": "Ce",
+            "grams": 490.644,
+            "usd": 0.490644
+          },
+          {
+            "product": "La",
+            "grams": 329.133,
+            "usd": 0.329133
+          },
+          {
+            "product": "Sm+Eu+Gd+Dy+Y",
+            "grams": 13.9853,
+            "usd": 0.0
+          }
+        ]
+      },
+      "clay": {
+        "total_usd": 47.8927,
+        "products": [
+          {
+            "product": "Dy",
+            "grams": 49.9905,
+            "usd": 12.4976
+          },
+          {
+            "product": "Nd",
+            "grams": 179.971,
+            "usd": 10.7982
+          },
+          {
+            "product": "Tb",
+            "grams": 10.0157,
+            "usd": 10.0157
+          },
+          {
+            "product": "Lu",
+            "grams": 10.0029,
+            "usd": 8.00228
+          },
+          {
+            "product": "Pr",
+            "grams": 49.9819,
+            "usd": 2.99892
+          },
+          {
+            "product": "Gd",
+            "grams": 49.9637,
+            "usd": 1.49891
+          },
+          {
+            "product": "Er",
+            "grams": 30.0061,
+            "usd": 1.20025
+          },
+          {
+            "product": "Yb",
+            "grams": 19.9905,
+            "usd": 0.299858
+          },
+          {
+            "product": "Eu",
+            "grams": 9.42417,
+            "usd": 0.282725
+          },
+          {
+            "product": "La",
+            "grams": 218.708,
+            "usd": 0.218708
+          },
+          {
+            "product": "Sm",
+            "grams": 39.7387,
+            "usd": 0.0794773
+          },
+          {
+            "product": "Ce",
+            "grams": 9.92118,
+            "usd": 0.0
+          },
+          {
+            "product": "Ho+Y",
+            "grams": 319.93,
+            "usd": 0.0
+          }
+        ]
+      },
+      "monazite": {
+        "total_usd": 17.0728,
+        "products": [
+          {
+            "product": "Nd",
+            "grams": 169.824,
+            "usd": 10.1894
+          },
+          {
+            "product": "Pr",
+            "grams": 49.9366,
+            "usd": 2.99619
+          },
+          {
+            "product": "Dy",
+            "grams": 9.92097,
+            "usd": 2.48024
+          },
+          {
+            "product": "Ce",
+            "grams": 469.704,
+            "usd": 0.469704
+          },
+          {
+            "product": "Gd",
+            "grams": 14.9789,
+            "usd": 0.449367
+          },
+          {
+            "product": "La",
+            "grams": 237.98,
+            "usd": 0.23798
+          },
+          {
+            "product": "Y",
+            "grams": 17.98,
+            "usd": 0.14384
+          },
+          {
+            "product": "Eu",
+            "grams": 1.88317,
+            "usd": 0.056495
+          },
+          {
+            "product": "Sm",
+            "grams": 24.7584,
+            "usd": 0.0495168
+          }
+        ]
+      },
+      "xenotime": {
+        "total_usd": 52.0281,
+        "products": [
+          {
+            "product": "Dy",
+            "grams": 69.9731,
+            "usd": 17.4933
+          },
+          {
+            "product": "Tb",
+            "grams": 14.9952,
+            "usd": 14.9952
+          },
+          {
+            "product": "Lu",
+            "grams": 15.0021,
+            "usd": 12.0017
+          },
+          {
+            "product": "Nd",
+            "grams": 59.9894,
+            "usd": 3.59936
+          },
+          {
+            "product": "Er",
+            "grams": 50.0167,
+            "usd": 2.00067
+          },
+          {
+            "product": "Gd",
+            "grams": 39.9881,
+            "usd": 1.19964
+          },
+          {
+            "product": "Yb",
+            "grams": 39.985,
+            "usd": 0.599775
+          },
+          {
+            "product": "Sm",
+            "grams": 34.7448,
+            "usd": 0.0694896
+          },
+          {
+            "product": "Ce",
+            "grams": 39.1165,
+            "usd": 0.0391165
+          },
+          {
+            "product": "La",
+            "grams": 29.8127,
+            "usd": 0.0298127
+          },
+          {
+            "product": "Ho+Y",
+            "grams": 604.878,
+            "usd": 0.0
+          }
+        ]
+      },
+      "lamp_phosphor": {
+        "total_usd": 53.0073,
+        "products": [
+          {
+            "product": "Tb",
+            "grams": 44.9977,
+            "usd": 44.9977
+          },
+          {
+            "product": "Y",
+            "grams": 796.843,
+            "usd": 6.37474
+          },
+          {
+            "product": "Eu",
+            "grams": 48.0635,
+            "usd": 1.4419
+          },
+          {
+            "product": "Eu",
+            "grams": 2.92693,
+            "usd": 0.0878079
+          },
+          {
+            "product": "Ce",
+            "grams": 65.3923,
+            "usd": 0.0653923
+          },
+          {
+            "product": "La",
+            "grams": 39.745,
+            "usd": 0.039745
+          }
+        ]
+      },
+      "nimh": {
+        "total_usd": 7.46712,
+        "products": [
+          {
+            "product": "Nd",
+            "grams": 69.923,
+            "usd": 4.19538
+          },
+          {
+            "product": "Pr",
+            "grams": 39.6937,
+            "usd": 2.38162
+          },
+          {
+            "product": "La",
+            "grams": 649.753,
+            "usd": 0.649753
+          },
+          {
+            "product": "Ce",
+            "grams": 240.363,
+            "usd": 0.240363
+          }
+        ]
+      },
+      "polishing": {
+        "total_usd": 1.76394,
+        "products": [
+          {
+            "product": "Ce",
+            "grams": 882.517,
+            "usd": 0.882517
+          },
+          {
+            "product": "Nd",
+            "grams": 12.986,
+            "usd": 0.779162
+          },
+          {
+            "product": "La",
+            "grams": 102.26,
+            "usd": 0.10226
+          }
+        ]
+      },
+      "magnet": {
+        "total_usd": 28.601,
+        "products": [
+          {
+            "product": "Nd",
+            "grams": 259.648,
+            "usd": 15.5789
+          },
+          {
+            "product": "Pr",
+            "grams": 81.973,
+            "usd": 4.91838
+          },
+          {
+            "product": "Dy",
+            "grams": 18.3291,
+            "usd": 4.58227
+          },
+          {
+            "product": "Tb",
+            "grams": 3.52151,
+            "usd": 3.52151
+          }
+        ]
+      },
+      "lamp_y_eu_liquor": {
+        "total_usd": 7.90601,
+        "products": [
+          {
+            "product": "Y",
+            "grams": 797.0,
+            "usd": 6.376
+          },
+          {
+            "product": "Eu",
+            "grams": 48.0726,
+            "usd": 1.44218
+          },
+          {
+            "product": "Eu",
+            "grams": 2.92792,
+            "usd": 0.0878375
+          }
+        ]
+      },
+      "lamp_residue": {
+        "total_usd": 45.0681,
+        "products": [
+          {
+            "product": "Tb",
+            "grams": 44.9615,
+            "usd": 44.9615
+          },
+          {
+            "product": "Ce",
+            "grams": 66.9677,
+            "usd": 0.0669677
+          },
+          {
+            "product": "La",
+            "grams": 39.6476,
+            "usd": 0.0396476
+          }
+        ]
+      }
+    },
+    "operating_1kg": {
+      "usd_per_day": {
+        "h2so4": 0.294237,
+        "oxalic": 1.23532,
+        "lime": 0.123269,
+        "power": 0.353115
+      },
+      "total_usd_per_day": 2.00594,
+      "usd_per_kg_reo": 2.00594,
+      "excludes": "feed, labor, capital, solvent losses, waste disposal"
+    }
+  },
+  "controls": {
+    "loops": [
+      {
+        "loop": "leach temperature",
+        "setpoint": 50.0,
+        "unit": "°C",
+        "band": 3.0,
+        "trip": 65.0,
+        "action": "cut heater"
+      },
+      {
+        "loop": "cerium anode potential",
+        "setpoint": 1.62,
+        "unit": "V vs SHE",
+        "band": 0.02,
+        "trip": 1.7,
+        "action": "reduce current"
+      },
+      {
+        "loop": "cerium precipitation pH",
+        "setpoint": 4.8,
+        "unit": "pH",
+        "band": 0.1,
+        "trip": 5.2,
+        "action": "stop base dosing"
+      },
+      {
+        "loop": "europium cathode potential",
+        "setpoint": -0.55,
+        "unit": "V vs SHE",
+        "band": 0.05,
+        "trip": -0.7,
+        "action": "reduce current"
+      },
+      {
+        "loop": "iron polish pH",
+        "setpoint": 5.0,
+        "unit": "pH",
+        "band": 0.1,
+        "trip": 5.5,
+        "action": "stop base dosing"
+      },
+      {
+        "loop": "alkali crack temperature",
+        "setpoint": 140.0,
+        "unit": "°C",
+        "band": 5.0,
+        "trip": 160.0,
+        "action": "cut heater"
+      },
+      {
+        "loop": "calciner temperature",
+        "setpoint": 900.0,
+        "unit": "°C",
+        "band": 10.0,
+        "trip": 950.0,
+        "action": "cut heater"
+      },
+      {
+        "loop": "afterburner temperature",
+        "setpoint": 800.0,
+        "unit": "°C",
+        "band": 20.0,
+        "trip": 750.0,
+        "action": "stop calciner feed"
+      },
+      {
+        "loop": "reduction furnace temperature",
+        "setpoint": 850.0,
+        "unit": "°C",
+        "band": 10.0,
+        "trip": 900.0,
+        "action": "cut heater"
+      },
+      {
+        "loop": "mercury retort temperature",
+        "setpoint": 700.0,
+        "unit": "°C",
+        "band": 15.0,
+        "trip": 760.0,
+        "action": "cut heater"
+      },
+      {
+        "loop": "distillation retort temperature",
+        "setpoint": 1350.0,
+        "unit": "°C",
+        "band": 20.0,
+        "trip": 1450.0,
+        "action": "cut heater"
+      }
+    ],
+    "interlocks": [
+      "Cerium and europium cells cannot be energized unless the scrubber fan is running.",
+      "The europium cell cannot be energized until the headspace is purged with inert gas.",
+      "The calciner cannot heat above 200 °C until the afterburner is at temperature.",
+      "The reduction and distillation furnaces cannot heat until the vessel is evacuated and backfilled.",
+      "The mercury retort cannot heat until the condenser is cold and the exhaust is flowing.",
+      "Mixer-settler feed pumps stop if the settler interface leaves its band.",
+      "Acid dosing stops on high tank level."
+    ],
+    "schedule": {
+      "banks": 16,
+      "cycles": 200,
+      "steps": [
+        {
+          "step": "crush and mill",
+          "start_h": 0.0,
+          "hours": 4.0
+        },
+        {
+          "step": "leach",
+          "start_h": 4.0,
+          "hours": 4.0
+        },
+        {
+          "step": "filter",
+          "start_h": 8.0,
+          "hours": 1.0
+        },
+        {
+          "step": "impurity rejection",
+          "start_h": 9.0,
+          "hours": 2.0
+        },
+        {
+          "step": "cerium cell",
+          "start_h": 11.0,
+          "hours": 24.4666
+        },
+        {
+          "step": "cascade",
+          "start_h": 35.4666,
+          "hours": 193.75
+        },
+        {
+          "step": "oxalate precipitation",
+          "start_h": 229.217,
+          "hours": 2.0
+        },
+        {
+          "step": "calcination",
+          "start_h": 231.217,
+          "hours": 8.0
+        }
+      ],
+      "total_h": 239.217
+    },
+    "schedule_full_bank": {
+      "banks": 93,
+      "cycles": 200,
+      "steps": [
+        {
+          "step": "crush and mill",
+          "start_h": 0.0,
+          "hours": 4.0
+        },
+        {
+          "step": "leach",
+          "start_h": 4.0,
+          "hours": 4.0
+        },
+        {
+          "step": "filter",
+          "start_h": 8.0,
+          "hours": 1.0
+        },
+        {
+          "step": "impurity rejection",
+          "start_h": 9.0,
+          "hours": 2.0
+        },
+        {
+          "step": "cerium cell",
+          "start_h": 11.0,
+          "hours": 24.4666
+        },
+        {
+          "step": "cascade",
+          "start_h": 35.4666,
+          "hours": 33.3333
+        },
+        {
+          "step": "oxalate precipitation",
+          "start_h": 68.8,
+          "hours": 2.0
+        },
+        {
+          "step": "calcination",
+          "start_h": 70.8,
+          "hours": 8.0
+        }
+      ],
+      "total_h": 78.8
+    }
+  },
+  "icp_lines": [
+    {
+      "element": "Ce",
+      "primary_nm": 418.66,
+      "backup_nm": 413.765,
+      "avoid_when": "Zr present near 418.67 nm",
+      "source": "A protocol"
+    },
+    {
+      "element": "Pr",
+      "primary_nm": 414.311,
+      "backup_nm": 422.535,
+      "avoid_when": "Dy or Mo on 414.311; use 422.535 if Tb/Nb is high",
+      "source": "A protocol"
+    },
+    {
+      "element": "Nd",
+      "primary_nm": 406.109,
+      "backup_nm": 415.608,
+      "avoid_when": "Ce-rich liquor: do not use 401.225 nm (Ce 401.239 nm)",
+      "source": "A protocol"
+    },
+    {
+      "element": "Sm",
+      "primary_nm": 359.26,
+      "backup_nm": 442.434,
+      "avoid_when": "Confirm against a second line in Fe-rich magnet liquor",
+      "source": "A protocol"
+    },
+    {
+      "element": "Eu",
+      "primary_nm": 381.967,
+      "backup_nm": 412.97,
+      "avoid_when": "Strong line; check neighbors within 30 pm",
+      "source": "A protocol"
+    },
+    {
+      "element": "Gd",
+      "primary_nm": 342.247,
+      "backup_nm": 336.223,
+      "avoid_when": "Use the backup if the primary sits on a matrix line",
+      "source": "A protocol"
+    },
+    {
+      "element": "Tb",
+      "primary_nm": 350.917,
+      "backup_nm": 367.635,
+      "avoid_when": "Low abundance; ICP-MS if the oxide spec is sub-100 ppm",
+      "source": "A protocol"
+    },
+    {
+      "element": "Dy",
+      "primary_nm": 353.17,
+      "backup_nm": 364.54,
+      "avoid_when": "Confirm in Nd-rich magnet liquor",
+      "source": "A protocol"
+    },
+    {
+      "element": "Y",
+      "primary_nm": 371.03,
+      "backup_nm": 324.228,
+      "avoid_when": "371.030 can sit near Fe; switch if Fe is not yet rejected",
+      "source": "A protocol"
+    },
+    {
+      "element": "Fe",
+      "primary_nm": 259.94,
+      "backup_nm": 238.204,
+      "avoid_when": "Use 238.204 if 259.940 is saturated in magnet liquor",
+      "source": "A protocol"
+    },
+    {
+      "element": "Al",
+      "primary_nm": 396.152,
+      "backup_nm": 308.215,
+      "avoid_when": "396.152 is sensitive and easy to contaminate",
+      "source": "A protocol"
+    },
+    {
+      "element": "Th",
+      "primary_nm": 283.73,
+      "backup_nm": 401.913,
+      "avoid_when": "Prefer ICP-MS below 1 mg/L",
+      "source": "A protocol"
+    },
+    {
+      "element": "La",
+      "primary_nm": 408.672,
+      "backup_nm": 333.749,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Ho",
+      "primary_nm": 345.6,
+      "backup_nm": 339.898,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Er",
+      "primary_nm": 337.271,
+      "backup_nm": 349.91,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Tm",
+      "primary_nm": 313.126,
+      "backup_nm": 346.22,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Yb",
+      "primary_nm": 328.937,
+      "backup_nm": 369.419,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Lu",
+      "primary_nm": 261.542,
+      "backup_nm": 291.139,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Sc",
+      "primary_nm": 361.384,
+      "backup_nm": 357.253,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Co",
+      "primary_nm": 228.616,
+      "backup_nm": 238.892,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Ni",
+      "primary_nm": 231.604,
+      "backup_nm": 221.647,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Ca",
+      "primary_nm": 317.933,
+      "backup_nm": 393.366,
+      "source": "starting wavelength, confirm on instrument"
+    },
+    {
+      "element": "Hg",
+      "primary_nm": 194.227,
+      "backup_nm": 253.652,
+      "source": "starting wavelength, confirm on instrument"
+    }
+  ]
+}

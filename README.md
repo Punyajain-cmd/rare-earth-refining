@@ -10,6 +10,8 @@ tags:
 
 Publication links are in [PUBLISH.md](PUBLISH.md). The completion state is [COMPLETE.md](COMPLETE.md). The metal finish is [METAL.md](METAL.md). The design-study paper is [papers/design_study.md](papers/design_study.md). The static site is in `site/`. The complete file list is [INDEX.md](INDEX.md). Clay, magnet, and phosphate routes are [CLAY.md](CLAY.md), [MAGNET.md](MAGNET.md), and [PHOSPHATE.md](PHOSPHATE.md). Waste streams are [WASTE.md](WASTE.md). The measurement order is [COMMISSIONING.md](COMMISSIONING.md). Clay, magnet, and phosphate operations are [LINE_OPERATIONS.md](LINE_OPERATIONS.md). Their batch sheets are [LINE_BATCH.md](LINE_BATCH.md). Safety limits are [SAFETY.md](SAFETY.md). Start with [REPORT.md](REPORT.md) for the closed cascade design. [IDEA.md](IDEA.md) sizes the dehydration pore, the kinetic-ligand clock, and the cerium finish. [PLANT.md](PLANT.md) is the minimum bastnäsite line. [MANUFACTURING.md](MANUFACTURING.md), [OPERATIONS.md](OPERATIONS.md), [BATCH_SHEET.md](BATCH_SHEET.md), [HEAT_TREATMENT.md](HEAT_TREATMENT.md), and [MACHINE_DESIGN.md](MACHINE_DESIGN.md) run that line as a 1 kg oxide batch. Editable STEP models are in `manufacturing/cad/step/`.
 
+The expansion adds [ELEMENT_TRAINS.md](ELEMENT_TRAINS.md), [SECONDARY_FEEDS.md](SECONDARY_FEEDS.md), [TECHNIQUES.md](TECHNIQUES.md), [METAL_ROUTES.md](METAL_ROUTES.md), [SCALE_UP.md](SCALE_UP.md), the tables in [EXPANSION_TABLES.md](EXPANSION_TABLES.md), and the paper [papers/expansion_study.md](papers/expansion_study.md).
+
 This workspace builds new rare-earth extraction and refining techniques from first principles. Industrial solvent extraction is the baseline to beat. The balances are models, not plant assays.
 
 The hard problem is selective separation. The rare earths sit together in the same ores, share the +3 oxidation state, and differ mainly by a ~0.01 Å lanthanide-contraction step between neighbors. Any new technique must turn a small physical difference into a usable chemical-potential split, then survive kinetics, energy, waste, and scale.
@@ -53,6 +55,16 @@ python run_flowsheet.py
 ```
 
 `run_flowsheet.py` writes `experiments/results/flowsheet_balance.json`. It searches cascade lengths and takes several minutes. The bastnäsite result is a linear-equilibrium balance: neodymium falls from 56 stages at β = 1.70 to 32 stages at β = 2.46, and a neodymium cut that skips the heavy group cannot exceed 89.6% purity.
+
+```powershell
+python models/run_expansion.py
+python models/write_tables.py
+python models/build_site.py
+python tests/test_expansion.py
+python ree.py train bastnasite
+```
+
+`run_expansion.py` writes `experiments/results/expansion.json`. `ree.py` runs the train planner, binary cascades, metal routes, and scale-up from the command line.
 
 ## Experiments
 

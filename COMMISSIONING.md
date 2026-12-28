@@ -20,3 +20,10 @@ Do the measurements in this order. A failed kill stops the next step.
 14. Metal finish only after an oxide lot passes. Sheet: `experiments/E1_metal_protocol.md`.
 
 Record the assay, the mass, and the kill decision. Do not replace a missing measurement with a model number.
+
+## Expansion checks
+
+15. Mixer-settler β and stage efficiency. Sheet: `experiments/G2_mixer_settler_protocol.md`.
+16. Each secondary feed on a 10 g sample. Sheet: `experiments/G1_secondary_feed_protocol.md`.
+17. Each new metal route on a 10 g trial. Sheet: `experiments/G3_metal_route_protocol.md`.
+18. Every interlock in `models/controls.py`, tested before the first heated run.

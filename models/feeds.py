@@ -85,6 +85,45 @@ XENOTIME_REO_G = {
     "Lu": 15.0,
 }
 
+# Spent fluorescent-lamp phosphor REO. Rounded design feed, sums to 1000 g.
+LAMP_PHOSPHOR_REO_G = {
+    "La": 40.0,
+    "Ce": 67.0,
+    "Eu": 51.0,
+    "Tb": 45.0,
+    "Y": 797.0,
+}
+
+# NiMH battery double-sulfate REO. Rounded design feed, sums to 1000 g.
+NIMH_REO_G = {
+    "La": 650.0,
+    "Ce": 240.0,
+    "Pr": 40.0,
+    "Nd": 70.0,
+}
+
+# Spent glass-polishing powder REO. Rounded design feed, sums to 1000 g.
+POLISHING_REO_G = {
+    "La": 103.0,
+    "Ce": 884.0,
+    "Nd": 13.0,
+}
+
+# Grams in 1 kg of SmCo5 magnet scrap. Stoichiometric SmCo5 is about 34% Sm.
+SMCO_G = {
+    "Sm": 338.0,
+    "Co": 662.0,
+}
+
+# Bauxite residue, mg/kg. Rounded design feed, not a sampled residue.
+BAUXITE_RESIDUE_MG_KG = {
+    "Sc": 100.0,
+    "La": 110.0,
+    "Ce": 400.0,
+    "Nd": 100.0,
+    "Y": 100.0,
+}
+
 # Grams in 1 kg of sintered NdFeB magnet, not per kg REO.
 MAGNET_G = {
     "Fe": 660.0,

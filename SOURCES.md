@@ -51,3 +51,14 @@
 - Dual-ligand / opposing-selectivity extraction, including diglycolamide systems reviewed in *Eur. J. Inorg. Chem.* 2024.
 
 These papers inform what has already been tried. The techniques in stage D are derived from the physical handles in stage A, then checked against that landscape.
+
+## Expansion sources
+
+- CaCl2-fluxed NdF3 reduction and particulate product: Byun et al., doi:10.2473/shigentosozai.110.719. Nd-Fe pool: EP 0492681 A2.
+- Lanthanothermic reduction-distillation and the intermediate-alloy process: Gupta and Krishnamurthy, *Extractive Metallurgy of Rare Earths*, chapter 4. Industrial distillation range: doi:10.1111/jiec.12491.
+- Lamp phosphor mercury removal: doi:10.1016/j.egyr.2023.04.025. Selective Y/Eu leach: doi:10.2473/shigentosozai.117.579.
+- NiMH double-sulfate precipitation: doi:10.1021/acs.cgd.1c00834.
+- Polishing powder: review at https://pmc.ncbi.nlm.nih.gov/articles/PMC11652923/; sample composition from Poscher, ERES 2014; acid bake from *Separation and Purification Technology* (2021), S1383586620327167.
+- SmCo scrap: *Metals* 13, 90 (2023), https://www.mdpi.com/2075-4701/13/1/90; *Journal of Rare Earths* 36, 725 (2018); *Hydrometallurgy* 174 (2017).
+- Bauxite residue scandium: https://www.mdpi.com/2673-4605/5/1/129; doi:10.1016/j.mineng.2015.01.005.
+- Atomic weights and metal melting and boiling points are standard tabulated values.

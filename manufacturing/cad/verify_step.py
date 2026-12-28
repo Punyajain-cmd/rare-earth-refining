@@ -9,8 +9,8 @@ ROOT = Path(__file__).resolve().parent / "step"
 
 def main() -> None:
     files = sorted(ROOT.glob("*.step"))
-    if len(files) != 25:
-        raise SystemExit(f"expected 25 STEP files, found {len(files)}")
+    if len(files) != 40:
+        raise SystemExit(f"expected 40 STEP files, found {len(files)}")
     for path in files:
         header = path.read_text(encoding="utf-8", errors="replace")[:20]
         if not header.startswith("ISO-10303-21"):

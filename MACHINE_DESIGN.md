@@ -135,3 +135,25 @@ Hot sodium hydroxide opens monazite and xenotime. Wetted parts are nickel. The c
 - ICP calibration on the adopted lines
 
 Until those five are measured, the STEP models are the build geometry for the kill-test plant, and the batch masses move if the grade moves.
+
+## Expansion machines
+
+| Machine | Duty | Build |
+| --- | --- | --- |
+| `26_mixer_settler_bank.step` | Sixteen-stage mixer-settler bank | PVDF mixers and settlers on a 2.7 m skid |
+| `27_mercury_retort.step` | Mercury retort for lamp phosphor | Steel retort in a 760 °C furnace |
+| `28_mercury_condenser.step` | Mercury condenser and carbon guard | Cooled condenser, sealed receiver, sulfur-carbon guard |
+| `29_double_sulfate_tank.step` | Double-sulfate precipitation tank | 500 mm jacketed tank, 80 °C |
+| `30_acid_bake_kiln.step` | Acid-bake kiln for polishing powder | Acid-resistant tray, 350 °C, fume stack |
+| `31_ion_exchange_column.step` | Paired ion-exchange columns | Two 150 mm by 1 m columns |
+| `32_distillation_retort.step` | Vacuum reduction-distillation retort | Tantalum crucible, 1450 °C furnace |
+| `33_vacuum_pump_set.step` | Vacuum pump set | Roughing and high-vacuum pumps with cold baffle |
+| `34_alloy_reduction_retort.step` | Intermediate-alloy reduction retort | Titanium crucible, 1000 °C |
+| `35_arc_melter.step` | Arc melter | Water-cooled copper hearth, tungsten electrode |
+| `36_dry_box.step` | Inert dry box | Glove ports, antechamber, gas purifier |
+| `37_neutralization_tank.step` | Lime neutralization tank | 650 mm tank with pH probe |
+| `38_water_recycle_skid.step` | Water recycle skid | Two tanks, filters, pump |
+| `39_control_cabinet.step` | Control cabinet | Operator panel and emergency stop |
+| `40_product_packaging_station.step` | Product packaging station | Dust hood and balance |
+
+The 16-stage bank replaces the single mixer-settler for production. The single unit remains the bench instrument.

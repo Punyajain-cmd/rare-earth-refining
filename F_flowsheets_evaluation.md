@@ -190,3 +190,7 @@ The bench sequence is Experiment A, then D1-Ce, then D1-Eu under inert gas, then
 ## F13. Phosphate balances
 
 `models/run_phosphate.py` writes `experiments/results/phosphate_balance.json`. Thorium is removed before the cascade. On the 4-faraday monazite balance, neodymium is 170 g at 99.96% and the lanthanum raffinate is 95.0%. The 8-faraday finish leaves 0.85 g of cerium and raises lanthanum to 99.65%. That is still short of 99.9%. Xenotime leaves a 605 g yttrium/holmium pair at 95.9% yttrium. The slope does not split that pair.
+
+## F14. Expansion
+
+`models/run_expansion.py` writes `experiments/results/expansion.json`. Full element trains are in `ELEMENT_TRAINS.md`, secondary feeds in `SECONDARY_FEEDS.md`, technique screens in `TECHNIQUES.md`, metal routes in `METAL_ROUTES.md`, and scale-up in `SCALE_UP.md`.

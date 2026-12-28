@@ -29,3 +29,12 @@ The dryer off-gas goes through the cold trap, then the scrubber. The reduction f
 ## Assay before a purity claim
 
 No oxide or metal is called a product until Experiment A can support the claim.
+
+## Expansion hazards
+
+- Lamp phosphor contains mercury. Retort it only with the condenser cold and the carbon guard in place. Store recovered mercury sealed.
+- The acid-bake kiln releases sulfuric acid fumes. Vent it to the scrubber.
+- Vacuum retorts must be leak-checked cold. Open them only after they cool and are backfilled with inert gas.
+- Magnesium, calcium, and rare-earth powders burn. Handle them in the dry box and keep a Class D extinguisher nearby.
+- The arc melter needs a shaded viewport and confirmed cooling-water flow.
+- Bauxite residue is strongly alkaline.

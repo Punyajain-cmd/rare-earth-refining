@@ -33,6 +33,14 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `METAL.md` | Fluoride conversion and calcium reduction |
 | `papers/design_study.md` | Design-study paper. Model results, not assays |
 | `site/` | Static site for the design study |
+| `papers/expansion_study.md` | Expansion study paper |
+| `ELEMENT_TRAINS.md` | Full element trains and cascade sensitivity |
+| `SECONDARY_FEEDS.md` | Lamp phosphor, NiMH, polishing powder, SmCo, bauxite residue |
+| `TECHNIQUES.md` | Screens for the remaining separation techniques |
+| `METAL_ROUTES.md` | Metal route for every rare earth |
+| `SCALE_UP.md` | Scale-up, utilities, controls, economics, quality |
+| `EXPANSION_TABLES.md` | Generated expansion result tables |
+| `ree.py` | Command-line access to the models |
 | `PUBLISH.md` | Where the project is published |
 | `SOURCES.md` | Constants and literature used |
 
@@ -65,6 +73,10 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `experiments/results/closeout_balance.json` | Clay and magnet balances |
 | `experiments/results/idea_targets.json` | Dehydration, kinetic, and cerium-finish targets |
 | `experiments/results/phosphate_balance.json` | Monazite and xenotime balances |
+| `experiments/G1_secondary_feed_protocol.md` | Secondary feed kill tests |
+| `experiments/G2_mixer_settler_protocol.md` | Mixer-settler β and efficiency |
+| `experiments/G3_metal_route_protocol.md` | Metal route trials |
+| `experiments/results/expansion.json` | Expansion model results |
 
 ## Models and tests
 
@@ -77,7 +89,7 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `models/hydrolysis.py` | Precipitation windows |
 | `models/opposing.py` | Holdback separation factor |
 | `models/analytics.py` | Assay lines and purity rule |
-| `models/feeds.py` | Bastnäsite, clay, magnet, monazite, and xenotime design feeds |
+| `models/feeds.py` | Design feeds for all ten sources |
 | `models/cascade.py` | Countercurrent stage search |
 | `models/kinetic.py` | Kinetic beta and ligand slowdown |
 | `models/flowsheet.py` | Bastnäsite, clay, magnet, monazite, and xenotime trains |
@@ -92,6 +104,22 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `models/run_closeout.py` | Writes the clay and magnet balance |
 | `models/run_idea.py` | Writes the idea targets |
 | `models/program_tables.json` | Program tables |
+| `models/exact_cascade.py` | Exact cascade solver and polish search |
+| `models/element_train.py` | Full element train planner |
+| `models/sensitivity.py` | Cascade sensitivity and binary cascades |
+| `models/batch_countercurrent.py` | Batch countercurrent startup |
+| `models/stoichiometry.py` | Oxide, fluoride, and oxalate stoichiometry |
+| `models/techniques.py` | Screens for D-T2 and D-T6 to D-T10 |
+| `models/secondary.py` | Secondary feed sizing |
+| `models/metal_routes.py` | Metal routes and charges |
+| `models/scale_up.py` | Scale-up, energy, and water |
+| `models/economics.py` | Illustrative economics calculator |
+| `models/controls.py` | Control loops, interlocks, schedule |
+| `models/quality.py` | ICP coverage, closure, lot release |
+| `models/run_expansion.py` | Writes the expansion results |
+| `models/write_tables.py` | Writes `EXPANSION_TABLES.md` |
+| `models/build_site.py` | Writes the expansion site pages |
+| `tests/test_expansion.py` | Expansion regressions |
 | `tests/test_model_kills.py` | Gate regressions |
 | `tests/test_flowsheet.py` | Bastnäsite balance regressions |
 | `tests/test_closeout.py` | Clay and magnet regressions |
@@ -132,6 +160,25 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `manufacturing/cad/step/23_alkali_cracker.step` | Monazite and xenotime cracker |
 | `manufacturing/cad/step/24_cold_trap.step` | Fluoride and ammonia cold trap |
 | `manufacturing/cad/step/25_clay_liquor_tank.step` | Clay campaign liquor tank |
+| `manufacturing/cad/step/26_mixer_settler_bank.step` | Mixer settler bank |
+| `manufacturing/cad/step/27_mercury_retort.step` | Mercury retort |
+| `manufacturing/cad/step/28_mercury_condenser.step` | Mercury condenser |
+| `manufacturing/cad/step/29_double_sulfate_tank.step` | Double sulfate tank |
+| `manufacturing/cad/step/30_acid_bake_kiln.step` | Acid bake kiln |
+| `manufacturing/cad/step/31_ion_exchange_column.step` | Ion exchange column |
+| `manufacturing/cad/step/32_distillation_retort.step` | Distillation retort |
+| `manufacturing/cad/step/33_vacuum_pump_set.step` | Vacuum pump set |
+| `manufacturing/cad/step/34_alloy_reduction_retort.step` | Alloy reduction retort |
+| `manufacturing/cad/step/35_arc_melter.step` | Arc melter |
+| `manufacturing/cad/step/36_dry_box.step` | Dry box |
+| `manufacturing/cad/step/37_neutralization_tank.step` | Neutralization tank |
+| `manufacturing/cad/step/38_water_recycle_skid.step` | Water recycle skid |
+| `manufacturing/cad/step/39_control_cabinet.step` | Control cabinet |
+| `manufacturing/cad/step/40_product_packaging_station.step` | Product packaging station |
+| `manufacturing/cad/build_expansion_step.py` | Parametric source for machines 26 to 40 |
+| `manufacturing/cad/build_layout.py` | Plant layout builder |
+| `manufacturing/cad/plant_layout.step` | Plant layout model |
+| `manufacturing/layout.json` | Machine positions and footprints |
 | `canvases/rare-earth-af-program.canvas.tsx` | Program chart |
 | `canvases/valence-gate-results.canvas.tsx` | Valence-gate chart |
 | `canvases/bastnasite-cascade.canvas.tsx` | Bastnäsite cascade chart |
@@ -143,8 +190,16 @@ Every project file, from the first-principles notes through the batch plant. Mod
 | `site/machines.html` | Site machine list |
 | `site/phosphate.html` | Site phosphate routes |
 | `site/limits.html` | Site unmeasured limits |
+| `site/expansion.html` | Site expansion study |
+| `site/secondary.html` | Site secondary feeds |
+| `site/trains.html` | Site element trains |
+| `site/calculator.html` | Site cascade calculator |
+| `site/metals.html` | Site metal routes |
+| `site/scale.html` | Site scale-up and controls |
+| `site/layout.html` | Site plant layout |
+| `site/style.css` | Site styles |
 | `site/README.md` | Hugging Face Space card |
 
 ## Still unmeasured
 
-The design package is closed in `COMPLETE.md`. No bench cell and no feed lot have been run. The open measurements are the feed assays, direct-leach recovery, clay exchange recovery, phosphate-crack recovery, solvent settling time, mixer equilibrium time, ICP calibration, the dehydration transport ratio, kinetic-ligand slowdown, fluoride dryness, and metal assays. Clay terbium/dysprosium stays at a 99.8% claim until yttrium bleed is measured lower.
+The project state is in `COMPLETE.md`. No bench cell and no feed lot have been run. The open measurements are the feed assays, direct-leach recovery, clay exchange recovery, phosphate-crack recovery, solvent settling time, mixer equilibrium time, ICP calibration, the dehydration transport ratio, kinetic-ligand slowdown, fluoride dryness, metal assays, mixer-settler efficiency, secondary-feed recoveries, and metal-route yields. Clay terbium/dysprosium stays at a 99.8% claim until yttrium bleed is measured lower.

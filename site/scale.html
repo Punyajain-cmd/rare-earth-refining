@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Scale-up and controls</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <nav><a href="index.html">Home</a><a href="paper.html">Design study</a><a href="expansion.html">Expansion study</a><a href="feeds.html">Feeds</a><a href="phosphate.html">Phosphates</a><a href="secondary.html">Secondary feeds</a><a href="trains.html">Element trains</a><a href="calculator.html">Calculator</a><a href="metals.html">Metals</a><a href="scale.html" aria-current="page">Scale-up</a><a href="machines.html">Machines</a><a href="layout.html">Layout</a><a href="limits.html">Limits</a></nav>
+    <h1>Scale-up and controls</h1>
+    <p class="note">Model results and design assumptions. No plant lot from this project has been assayed.</p>
+
+<div class="scroll"><table><thead><tr><th>kg REO/day</th><th>Ore kg/day</th><th>H2SO4 kg/day</th><th>Mill m</th><th>Cerium cell A</th><th>Energy kWh/day</th></tr></thead><tbody><tr><td>1</td><td>17</td><td>2.0</td><td>0.30</td><td>31</td><td>3.5</td></tr><tr><td>10</td><td>167</td><td>19.6</td><td>0.42</td><td>306</td><td>35.3</td></tr><tr><td>100</td><td>1,667</td><td>196.2</td><td>0.91</td><td>3,058</td><td>353.1</td></tr><tr><td>1000</td><td>16,667</td><td>1,961.6</td><td>1.96</td><td>30,583</td><td>3,531.2</td></tr></tbody></table></div>
+<p>On the oxide basis the 1 kg cerium batch is 2.85 mol and runs 24.5 h at 25 A.</p>
+<h2>Control loops</h2>
+<div class="scroll"><table><thead><tr><th>Loop</th><th>Setpoint</th><th>Trip</th><th>Action</th></tr></thead><tbody><tr><td>leach temperature</td><td>50.0 °C</td><td>65.0</td><td>cut heater</td></tr><tr><td>cerium anode potential</td><td>1.62 V vs SHE</td><td>1.7</td><td>reduce current</td></tr><tr><td>cerium precipitation pH</td><td>4.8 pH</td><td>5.2</td><td>stop base dosing</td></tr><tr><td>europium cathode potential</td><td>-0.55 V vs SHE</td><td>-0.7</td><td>reduce current</td></tr><tr><td>iron polish pH</td><td>5.0 pH</td><td>5.5</td><td>stop base dosing</td></tr><tr><td>alkali crack temperature</td><td>140.0 °C</td><td>160.0</td><td>cut heater</td></tr><tr><td>calciner temperature</td><td>900.0 °C</td><td>950.0</td><td>cut heater</td></tr><tr><td>afterburner temperature</td><td>800.0 °C</td><td>750.0</td><td>stop calciner feed</td></tr><tr><td>reduction furnace temperature</td><td>850.0 °C</td><td>900.0</td><td>cut heater</td></tr><tr><td>mercury retort temperature</td><td>700.0 °C</td><td>760.0</td><td>cut heater</td></tr><tr><td>distillation retort temperature</td><td>1350.0 °C</td><td>1450.0</td><td>cut heater</td></tr></tbody></table></div>
+<h2>Interlocks</h2>
+<ul><li>Cerium and europium cells cannot be energized unless the scrubber fan is running.</li><li>The europium cell cannot be energized until the headspace is purged with inert gas.</li><li>The calciner cannot heat above 200 °C until the afterburner is at temperature.</li><li>The reduction and distillation furnaces cannot heat until the vessel is evacuated and backfilled.</li><li>The mercury retort cannot heat until the condenser is cold and the exhaust is flowing.</li><li>Mixer-settler feed pumps stop if the settler interface leaves its band.</li><li>Acid dosing stops on high tank level.</li></ul>
+
+  </main>
+
+</body>
+</html>

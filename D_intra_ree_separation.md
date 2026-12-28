@@ -178,3 +178,7 @@ A solid-phase version uses two resins or a membrane with opposite selectivity, s
 4. D-T2 as the light/heavy structural cut if D-T4 cannot make that split cleanly.
 
 Stage E then receives separated streams, not a mixed concentrate.
+
+## D3. Quantitative screens
+
+D-T2 and D-T6 through D-T10 are screened numerically in `TECHNIQUES.md`.

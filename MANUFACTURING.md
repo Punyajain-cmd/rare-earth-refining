@@ -156,3 +156,25 @@ python manufacturing\cad\verify_step.py
 The STEP files are AP214 assemblies and can be opened and edited in FreeCAD, SolidWorks, or any other STEP CAD system. The parametric source is `manufacturing/cad/build_step.py`. Change a dimension there and rebuild.
 
 These models are fabrication layouts: named solids, wall thicknesses, base plates, and four 12 mm holes 18 mm in from each corner. They are not toleranced shop drawings. Weld preps and fits stay open until the kill tests fix the leach temperature, the settler velocity, and the real ore grade.
+
+## Expansion machines
+
+| File | Machine |
+| --- | --- |
+| `manufacturing/cad/step/26_mixer_settler_bank.step` | Sixteen-stage mixer-settler bank |
+| `manufacturing/cad/step/27_mercury_retort.step` | Mercury retort for lamp phosphor |
+| `manufacturing/cad/step/28_mercury_condenser.step` | Mercury condenser and carbon guard |
+| `manufacturing/cad/step/29_double_sulfate_tank.step` | Double-sulfate precipitation tank |
+| `manufacturing/cad/step/30_acid_bake_kiln.step` | Acid-bake kiln for polishing powder |
+| `manufacturing/cad/step/31_ion_exchange_column.step` | Paired ion-exchange columns |
+| `manufacturing/cad/step/32_distillation_retort.step` | Vacuum reduction-distillation retort |
+| `manufacturing/cad/step/33_vacuum_pump_set.step` | Vacuum pump set |
+| `manufacturing/cad/step/34_alloy_reduction_retort.step` | Intermediate-alloy reduction retort |
+| `manufacturing/cad/step/35_arc_melter.step` | Arc melter |
+| `manufacturing/cad/step/36_dry_box.step` | Inert dry box |
+| `manufacturing/cad/step/37_neutralization_tank.step` | Lime neutralization tank |
+| `manufacturing/cad/step/38_water_recycle_skid.step` | Water recycle skid |
+| `manufacturing/cad/step/39_control_cabinet.step` | Control cabinet |
+| `manufacturing/cad/step/40_product_packaging_station.step` | Product packaging station |
+
+The source is `manufacturing/cad/build_expansion_step.py`. `manufacturing/cad/build_layout.py` places all 40 machines in five zones on a 17.9 by 7.5 m floor and writes `manufacturing/cad/plant_layout.step` and `manufacturing/layout.json`.

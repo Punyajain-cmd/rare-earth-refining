@@ -42,3 +42,18 @@ Motors, membrane sheet, ICP grating and detector, heater wire, thermocouples, fi
 ## Fasteners
 
 Base plates use four M10 clearance holes, 12 mm, 18 mm in from the corner. That hole size is a design choice in `manufacturing/cad/build_step.py`.
+
+## Expansion materials
+
+| Item | Use |
+| --- | --- |
+| Sodium sulfate | Double-sulfate precipitation |
+| Hydrated lime | Neutralization |
+| Hydrogen peroxide | Optional polishing-powder leach |
+| Lanthanum metal | Reduction-distillation reductant |
+| Magnesium metal | Intermediate-alloy route |
+| Tantalum crucible | Distillation retort |
+| Titanium crucible | Alloy retort |
+| Ion-exchange resin | Scandium capture |
+| Sulfur-impregnated carbon | Mercury guard |
+| Vacuum pumps, arc power supply, balance | Bought in |

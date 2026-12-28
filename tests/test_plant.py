@@ -19,9 +19,9 @@ def test_design_basis_batch():
 
 def test_step_inventory():
     steps = sorted((ROOT / "manufacturing" / "cad" / "step").glob("*.step"))
-    assert len(steps) == 25
+    assert len(steps) == 40
     assert steps[0].name.startswith("01_")
-    assert steps[-1].name.startswith("25_")
+    assert steps[-1].name.startswith("40_")
     basis = __import__("json").loads((ROOT / "manufacturing" / "line_basis.json").read_text(encoding="utf-8"))
     assert basis["clay"]["clay_kg"] == 1000.0
     assert basis["magnet"]["liquor_l"] == 15.0
